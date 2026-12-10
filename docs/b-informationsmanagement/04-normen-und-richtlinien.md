@@ -1,0 +1,240 @@
+---
+title: Normen und Richtlinien im Überblick
+teil: B
+teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
+seite: 4
+ue: 2
+einleitung: >-
+  Normen und Richtlinien legen fest, wie Informationen in einem BIM-Projekt angefordert, erzeugt, geprüft und übergeben werden.
+  Diese Seite ordnet ISO 19650, VDI 2552 und DIN EN 17412-1 ein und zeigt, welches Dokument welche Frage regelt.
+lernziele:
+  - lo: "1.3"
+    text: die sechs Teile der Normenreihe ISO 19650 und ihren Gegenstand benennen.
+  - lo: "1.5"
+    text: die Reifegradstufen des Informationsmanagements nach ISO 19650-1 beschreiben.
+  - lo: "2.3"
+    text: ISO 19650 und VDI 2552 als Mittel gegen unzureichendes Informationsmanagement einordnen.
+ablauf:
+  - {start: 0, dauer: 5, titel: "Einstieg: Was fordert die Ausschreibung?"}
+  - {start: 5, dauer: 10, titel: "Normungsebenen und Verbindlichkeit"}
+  - {start: 15, dauer: 15, titel: "Die Normenreihe ISO 19650"}
+  - {start: 30, dauer: 10, titel: "Die Richtlinienreihe VDI 2552"}
+  - {start: 40, dauer: 10, titel: "Reifegrad des Informationsmanagements"}
+  - {start: 50, dauer: 25, titel: "Übung 04", art: uebung}
+  - {start: 75, dauer: 15, titel: "Quiz"}
+quiz_zeit: 75
+quiz:
+  - lo: "1.3"
+    frage: Welcher Teil der ISO 19650 regelt das Informationsmanagement in der Betriebsphase der Assets?
+    antworten:
+      - {text: "Teil 2", rueck: "Teil 2 regelt die Lieferphase mit Planung, Bau und Inbetriebnahme."}
+      - {text: "Teil 3", richtig: true, rueck: "Teil 3 überträgt die Grundsätze auf die Betriebsphase."}
+      - {text: "Teil 4", rueck: "Teil 4 regelt den Informationsaustausch und die Prüfung vor dem Statuswechsel."}
+      - {text: "Teil 5", rueck: "Teil 5 regelt das sicherheitsbewusste Informationsmanagement."}
+  - lo: "1.3"
+    frage: Ein Auftraggeber will festlegen, wie mit Informationen über Zugangskontrollen eines Rechenzentrums umgegangen wird. Welcher Teil der ISO 19650 ist maßgeblich?
+    antworten:
+      - {text: "Teil 1", rueck: "Teil 1 legt Begriffe und Grundsätze fest, aber keine Sicherheitsmaßnahmen."}
+      - {text: "Teil 4", rueck: "Teil 4 regelt den Austausch, nicht die Schutzbedürftigkeit von Informationen."}
+      - {text: "Teil 5", richtig: true, rueck: "Teil 5 behandelt schutzbedürftige Informationen und Sicherheitsmaßnahmen."}
+      - {text: "Teil 6", rueck: "Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit."}
+  - lo: "1.5"
+    frage: Welche Aussage beschreibt die Reifegradstufen nach ISO 19650-1 zutreffend?
+    antworten:
+      - {text: "Die Stufen beschreiben die Detaillierung der Geometrie eines Modells.", rueck: "Die Detaillierung beschreibt die Informationstiefe (Seite 09)."}
+      - {text: "Die Stufen beschreiben, wie weit Standards, Technologie und Geschäftsprozesse des Informationsmanagements digitalisiert und integriert sind.", richtig: true, rueck: "Die Norm stellt die Stufen mit diesen drei Ebenen dar."}
+      - {text: "Die Stufen entsprechen den Leistungsphasen der HOAI.", rueck: "Die Stufen haben keinen Bezug zur HOAI."}
+      - {text: "Die Stufen sind für öffentliche Auftraggeber verbindlich vorgeschrieben.", rueck: "Die Norm beschreibt die Stufen als Einordnungshilfe, nicht als Pflicht."}
+  - lo: "2.3"
+    frage: Wodurch erhält ISO 19650 in einem Planungsvertrag Verbindlichkeit?
+    antworten:
+      - {text: "Durch die Veröffentlichung als DIN EN ISO", rueck: "Eine Norm ist eine Empfehlung. Sie wird nicht durch die Veröffentlichung verbindlich."}
+      - {text: "Durch die Vereinbarung im Vertrag, zum Beispiel über die AIA", richtig: true, rueck: "Erst die vertragliche Vereinbarung macht die Norm für die Parteien verbindlich."}
+      - {text: "Durch die HOAI", rueck: "Die HOAI verweist nicht auf ISO 19650."}
+      - {text: "Durch die Landesbauordnung", rueck: "Die Bauordnungen regeln kein Informationsmanagement."}
+  - lo: "2.3"
+    frage: Welcher Mangel im Informationsmanagement wird durch die Statuslogik der gemeinsamen Datenumgebung nach ISO 19650 adressiert?
+    antworten:
+      - {text: "Fehlende Bauteileigenschaften im Modell", rueck: "Bauteileigenschaften werden über Informationsanforderungen geregelt."}
+      - {text: "Ungeklärte Frage, welcher Planstand gilt", richtig: true, rueck: "Der Status zeigt, ob ein Informationscontainer in Bearbeitung, geteilt oder veröffentlicht ist."}
+      - {text: "Zu hohe Kosten der Software", rueck: "Die Norm regelt keine Softwarekosten."}
+      - {text: "Fehlende Bauzeit", rueck: "Die Bauzeit ist kein Gegenstand der Statuslogik."}
+begriffe:
+  - {begriff: "Norm", text: "Von einer anerkannten Normungsorganisation im Konsens erarbeitetes Regelwerk. Eine Norm wird durch Vertrag oder gesetzlichen Verweis verbindlich."}
+  - {begriff: "Richtlinie (VDI)", text: "Technische Regel des Vereins Deutscher Ingenieure. Sie konkretisiert den Stand der Technik und wird ebenfalls erst durch Vereinbarung verbindlich."}
+  - {begriff: "Lieferphase", text: "Phase eines Projekts mit Planung, Bau und Inbetriebnahme."}
+  - {begriff: "Betriebsphase", text: "Phase, in der ein Asset genutzt, betrieben und instand gehalten wird."}
+quellen:
+  - {text: "DIN Media: Inhaltsverzeichnis Paket BIM-Normen online (Ausgabestände DIN EN ISO 19650-1 bis -6), abgerufen am 10.12.2026", url: "https://www.dinmedia.de/resource/blob/1053828/f7735c385792dd3d3e32f9d22fc2aefa/bim-normen-online-inhalt-data.pdf"}
+  - {text: "DIN Media: Inhaltsverzeichnis Paket VDI online (Ausgabestände VDI 2552), abgerufen am 10.12.2026", url: "https://www.dinmedia.de/resource/blob/1053826/103bf679b56ad039e46f5bd779eed508/paket-vdi-online-inhalt-data.pdf"}
+  - {text: "ISO 19650-1, Edition 2 als Entwurf (DIS)", url: "https://www.iso.org/standard/89703.html"}
+  - {text: "ISO 19650-6:2025 Health and safety information", url: "https://www.iso.org/standard/82705.html"}
+  - {text: "DIN EN ISO 19650-1:2019-08, Bild zu den Reifegradstufen", pruefen: "zu prüfen"}
+  - {text: "Normungsroadmap BIM von DIN und DKE, aktueller Stand", pruefen: "zu prüfen"}
+  - {text: "Masterplan BIM für Bundesbauten, Stufen der BIM-Anwendung", url: "https://www.bimdeutschland.de/", pruefen: "zu prüfen"}
+  - {text: "LOF-bSI-Basis-D, Version 4.1, Lernziele 1.3, 1.5, 2.3", url: "https://www.bht-berlin.de/fileadmin/oe/fsi/Dateien_BIM/Lernziele_Foundation.pdf"}
+  - {text: "Deck 030 Einführung Normen und Deck 035 Vertiefung ISO 19650"}
+---
+
+## Einstieg: Was fordert die Ausschreibung? {data-zeit="0" data-art="Einstieg"}
+
+??? punkt "Ein öffentlicher Auftraggeber schreibt Objektplanung „mit BIM nach ISO 19650 und VDI 2552“ aus."
+    Die Bekanntmachung nennt zwei Regelwerke mit zusammen über 20 Teilen und Blättern. Welche Teile gelten und was sie regeln, steht nicht in der Bekanntmachung. Notieren Sie, welche Fragen Sie vor der Abgabe eines Angebots klären müssen.
+
+??? punkt "Der Verweis auf eine Normenreihe ersetzt keine Anforderung."
+    Ein Angebot lässt sich erst kalkulieren, wenn klar ist, welche Informationen wann und in welcher Form zu liefern sind. Diese Angaben stehen in den Auftraggeber-Informationsanforderungen (Seite 06). Die Normen legen den Rahmen fest, in dem diese Anforderungen formuliert werden.
+
+## 1 Normungsebenen und Verbindlichkeit {data-zeit="5" data-art="Inhalt"}
+
+??? punkt "BIM-Normen entstehen auf drei Ebenen: international bei ISO, europäisch bei CEN und national bei DIN."
+    Bei ISO bearbeitet das Komitee ISO/TC 59/SC 13 die Normen zum Informationsmanagement. Bei CEN ist das Komitee CEN/TC 442 zuständig. Bei DIN spiegelt ein Arbeitsausschuss im Normenausschuss Bauwesen diese Arbeit <span class="pruefen">zu prüfen</span>. Eine Norm mit dem Kürzel DIN EN ISO gilt auf allen drei Ebenen.
+
+??? punkt "VDI-Richtlinien ergänzen die Normen um Festlegungen für die deutsche Praxis."
+    Der Verein Deutscher Ingenieure gibt mit VDI 2552 eine Richtlinienreihe zu BIM heraus. Einige Blätter entstehen gemeinsam mit buildingSMART Deutschland oder mit DIN. Das erkennen Sie an Kürzeln wie VDI/bS oder VDI/DIN.
+
+??? punkt "Normen und Richtlinien werden erst durch Vereinbarung im Vertrag verbindlich."
+    Eine Norm ist ein Regelwerk, das Fachleute im Konsens erarbeiten. Für BIM-Projekte gilt sie nur, wenn der Vertrag auf sie verweist. Der Verweis sollte den Teil und den Ausgabestand nennen. Ein allgemeiner Verweis auf „ISO 19650“ lässt offen, welche Anforderungen gemeint sind.
+
+??? punkt praxis "Praxisproblem: Der Vertrag verweist auf „BIM nach ISO 19650“ ohne Teil und Ausgabestand."
+    **Befund.** Auftraggeber und Architekturbüro streiten, ob eine Prüfung der Modelle vor dem Teilen geschuldet ist. Der Auftraggeber beruft sich auf ISO 19650-4, das Büro auf den Vertragstext.
+
+    **Ursache.** Der Vertrag verweist auf die Normenreihe als Ganzes. Welche Teile gelten und in welcher Fassung, ist offen. Zu Teil 1 liegt zudem seit 2026 ein Entwurf einer Neufassung vor.
+
+    **Abhilfe.** Der Vertrag nennt Teil und Ausgabestand, zum Beispiel DIN EN ISO 19650-2:2019-08, und verweist auf die AIA, die die Anforderungen konkretisieren. Auf Entwürfe wird nur verwiesen, wenn die Parteien das ausdrücklich vereinbaren.
+
+## 2 Die Normenreihe ISO 19650 {data-zeit="15" data-art="Inhalt"}
+
+??? punkt "ISO 19650 besteht aus sechs veröffentlichten Teilen."
+    | Teil | Gegenstand | Deutsche Ausgabe |
+    | --- | --- | --- |
+    | 1 | Begriffe und Grundsätze | DIN EN ISO 19650-1:2019-08 |
+    | 2 | Planungs-, Bau- und Inbetriebnahmephase (Lieferphase) | DIN EN ISO 19650-2:2019-08 |
+    | 3 | Betriebsphase der Assets | DIN EN ISO 19650-3:2021-03 |
+    | 4 | Informationsaustausch | DIN EN ISO 19650-4:2023-06 |
+    | 5 | Sicherheitsbewusstes Informationsmanagement | DIN EN ISO 19650-5:2021-03 |
+    | 6 | Gesundheit und Sicherheit | DIN EN ISO 19650-6:2025-10 |
+
+    Die Ausgabestände sind dem Inhaltsverzeichnis von DIN Media entnommen (Stand 10.12.2026). Eine Neufassung von Teil 1 liegt als Entwurf DIN EN ISO 19650-1:2026-04 vor.
+
+??? punkt "Teil 1 legt Begriffe und Grundsätze fest, auf die alle anderen Teile aufbauen."
+    Teil 1 definiert Informationsmodell, Informationscontainer, PIM und AIM (Seite 02). Er beschreibt die Hierarchie der Informationsanforderungen (Seite 06) und die gemeinsame Datenumgebung (Seite 08). Teil 1 enthält keine Prozessschritte.
+
+??? punkt "Teil 2 beschreibt die Prozessschritte der Lieferphase von der Bewertung des Bedarfs bis zum Projektabschluss."
+    Die Schritte reichen von der Festlegung der Anforderungen über Ausschreibung, Beauftragung und Mobilisierung bis zur gemeinsamen Erzeugung der Informationen und zur Übergabe. Für jeden Schritt nennt Teil 2 die verantwortliche Partei. Die Seiten 06 und 07 greifen diese Schritte auf.
+
+??? punkt "Teil 4 regelt, wie ein Informationscontainer vor dem Statuswechsel geprüft wird."
+    Ein Informationscontainer wird geprüft, bevor er geteilt oder veröffentlicht wird. Teil 4 legt Kriterien für diese Prüfung fest. Die Prüfung verhindert, dass ungeprüfte Stände in den Umlauf gelangen (Seite 08).
+
+??? punkt "Teil 5 und Teil 6 behandeln besondere Arten von Informationen."
+    Teil 5 behandelt Informationen, deren Veröffentlichung die Sicherheit eines Bauwerks oder seiner Nutzer gefährdet, zum Beispiel Lagepläne von Sicherheitseinrichtungen. Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit über den Lebenszyklus, zum Beispiel Gefährdungen bei Wartungsarbeiten.
+
+## 3 Die Richtlinienreihe VDI 2552 {data-zeit="30" data-art="Inhalt"}
+
+??? punkt "VDI 2552 gliedert BIM in Blätter, die jeweils ein Thema für die deutsche Praxis regeln."
+    | Blatt | Thema | Ausgabe |
+    | --- | --- | --- |
+    | 1 | Grundlagen | 2020-07 |
+    | 2 | Begriffe | 2022-08 |
+    | 3 | Modellbasierte Mengenermittlung | 2018-05 |
+    | 4 | Anforderungen an den Datenaustausch | 2020-08 |
+    | 5 | Datenmanagement | 2018-12 |
+    | 6 | Betrieb | 2026-04 |
+    | 7 | Prozesse | 2020-06 |
+    | 8.1 bis 8.3 | Qualifikationen | 2019-01 bis 2022-10 |
+    | 9 | Klassifikationssysteme | 2022-03 |
+    | 10 | AIA und BAP | 2021-02 |
+    | 11.x | Informationsaustauschanforderungen je Anwendungsfall | ab 2020-07 |
+    | 12.1, 12.2 | Struktur und Metadaten von BIM-Anwendungsfällen | Entwurf 2022-10, 2024-03 |
+
+    Stand nach dem Inhaltsverzeichnis von DIN Media vom 10.12.2026. Zu Blatt 4 und Blatt 8.1 liegen 2026 neue Entwürfe vor.
+
+??? punkt "Blatt 10 ist für den Kurs das wichtigste Blatt, weil es Aufbau und Inhalt von AIA und BAP beschreibt."
+    Die AIA beschreiben, welche Informationen der Auftraggeber benötigt. Der BAP beschreibt, wie das Projektteam diese Informationen liefert. Die Seiten 06 und 07 bauen auf Blatt 10 auf.
+
+??? punkt "Die Blätter 11 und 12 verbinden Anwendungsfälle mit konkreten Austauschanforderungen."
+    Blatt 12.1 beschreibt, wie ein Anwendungsfall strukturiert beschrieben wird. Die Blätter 11.x legen für einzelne Anwendungsfälle fest, welche Informationen ausgetauscht werden, zum Beispiel für die Schlitz- und Durchbruchsplanung. Seite 05 nutzt diese Struktur.
+
+??? punkt "DIN EN 17412-1 legt fest, wie die Informationstiefe beschrieben wird."
+    Die Norm führt den Begriff Level of Information Need (LOIN) ein. Er beschreibt Geometrie, alphanumerische Information und Dokumentation getrennt. Seite 09 behandelt LOIN ausführlich.
+
+## 4 Reifegrad des Informationsmanagements {data-zeit="40" data-art="Inhalt"}
+
+??? punkt "ISO 19650-1 beschreibt den Reifegrad des Informationsmanagements in Stufen."
+    Die Norm stellt die Entwicklung von analogem zu digitalem Informationsmanagement in drei Stufen dar. Jede Stufe wird auf drei Ebenen betrachtet: Standards, Technologie und Geschäftsprozesse. Die Darstellung ist eine Einordnungshilfe und keine Zertifizierungsstufe <span class="pruefen">zu prüfen am Bild der DIN EN ISO 19650-1</span>.
+
+??? punkt "Stufe 1 bis Stufe 3 unterscheiden sich darin, wie strukturiert und vernetzt Informationen ausgetauscht werden."
+    | Stufe | Kennzeichen in der Praxis |
+    | --- | --- |
+    | 1 | Zeichnungen und Modelle je Fachplanung, Austausch von Dateien ohne gemeinsame Regeln |
+    | 2 | Fachmodelle nach gemeinsamen Regeln, Austausch über eine gemeinsame Datenumgebung, Anforderungen nach ISO 19650 |
+    | 3 | Vernetzte Informationen auf Objektebene über Organisationen und Lebenszyklus hinweg |
+
+    Die Beschreibung der Stufen ist eine Vereinfachung für die Lehre und am Normtext zu prüfen.
+
+??? punkt "Die Normenreihe ISO 19650 beschreibt Informationsmanagement auf Stufe 2."
+    Wer ISO 19650 anwendet, arbeitet mit Fachmodellen, vereinbarten Anforderungen und einer gemeinsamen Datenumgebung. Stufe 3 setzt Standards voraus, die heute erst entstehen. Ein Büro kann seine eigene Arbeitsweise anhand der Tabelle einordnen.
+
+??? punkt "Der Masterplan BIM des Bundes verwendet eigene Stufen, die nicht mit den Stufen der ISO 19650-1 übereinstimmen."
+    Der Stufenplan von 2015 und der Masterplan BIM für Bundesbauten beschreiben, ab wann und in welchem Umfang der Bund BIM fordert. Diese Stufen beziehen sich auf die Einführung bei öffentlichen Auftraggebern. Seite 13 behandelt den Masterplan <span class="pruefen">zu prüfen: aktuelle Stufenbezeichnung im Masterplan</span>.
+
+## Übung 04: Fragen den Regelwerken zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="25 min, Partnerarbeit"}
+
+Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
+
+??? punkt "Material"
+    Ein Architekturbüro bereitet ein Angebot für die Ausschreibung aus dem Einstieg vor. Im Büro werden sechs Fragen gesammelt:
+
+    | Nr. | Frage des Büros |
+    | --- | --- |
+    | 1 | Welche Bedeutung hat der Begriff Informationscontainer in den Unterlagen? |
+    | 2 | Welche Schritte sind zwischen Beauftragung und erster Lieferung durchzuführen? |
+    | 3 | Wie wird ein Modell geprüft, bevor es für die Fachplanungen geteilt wird? |
+    | 4 | Wie wird mit dem Lageplan der Einbruchmeldeanlage umgegangen? |
+    | 5 | Welche Kapitel muss unser BIM-Abwicklungsplan enthalten? |
+    | 6 | Wie wird beschrieben, welche Merkmale eine Tür in Leistungsphase 5 tragen muss? |
+
+| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
+| --- | --- | --- | --- |
+| a | Ordnen Sie jeder Frage das Regelwerk und den Teil oder das Blatt zu, das die Frage beantwortet. | 12 min | Sechs Zuordnungen mit Teil oder Blatt |
+| b | Begründen Sie die Zuordnung zu Frage 3 und Frage 4 in je einem Satz. | 5 min | Zwei Begründungssätze |
+| c | Ordnen Sie die Arbeitsweise des Büros einer Reifegradstufe nach ISO 19650-1 zu. Das Büro modelliert in Revit und verschickt Pläne als PDF per E-Mail. | 5 min | Eine Stufe mit Begründung |
+| d | Formulieren Sie den Verweis auf ISO 19650 so, dass er im Vertrag eindeutig ist. | 3 min | Ein Satz mit Teil und Ausgabestand |
+
+??? punkt loesung "Musterlösung"
+    **Teil a**
+
+    | Nr. | Regelwerk |
+    | --- | --- |
+    | 1 | DIN EN ISO 19650-1, Abschnitt Begriffe |
+    | 2 | DIN EN ISO 19650-2, Prozessschritte der Mobilisierung |
+    | 3 | DIN EN ISO 19650-4, Prüfung vor dem Statuswechsel |
+    | 4 | DIN EN ISO 19650-5, schutzbedürftige Informationen |
+    | 5 | VDI 2552 Blatt 10, Aufbau des BAP |
+    | 6 | DIN EN 17412-1 für die Struktur der Informationstiefe, ergänzend VDI/bS 2552 Blatt 11.7 Türplanung |
+
+    Bei Frage 6 ist jede der beiden Angaben allein als richtig zu werten.
+
+    **Teil b**
+
+    - Frage 3: Teil 4 legt Kriterien fest, nach denen ein Informationscontainer vor dem Teilen oder Veröffentlichen geprüft wird.
+    - Frage 4: Der Lageplan der Einbruchmeldeanlage ist eine schutzbedürftige Information, deren Umgang Teil 5 regelt.
+
+    **Teil c**
+
+    Stufe 1. Das Büro arbeitet modellbasiert, tauscht aber Dateien ohne gemeinsame Regeln und ohne gemeinsame Datenumgebung aus.
+
+    **Teil d**
+
+    Beispiel: „Das Informationsmanagement erfolgt nach DIN EN ISO 19650-2:2019-08 in Verbindung mit den Auftraggeber-Informationsanforderungen in Anlage 3.“
+
+    **Bewertung**
+
+    | Teil | Punkte | Kriterium |
+    | --- | --- | --- |
+    | a | 6 | Je richtige Zuordnung 1 Punkt |
+    | b | 2 | Je Begründung 1 Punkt |
+    | c | 2 | 1 Punkt Stufe, 1 Punkt Begründung |
+    | d | 2 | 1 Punkt Teil, 1 Punkt Ausgabestand |
+    | Summe | 12 | Bestanden ab 7 Punkten |
+
+    Häufiger Fehler in Teil a: Studierende ordnen Frage 3 dem Teil 2 zu. Teil 2 nennt die Prüfung als Prozessschritt, die Prüfkriterien stehen in Teil 4.

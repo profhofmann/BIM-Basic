@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-size="14">
+<rect class="z-linie f-papier" x="20" y="60" width="190" height="170"/>
+<text class="z-fett" x="115" y="84" text-anchor="middle">PIM</text>
+<text class="z-klein" x="115" y="104" text-anchor="middle">Lieferphase</text>
+<line class="z-duenn" x1="36" y1="116" x2="194" y2="116"/>
+<text class="z-klein" x="36" y="138">Fachmodelle</text>
+<text class="z-klein" x="36" y="158">Pläne</text>
+<text class="z-klein" x="36" y="178">Kollisionsberichte</text>
+<text class="z-klein" x="36" y="198">Protokolle, E-Mails</text>
+<text class="z-klein" x="36" y="218">Terminpläne</text>
+<rect class="z-linie f-papier" x="310" y="60" width="190" height="170"/>
+<text class="z-fett" x="405" y="84" text-anchor="middle">AIM</text>
+<text class="z-klein" x="405" y="104" text-anchor="middle">Betriebsphase</text>
+<line class="z-duenn" x1="326" y1="116" x2="484" y2="116"/>
+<text class="z-klein" x="326" y="138">Raumdaten</text>
+<text class="z-klein" x="326" y="158">Anlagendaten</text>
+<text class="z-klein" x="326" y="178">Wartungsintervalle</text>
+<text class="z-klein" x="326" y="198">Bestandsmodell</text>
+<text class="z-klein" x="326" y="218">Wartungsprotokolle</text>
+<g class="schritt">
+<path class="z-rot" d="M150 60 C 190 30, 330 30, 370 54" fill="none"/>
+<polygon class="f-rot" points="370,60 362,46 376,48"/>
+<text class="z-fett z-rot-t" x="260" y="18" text-anchor="middle">Übergabe: festgelegter Teil des PIM</text>
+</g>
+<g class="schritt">
+<path class="z-linie" d="M370 230 C 330 276, 190 276, 150 236" fill="none"/>
+<polygon class="f-tusche" points="150,230 158,244 144,242"/>
+<text class="z-klein" x="260" y="292" text-anchor="middle">Umbau: AIM liefert die Ausgangsdaten für ein neues PIM</text>
+</g>
+</svg>

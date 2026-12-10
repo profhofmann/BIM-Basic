@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-size="14">
+<line class="z-linie" x1="50" y1="240" x2="500" y2="240"/>
+<line class="z-linie" x1="50" y1="240" x2="50" y2="30"/>
+<text class="z-klein" x="70" y="258" text-anchor="middle">1</text>
+<text class="z-klein" x="120" y="258" text-anchor="middle">2</text>
+<text class="z-klein" x="170" y="258" text-anchor="middle">3</text>
+<text class="z-klein" x="220" y="258" text-anchor="middle">4</text>
+<text class="z-klein" x="270" y="258" text-anchor="middle">5</text>
+<text class="z-klein" x="320" y="258" text-anchor="middle">6</text>
+<text class="z-klein" x="370" y="258" text-anchor="middle">7</text>
+<text class="z-klein" x="420" y="258" text-anchor="middle">8</text>
+<text class="z-klein" x="470" y="258" text-anchor="middle">9</text>
+<text class="z-klein" x="275" y="280" text-anchor="middle">Leistungsphasen</text>
+<path class="z-linie" d="M60 50 C 160 70, 260 190, 490 225" fill="none"/>
+<text class="z-klein" x="64" y="40">Beeinflussbarkeit der Kosten</text>
+<path class="z-strich" d="M60 230 C 260 220, 380 150, 490 50" fill="none"/>
+<text class="z-klein" x="490" y="40" text-anchor="end">Kosten einer Änderung</text>
+<g class="schritt">
+<path class="z-duenn" d="M60 238 C 200 236, 230 120, 280 120 C 330 120, 360 236, 490 238" fill="none"/>
+<text class="z-klein" x="300" y="112">Aufwand ohne BIM</text>
+</g>
+<g class="schritt">
+<path class="z-rot" d="M60 238 C 110 236, 130 100, 175 100 C 220 100, 260 236, 490 238" fill="none"/>
+<text class="z-klein z-rot-t" x="150" y="92" text-anchor="middle">Aufwand mit BIM</text>
+</g>
+</svg>
