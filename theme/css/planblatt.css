@@ -135,6 +135,8 @@ blockquote p:last-child{margin-bottom:0}
 mark{background:none;color:inherit;box-shadow:inset 0 -.45em 0 var(--rot-hell);font-weight:600}
 .pruefen,.hinweis-pruefen{color:var(--grau);font-size:.875rem}
 .pruefen::before{content:"["}.pruefen::after{content:"]"}
+html.vortrag .pruefen,html.vortrag .hinweis-pruefen{display:none}
+.blatt{overflow-wrap:break-word}
 
 /* Übung: Rotstift */
 .uebung .abschnitt-inhalt>h2{background:var(--rot);color:var(--papier);margin:0;padding:.65rem 1.1rem;font-size:1.5rem}
@@ -208,6 +210,7 @@ html.vortrag{font-size:clamp(17px,1.45vw,34px)}
   html.vortrag .titelfeld.aktiv{grid-template-columns:minmax(0,1fr)}
 }
 @media screen and (max-width:700px){
+  .blatt p,.blatt li,.blatt td,.blatt blockquote,.punkt>summary{hyphens:auto;-webkit-hyphens:auto}
   .abschnitt,.vortrag .abschnitt.aktiv{grid-template-columns:minmax(0,1fr)}
   .rand{padding:1.25rem 1.1rem 0;flex-direction:row;align-items:baseline;gap:.75rem}
   .zeitmarke{font-size:1.9rem}
