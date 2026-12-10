@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" font-size="14">
+<g class="schritt">
+<rect class="z-linie f-1" x="5" y="40" width="90" height="50"/>
+<text class="z-klein" x="50" y="62" text-anchor="middle">Zweck und</text>
+<text class="z-klein" x="50" y="78" text-anchor="middle">Genauigkeit</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="95" y1="65" x2="110" y2="65"/>
+<rect class="z-linie f-2" x="110" y="40" width="90" height="50"/>
+<text class="z-klein" x="155" y="62" text-anchor="middle">Scan vor Ort</text>
+<text class="z-klein" x="155" y="78" text-anchor="middle">mehrere Standpunkte</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="200" y1="65" x2="215" y2="65"/>
+<rect class="z-linie f-2" x="215" y="40" width="90" height="50"/>
+<text class="z-klein" x="260" y="62" text-anchor="middle">Registrierung</text>
+<text class="z-klein" x="260" y="78" text-anchor="middle">Punktwolke E57</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="305" y1="65" x2="320" y2="65"/>
+<rect class="z-linie f-3" x="320" y="40" width="90" height="50"/>
+<text class="z-klein" x="365" y="62" text-anchor="middle">Einfügen in</text>
+<text class="z-klein" x="365" y="78" text-anchor="middle">Revit (RCP)</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="410" y1="65" x2="425" y2="65"/>
+<rect class="z-linie f-rot" x="425" y="40" width="90" height="50"/>
+<text class="z-klein z-fett" x="470" y="62" text-anchor="middle">Bestandsmodell</text>
+<text class="z-klein" x="470" y="78" text-anchor="middle">Interpretation</text>
+</g>
+<text class="z-klein z-rot-t" x="260" y="120" text-anchor="middle">Messung</text>
+<line class="z-duenn z-rot" x1="110" y1="105" x2="410" y2="105"/>
+<text class="z-klein z-rot-t" x="470" y="120" text-anchor="middle">Modellierung</text>
+</svg>

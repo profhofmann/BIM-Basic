@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" font-size="14">
+<g class="schritt">
+<rect class="z-linie f-1" x="5" y="30" width="95" height="56"/>
+<text class="z-klein z-fett" x="52" y="52" text-anchor="middle">AIA und BAP</text>
+<text class="z-klein" x="52" y="70" text-anchor="middle">Eigenschaften</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="100" y1="58" x2="110" y2="58"/>
+<rect class="z-linie f-2" x="110" y="30" width="95" height="56"/>
+<text class="z-klein z-fett" x="157" y="52" text-anchor="middle">Modell</text>
+<text class="z-klein" x="157" y="70" text-anchor="middle">IFC mit Mengen</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="205" y1="58" x2="215" y2="58"/>
+<rect class="z-linie f-rot" x="215" y="30" width="95" height="56"/>
+<text class="z-klein z-fett" x="262" y="52" text-anchor="middle">Prüfung</text>
+<text class="z-klein" x="262" y="70" text-anchor="middle">Solibri</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="310" y1="58" x2="320" y2="58"/>
+<rect class="z-linie f-2" x="320" y="30" width="95" height="56"/>
+<text class="z-klein z-fett" x="367" y="52" text-anchor="middle">Zuordnung</text>
+<text class="z-klein" x="367" y="70" text-anchor="middle">NOVA AVA</text>
+</g>
+<g class="schritt">
+<line class="z-strich" x1="415" y1="58" x2="425" y2="58"/>
+<rect class="z-linie f-3" x="425" y="30" width="90" height="56"/>
+<text class="z-klein z-fett" x="470" y="52" text-anchor="middle">DIN 276</text>
+<text class="z-klein" x="470" y="70" text-anchor="middle">Kostenschätzung</text>
+</g>
+<g class="schritt">
+<path class="z-duenn z-rot" d="M262 86 V130 H157 V86"/>
+<text class="z-klein z-rot-t" x="210" y="148" text-anchor="middle">Mängel im Modell beheben, nicht in der AVA</text>
+</g>
+</svg>
