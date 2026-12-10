@@ -24,6 +24,10 @@ ablauf:
   - {start: 70, dauer: 10, titel: "Praxisproblem: Das Modell liegt 5.500 km entfernt"}
   - {start: 80, dauer: 45, titel: "Übung 08", art: uebung}
   - {start: 125, dauer: 10, titel: "Quiz"}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/08-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/08-seite.pdf"}
+  - {titel: "Übungsmaterial", datei: "../material/index.html"}
 quiz_zeit: 125
 quiz:
   - lo: "3.4"
@@ -186,16 +190,18 @@ Die Übung prüft die Lernziele 3.3, 3.4 und 5.5.
 ??? punkt "Material"
     Die Lehrperson stellt je Gruppe ein Dalux-Projekt mit Administratorrechten bereit. Im Ordner Eingang liegen sechs Dateien:
 
-    | Nr. | Datei | Beschreibung |
-    | --- | --- | --- |
-    | 1 | GS_ARC_GB_V03.ifc | Architekturmodell, von der Architektur geprüft, zur Koordination bestimmt |
-    | 2 | GS_TWP_GB_V02.ifc | Tragwerksmodell, in Bearbeitung, noch nicht geprüft |
-    | 3 | GS_TGA_GB_V04.ifc | TGA-Modell, exportiert mit „Gemeinsam genutzte Koordinaten“ |
-    | 4 | GS_KOORD_Protokoll_KB02_v1.pdf | Protokoll der 2. Koordinationsbesprechung, von allen bestätigt |
-    | 5 | GS_ARC_GB_V02.ifc | Architekturmodell, durch V03 ersetzt |
-    | 6 | GS_TGA_Sicherheitstechnik_v1.pdf | Plan der Einbruchmeldeanlage |
+    | Nr. | Datei | Revision | Beschreibung |
+    | --- | --- | --- | --- |
+    | 1 | GS-ARC-ZZ-ZZ-M3-A-0001.ifc | P03 | Architekturmodell, von der Architektur geprüft, zur Koordination bestimmt |
+    | 2 | GS-TWP-ZZ-ZZ-M3-S-0001.ifc | P02 | Tragwerksmodell, in Bearbeitung, noch nicht geprüft |
+    | 3 | GS-TGA-ZZ-ZZ-M3-M-0001.ifc | P04 | TGA-Modell, exportiert mit „Gemeinsam genutzte Koordinaten“ |
+    | 4 | GS-KOO-ZZ-ZZ-MI-B-0002.pdf | C01 | Protokoll der 2. Koordinationsbesprechung, von allen bestätigt |
+    | 5 | GS-ARC-ZZ-ZZ-M3-A-0001.ifc | P02 | Architekturmodell, durch P03 ersetzt |
+    | 6 | GS-TGA-ZZ-ZZ-DR-E-0101.pdf | P01 | Plan der Einbruchmeldeanlage |
 
-    Annahme: Die Lehrperson hat Datei 3 mit falscher Koordinatenbasis erzeugt. Ohne Zugang zu Dalux bearbeiten Sie die Teile a bis c auf Papier und Teil d anhand eines bereitgestellten Bildschirmfotos.
+    Die Dateien liegen unter [Übungsmaterial](../material/index.md). Datei 3 stammt aus dem Ordner `fehlerbild-lage`.
+
+    Ohne Zugang zu Dalux bearbeiten Sie die Teile a bis c auf Papier und Teil d anhand eines bereitgestellten Bildschirmfotos.
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
@@ -218,7 +224,7 @@ Die Übung prüft die Lernziele 3.3, 3.4 und 5.5.
     | 2 | In Bearbeitung | Das Modell ist ungeprüft und bleibt im eigenen Teilteam. |
     | 3 | In Bearbeitung | Das Modell erfüllt die Lageanforderung nicht und darf nicht geteilt werden. |
     | 4 | Veröffentlicht | Das Protokoll ist von allen bestätigt und gilt als verbindliche Grundlage. |
-    | 5 | Archiviert | Der Stand ist durch V03 ersetzt und dient nur noch als Nachweis. |
+    | 5 | Archiviert | Der Stand ist durch Revision P03 ersetzt und dient nur noch als Nachweis. |
     | 6 | Geteilt mit eingeschränktem Zugriff | Der Plan ist schutzbedürftig und nur für berechtigte Rollen sichtbar. |
 
     Für Datei 3 ist auch „Zurückweisung an die TGA-Planung“ richtig, wenn die Begründung den Lagefehler nennt.
@@ -229,7 +235,7 @@ Die Übung prüft die Lernziele 3.3, 3.4 und 5.5.
 
     **Teil d**
 
-    Befund: Das TGA-Modell liegt nicht im Projektbasispunkt, sondern weit außerhalb des Architekturmodells. Meldung, Beispiel: „Soll: TGA-Modell im Projektbasispunkt nach AIA-2, Export mit Koordinatenbasis Projekt-Basispunkt. Ist: Modell V04 liegt im Ursprung der Landeskoordinaten, vermutlich Export mit gemeinsam genutzten Koordinaten. Bitte korrigierte Revision bis Freitag, 12 Uhr, in der CDE teilen.“
+    Befund: Das TGA-Modell liegt nicht im Projektbasispunkt, sondern weit außerhalb des Architekturmodells. Meldung, Beispiel: „Soll: TGA-Modell im Projektbasispunkt nach AIA-2, Export mit Koordinatenbasis Projekt-Basispunkt. Ist: Modell in Revision P04 liegt im Ursprung der Landeskoordinaten, vermutlich Export mit gemeinsam genutzten Koordinaten. Bitte korrigierte Revision bis Freitag, 12 Uhr, in der CDE teilen.“
 
     **Teil e**
 

@@ -1,0 +1,9 @@
+Bauteil;Meilenstein;Merkmal;Datentyp;Prüfbedingung;Verantwortlich
+Raum;LPH 3;Raumnummer (Pset_SpaceCommon.Reference);Text;nicht leer;ARC
+Raum;LPH 3;Nutzungsart_DIN277;Text;Wert aus Liste NUF 1 bis NUF 7, TF, VF;ARC
+Raum;Übergabe;Bodenbelag;Text;nicht leer;ARC
+Tür;LPH 5;FireRating (Pset_DoorCommon);Text;Wert aus Liste T30, T90 oder leer;ARC
+Wand;LPH 5;FireRating (Pset_WallCommon);Text;nicht leer bei IsExternal = wahr;ARC
+Unterzug;LPH 5;LoadBearing (Pset_BeamCommon);Boolesch;wahr;TWP
+Brandschutzklappe;Übergabe;Wartungsintervall_Monate;Zahl;zwischen 1 und 24;Firma
+Lüftungsgerät;Übergabe;;;;

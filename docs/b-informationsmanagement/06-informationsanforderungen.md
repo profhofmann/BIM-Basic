@@ -21,6 +21,10 @@ ablauf:
   - {start: 45, dauer: 5, titel: "Praxisproblem: Anforderung ohne Prüfkriterium"}
   - {start: 50, dauer: 30, titel: "Übung 06", art: uebung}
   - {start: 80, dauer: 10, titel: "Quiz"}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/06-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/06-seite.pdf"}
+  - {titel: "Übungsmaterial", datei: "../material/index.html"}
 quiz_zeit: 80
 quiz:
   - lo: "3.1"
@@ -172,7 +176,7 @@ Die Übung prüft Lernziel 3.1.
 | c | Beurteilen Sie A3 und A6. Formulieren Sie A3 so um, dass die Anforderung prüfbar ist. | 8 min | Zwei Beurteilungen und ein Satz für A3 |
 | d | Legen Sie in Plannerly im Modul Scope die Anforderung A5 für das Bauteil Lüftungsgerät zum Meilenstein Übergabe an. Hinterlegen Sie für das Wartungsintervall eine Prüfbedingung. | 12 min | Bildschirmfoto der Scope-Zeile mit drei Merkmalen und Prüfbedingung |
 
-Annahme für Teil d: Jede Person arbeitet mit einem kostenfreien Plannerly-Konto. Die Lehrperson stellt eine Projektvorlage bereit. Ohne Zugang bearbeiten Sie Teil d als Tabelle mit den Spalten Bauteil, Meilenstein, Merkmal, Prüfbedingung, Verantwortlich.
+Annahme für Teil d: Jede Person arbeitet mit einem kostenfreien Plannerly-Konto. Die Lehrperson stellt eine Projektvorlage bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang bearbeiten Sie Teil d als Tabelle mit den Spalten Bauteil, Meilenstein, Merkmal, Prüfbedingung, Verantwortlich.
 
 ??? punkt loesung "Musterlösung"
     **Teil a**

@@ -18,6 +18,10 @@ ablauf:
   - {start: 40, dauer: 10, titel: Beispiel}
   - {start: 50, dauer: 30, titel: Übung 02, art: uebung}
   - {start: 80, dauer: 10, titel: Quiz}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/02-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/02-seite.pdf"}
+  - {titel: "Übungsmaterial", datei: "../material/index.html"}
 quiz_zeit: 80
 quiz:
   - lo: "1.4"
@@ -165,7 +169,7 @@ Die Übung prüft die Lernziele 1.4 und 1.6.
     | 9 | Bestandsmodell nach Fertigstellung (Ausführungsstand) |
     | 10 | Foto des Baufortschritts vom Rohbau 1. OG |
 
-    Für Teil d stellt die Lehrperson ein Übungsprojekt in Dalux mit aktivierten Statuswerten bereit. Ohne Zugang bearbeiten Sie Teil d an einem Bildschirmfoto der Dateiansicht.
+    Für Teil d stellt die Lehrperson ein Übungsprojekt in Dalux mit aktivierten Statuswerten bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang bearbeiten Sie Teil d an einem Bildschirmfoto der Dateiansicht.
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
@@ -196,7 +200,7 @@ Die Übung prüft die Lernziele 1.4 und 1.6.
 
     **Teil c.** Strukturiert sind 1, 4, 7 und 9. Unstrukturiert sind 2, 3, 5, 6, 8 und 10. Der Kollisionsbericht (2) ist strukturiert, wenn er als BCF-Datei vorliegt. Beide Antworten sind richtig, wenn das Format genannt wird.
 
-    **Teil d.** Die Werte hängen vom Übungsprojekt ab. Bewertet wird, ob alle vier Angaben aus den Metadaten stammen und nicht aus dem Dateinamen abgeleitet sind. Typisches Ergebnis: Name `GS-ARC-ZZ-ZZ-M3-A-0001.ifc`, Revision P02, Status Geteilt, Verfasser Architekturbüro.
+    **Teil d.** Die Werte hängen vom Übungsprojekt ab. Bewertet wird, ob alle vier Angaben aus den Metadaten stammen und nicht aus dem Dateinamen abgeleitet sind. Ergebnis im vorbereiteten Übungsprojekt: Name `GS-ARC-ZZ-ZZ-M3-A-0001.ifc`, Revision P02, Status Geteilt, Verfasser Architekturbüro.
 
     **Bewertung.** Teil a 5 Punkte (je zwei richtige Zuordnungen 1 Punkt), Teil b 3 Punkte, Teil c 2 Punkte (ab sieben richtigen 1 Punkt, ab neun 2 Punkte), Teil d 2 Punkte. Summe 12 Punkte, bestanden ab 7 Punkten.
 

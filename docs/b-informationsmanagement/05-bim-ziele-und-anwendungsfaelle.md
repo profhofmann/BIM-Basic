@@ -22,6 +22,9 @@ ablauf:
   - {start: 95, dauer: 25, titel: "Use Case Management von buildingSMART"}
   - {start: 120, dauer: 45, titel: "Übung 05", art: uebung}
   - {start: 165, dauer: 15, titel: "Quiz"}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/05-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/05-seite.pdf"}
 quiz_zeit: 165
 quiz:
   - frage: Welche Formulierung ist ein prüfbares BIM-Ziel?

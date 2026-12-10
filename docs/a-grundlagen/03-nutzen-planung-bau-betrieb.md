@@ -21,6 +21,10 @@ ablauf:
   - {start: 45, dauer: 10, titel: Betrieb}
   - {start: 55, dauer: 25, titel: Übung 03, art: uebung}
   - {start: 80, dauer: 10, titel: Quiz}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/03-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/03-seite.pdf"}
+  - {titel: "Übungsmaterial", datei: "../material/index.html"}
 quiz_zeit: 80
 quiz:
   - lo: "2.2"
@@ -73,7 +77,7 @@ quellen:
 
 ## Einstieg: Wer wusste es zuerst? {data-zeit="0" data-art="Einstieg"}
 
-Auf der Baustelle eines Laborneubaus passt ein Lüftungskanal nicht unter einen Unterzug im 1. Obergeschoss. Der Lüftungsbauer meldet den Konflikt am Montag. Bis zur Lösung stehen zwei Monteure drei Tage still.
+Auf der Baustelle einer Grundschule passt ein Lüftungskanal nicht unter einen Unterzug im 1. Obergeschoss. Der Lüftungsbauer meldet den Konflikt am Montag. Bis zur Lösung stehen zwei Monteure drei Tage still.
 
 ??? punkt "Notieren Sie, wer im Projekt den Konflikt am frühesten hätte erkennen können."
     Die TGA-Planung kannte die Kanalhöhe. Die Tragwerksplanung kannte die Unterzughöhe. Niemand hat beide Informationen zusammengeführt und geprüft.
@@ -120,7 +124,7 @@ Auf der Baustelle eines Laborneubaus passt ein Lüftungskanal nicht unter einen 
 
 ## 3 Vorführung in Solibri: Kollisionsprüfung {data-zeit="35" data-art="Beispiel"}
 
-Die Lehrperson öffnet in Solibri das Architekturmodell, das Tragwerksmodell und das TGA-Modell des Laborneubaus als IFC-Dateien. Notieren Sie, welche Angaben die Meldung zur Kollision enthält.
+Die Lehrperson öffnet in Solibri das Architekturmodell, das Tragwerksmodell und das TGA-Modell des Lehrprojekts Grundschule als IFC-Dateien ([Übungsmaterial](../material/index.md)). Notieren Sie, welche Angaben die Meldung zur Kollision enthält.
 
 ??? punkt "Solibri prüft die Modelle mit einem Regelsatz für Kollisionen zwischen Tragwerk und TGA."
     Die Modelle werden den Disziplinen Statik und Gebäudetechnik zugeordnet. Ohne diese Zuordnung prüft Solibri TGA nicht gegen Tragwerk. Die Prüfung meldet die Überschneidung von Lüftungskanal und Unterzug im 1. OG.

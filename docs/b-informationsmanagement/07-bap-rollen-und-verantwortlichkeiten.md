@@ -25,6 +25,10 @@ ablauf:
   - {start: 95, dauer: 15, titel: "Praxisproblem: Der Bruch zwischen AIA und BAP"}
   - {start: 110, dauer: 55, titel: "Übung 07", art: uebung}
   - {start: 165, dauer: 15, titel: "Quiz"}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/07-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/07-seite.pdf"}
+  - {titel: "Übungsmaterial", datei: "../material/index.html"}
 quiz_zeit: 165
 quiz:
   - lo: "3.2"
@@ -243,7 +247,7 @@ Die Übung prüft die Lernziele 3.2 und 3.5.
 | c | Prüfen Sie die RACI-Matrix auf die drei Regeln. Ergänzen Sie die fehlenden Einträge. | 15 min | Korrigierte Matrix mit acht Zeilen |
 | d | Berechnen Sie den KPI „Anteil der Zeilen mit genau einem A“ für die Matrix vor und nach Ihrer Korrektur. Übertragen Sie die korrigierte Matrix in Plannerly. | 15 min | Zwei Prozentwerte und Bildschirmfoto aus Plannerly |
 
-Annahme für Teil d: Die Lehrperson stellt ein Plannerly-Projekt mit den sieben Rollen bereit. Ohne Zugang genügen die beiden Prozentwerte und die Matrix als Tabelle.
+Für Teil d stellt die Lehrperson ein Plannerly-Projekt mit den sieben Rollen bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang genügen die beiden Prozentwerte und die Matrix als Tabelle.
 
 ??? punkt loesung "Musterlösung"
     **Teil a**

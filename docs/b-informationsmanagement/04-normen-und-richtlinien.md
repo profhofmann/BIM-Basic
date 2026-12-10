@@ -22,6 +22,9 @@ ablauf:
   - {start: 40, dauer: 10, titel: "Reifegrad des Informationsmanagements"}
   - {start: 50, dauer: 25, titel: "Übung 04", art: uebung}
   - {start: 75, dauer: 15, titel: "Quiz"}
+unterlagen:
+  - {titel: "Übungsblatt (PDF)", datei: "unterlagen/04-uebungsblatt.pdf"}
+  - {titel: "Seite als PDF", datei: "unterlagen/04-seite.pdf"}
 quiz_zeit: 75
 quiz:
   - lo: "1.3"
