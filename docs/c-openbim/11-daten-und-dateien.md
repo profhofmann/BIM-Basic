@@ -1,0 +1,193 @@
+---
+title: "Daten und Dateien: IFC, MVD, COBie und GAEB"
+teil: C
+teil_titel: openBIM
+seite: 11
+ue: 4
+einleitung: >-
+  „Schicken Sie uns das IFC“ ist in vielen Projekten die einzige Vorgabe zum Datenaustausch.
+  Diese Einheit zeigt, was eine IFC-Datei enthält und welche Angaben eine vollständige Vorgabe braucht.
+  Sie untersuchen ein Modell im Viewer, korrigieren einen Export in Revit und ordnen COBie und GAEB ein.
+zeichnung: abb/11-schema-datei.svg
+lernziele:
+  - {lo: "4.3", text: "IFC als offenes Datenmodell beschreiben und seine Vorteile für den Austausch benennen."}
+  - {lo: "4.3", text: "Schema, Datei und MVD voneinander unterscheiden."}
+  - {lo: "4.4", text: "Zweck und Nutzen einer MVD erklären."}
+  - {lo: "4.3", text: "aus einer IFC-Datei Version, räumliche Struktur und Merkmale eines Bauteils auslesen."}
+  - {lo: "4.3", text: "natives Format, IFC, COBie, GAEB und PDF nach Zweck und Inhalt abgrenzen."}
+ablauf:
+  - {start: 0, dauer: 10, titel: Einstieg}
+  - {start: 10, dauer: 100, titel: Inhalt}
+  - {start: 110, dauer: 60, titel: Übung 11, art: uebung}
+  - {start: 170, dauer: 10, titel: Quiz}
+quiz_zeit: 170
+quiz:
+  - lo: "4.3"
+    frage: Was beschreibt das IFC-Schema?
+    antworten:
+      - {text: "Die Klassen, Attribute und Beziehungen, mit denen Bauwerksinformationen abgebildet werden.", richtig: true, rueck: "Das Schema ist das Datenmodell. Die Datei enthält die Daten eines Projekts nach diesem Schema."}
+      - {text: "Die Dateiendung .ifc.", rueck: "Die Endung kennzeichnet die Datei, nicht das Schema."}
+      - {text: "Die Darstellung des Modells im Viewer.", rueck: "Die Darstellung ist Aufgabe des Viewers. Das Schema legt den Inhalt fest."}
+  - lo: "4.4"
+    frage: Warum ist die Vorgabe „IFC-Export“ ohne weitere Angaben nicht ausreichend?
+    antworten:
+      - {text: "Es fehlen IFC-Version und MVD. Erst beide zusammen legen fest, welche Inhalte übertragen werden.", richtig: true, rueck: "Eine vollständige Vorgabe lautet zum Beispiel IFC 4 Reference View."}
+      - {text: "Es fehlt die Angabe der Dateigröße.", rueck: "Die Dateigröße ist eine Folge des Inhalts, keine Vorgabe."}
+      - {text: "IFC darf nur aus Archicad exportiert werden.", rueck: "Zahlreiche Programme exportieren IFC. buildingSMART zertifiziert Exporte verschiedener Hersteller."}
+  - lo: "4.3"
+    frage: In einer IFC-Datei erscheinen alle Wände als IfcBuildingElementProxy. Was ist die wahrscheinlichste Ursache?
+    antworten:
+      - {text: "Die Zuordnung der Kategorien zu IFC-Klassen in der Exporteinstellung ist falsch.", richtig: true, rueck: "Die Autorensoftware ordnet ihre Kategorien beim Export IFC-Klassen zu. Fehlt die Zuordnung, entsteht ein Proxy."}
+      - {text: "IFC kennt keine Klasse für Wände.", rueck: "IFC enthält die Klasse IfcWall."}
+      - {text: "Der Viewer kann Wände nicht darstellen.", rueck: "Die Klasse steht in der Datei. Der Viewer zeigt an, was dort steht."}
+  - lo: "4.3"
+    frage: Ist jede Excel-Mappe mit Raum- und Bauteillisten eine COBie-Datei?
+    antworten:
+      - {text: "Nein. COBie legt Tabellenblätter, Spalten und Pflichtangaben fest. Nur eine Mappe nach dieser Struktur ist COBie.", richtig: true, rueck: "Die Tabellenmappe ist nur eine Darstellungsform von COBie."}
+      - {text: "Ja, sobald die Mappe Räume enthält.", rueck: "Räume allein genügen nicht. Entscheidend ist die festgelegte Struktur."}
+      - {text: "Ja, wenn die Mappe aus Revit exportiert wurde.", rueck: "Die Herkunft ist ohne Bedeutung. Entscheidend ist die Struktur."}
+  - lo: "4.3"
+    frage: Wofür wird GAEB verwendet?
+    antworten:
+      - {text: "Für den Austausch von Leistungsverzeichnissen, Angeboten und Aufträgen zwischen AVA-Programmen.", richtig: true, rueck: "GAEB ist der deutsche Standard für Ausschreibung, Vergabe und Abrechnung."}
+      - {text: "Für den Austausch von Bauwerksmodellen mit Geometrie.", rueck: "Bauwerksmodelle werden mit IFC ausgetauscht. GAEB enthält keine Bauteilgeometrie."}
+      - {text: "Für Abstimmungsthemen zwischen Fachplanern.", rueck: "Abstimmungsthemen werden mit BCF ausgetauscht."}
+begriffe:
+  - {begriff: IFC, text: "Industry Foundation Classes. Offenes Datenmodell für Bauwerksinformationen von buildingSMART, veröffentlicht als ISO 16739-1."}
+  - {begriff: Schema, text: "Festlegung der Klassen, Attribute und Beziehungen eines Datenmodells. Das IFC-Schema liegt in Versionen vor, zum Beispiel IFC 4 oder IFC 4.3."}
+  - {begriff: MVD, text: "Model View Definition. Festgelegter Ausschnitt aus dem IFC-Schema für einen Austauschzweck, zum Beispiel Reference View."}
+  - {begriff: Property Set, text: "Gruppe von Merkmalen an einem Objekt. Standardisierte Gruppen beginnen mit Pset_, zum Beispiel Pset_DoorCommon."}
+  - {begriff: GlobalId, text: "Eindeutige Kennung jedes IFC-Objekts mit 22 Zeichen. Sie bleibt über Exporte hinweg erhalten, wenn die Autorensoftware sie korrekt führt."}
+  - {begriff: COBie, text: "Construction Operations Building information exchange. Festgelegte Teilmenge von Informationen für die Übergabe an den Betrieb."}
+  - {begriff: GAEB, text: "Austauschformat des Gemeinsamen Ausschusses Elektronik im Bauwesen für Leistungsverzeichnisse in Ausschreibung, Vergabe und Abrechnung."}
+quellen:
+  - {text: "ISO 16739-1:2024 Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries", pruefen: "Titel und Übernahme als DIN EN ISO zu prüfen"}
+  - {text: "buildingSMART International: IFC 4.3 Dokumentation", url: "https://ifc43-docs.standards.buildingsmart.org/"}
+  - {text: "buildingSMART International: Model View Definitions", url: "https://technical.buildingsmart.org/standards/ifc/mvd/", pruefen: "Stand der MVD für IFC 4.3 zu prüfen"}
+  - {text: "GAEB Datenaustausch XML", url: "https://www.gaeb.de/", pruefen: "aktuelle Version zu prüfen"}
+  - {text: "Baustein „Daten und Dateien“ aus Uebergabe-BIM-Basic.md, Stand 08.12.2026", pruefen: "Abgleich mit dem Baustein ausstehend"}
+  - {text: "Deck 130 Offene Dateiformate GAEB, IFC, USD (Version 02.0)"}
+---
+
+## Einstieg: Eine Wand als Proxy {data-zeit="0" data-art="Einstieg"}
+
+??? punkt "Die Tragwerksplanung meldet, dass im IFC-Modell der Architektur keine Wände vorhanden sind."
+    Im Viewer sind die Wände sichtbar. Der Filter auf die Klasse IfcWall ergibt aber kein Ergebnis. Alle Wände stehen in der Klasse IfcBuildingElementProxy.
+
+??? punkt "Ein Proxy ist ein Bauteil ohne fachliche Bedeutung."
+    IFC verwendet die Klasse IfcBuildingElementProxy für Elemente, die keiner anderen Klasse zugeordnet sind. Die Geometrie ist vollständig, die Bedeutung fehlt. Mengenermittlung und Prüfregeln, die nach Wänden filtern, finden diese Elemente nicht.
+
+??? punkt "Die Ursache liegt im Export und nicht in der Datei."
+    Die Autorensoftware ordnet beim Export ihre Kategorien den IFC-Klassen zu. Ist diese Zuordnung falsch eingestellt, entsteht ein Proxy. Diese Einheit erklärt den Aufbau von IFC, damit Sie solche Fehler erkennen.
+
+## 1 Schema, Datei und MVD {data-zeit="10" data-art="Inhalt"}
+
+??? punkt "Das Schema legt fest, welche Klassen, Attribute und Beziehungen es gibt."
+    ![Das Schema IFC 4 enthält alle Klassen. Die MVD Reference View wählt einen Ausschnitt. Die Datei enthält die Projektdaten nach diesem Ausschnitt.](abb/11-schema-datei.svg){.abb}
+
+    Das IFC-Schema enthält Klassen wie IfcWall, IfcDoor und IfcSpace. Es legt zum Beispiel fest, dass eine Tür in einer Öffnung einer Wand sitzt. Verbreitete Versionen sind IFC 2x3, IFC 4 und IFC 4.3.
+
+??? punkt "Die Datei enthält die Daten eines Projekts nach einem Schema."
+    Eine IFC-Datei ist eine Textdatei mit der Endung .ifc. Jede Zeile beschreibt ein Objekt mit seinen Attributen. Die Kopfzeile nennt die verwendete Schemaversion. Neben .ifc gibt es die Varianten .ifcXML und .ifcZIP.
+
+??? punkt "Die MVD legt fest, welcher Ausschnitt des Schemas für einen Austauschzweck übertragen wird."
+    Das vollständige Schema ist für die meisten Austauschzwecke zu umfangreich. Die MVD Reference View überträgt Bauteile zur Koordination, ohne parametrische Weiterbearbeitung beim Empfänger. Die MVD Design Transfer View ist für die Weiterbearbeitung gedacht. <span class="pruefen">Stand der Austauschdefinitionen für IFC 4.3 zu prüfen</span>
+
+??? punkt "Eine vollständige Austauschvorgabe nennt Version und MVD."
+    Die Angabe „IFC 4 Reference View“ ist vollständig. Die Angabe „IFC“ ist es nicht. Merkmale, Klassifikation und Prüfregeln gehören zusätzlich in die AIA. Seite 12 zeigt, wie diese Anforderungen als IDS maschinenlesbar werden.
+
+??? punkt "IFC ist als internationale Norm veröffentlicht."
+    IFC 4.3 ist als ISO 16739-1:2024 veröffentlicht. IFC 4.3 erweitert das Schema um Infrastruktur wie Straßen, Brücken und Bahnanlagen. Für den Hochbau sind IFC 4 und IFC 4.3 weitgehend gleich aufgebaut.
+
+## 2 Aufbau eines IFC-Modells {data-zeit="40" data-art="Inhalt"}
+
+??? punkt "Ein IFC-Modell ist räumlich gegliedert."
+    Die oberste Ebene ist das Projekt. Darunter folgen Grundstück, Gebäude und Geschoss. Bauteile werden einem Geschoss zugeordnet. Fehlt diese Zuordnung, lassen sich Mengen nicht geschossweise auswerten.
+
+    | Ebene | IFC-Klasse | Beispiel |
+    | --- | --- | --- |
+    | Projekt | IfcProject | Neubau Kita Lindenweg |
+    | Grundstück | IfcSite | Flurstück 1234/5 |
+    | Gebäude | IfcBuilding | Haus A |
+    | Geschoss | IfcBuildingStorey | EG, 1. OG |
+    | Raum | IfcSpace | Gruppenraum 1.04 |
+    | Bauteil | IfcWall, IfcDoor, IfcSlab | Außenwand AW-01 |
+
+??? punkt "Jedes Bauteil gehört zu einer Klasse und kann einen Typ haben."
+    Die Klasse beschreibt die Art des Bauteils, zum Beispiel IfcDoor. Der Typ fasst gleiche Bauteile zusammen, zum Beispiel alle Türen T30 mit 1,01 m Breite. Merkmale am Typ gelten für alle Exemplare dieses Typs.
+
+??? punkt "Merkmale stehen in Gruppen, den Property Sets."
+    buildingSMART definiert Standardgruppen mit dem Präfix Pset_. Die Gruppe Pset_DoorCommon enthält zum Beispiel FireRating und IsExternal. Projektbezogene Merkmale stehen in eigenen Gruppen, deren Namen die AIA festlegen sollte.
+
+??? punkt "Mengen stehen in eigenen Gruppen, den Quantity Sets."
+    Die Gruppe Qto_WallBaseQuantities enthält zum Beispiel Länge, Höhe und Nettofläche einer Wand. Die Autorensoftware berechnet diese Werte beim Export. NOVA AVA und andere AVA-Programme lesen diese Mengen für die Kostenermittlung auf Seite 16.
+
+??? punkt "Die GlobalId macht jedes Objekt über Exporte hinweg wiedererkennbar."
+    Jedes IFC-Objekt hat eine eindeutige Kennung mit 22 Zeichen. BCF-Themen und Prüfberichte verweisen über diese Kennung auf Bauteile. Vergibt die Autorensoftware bei jedem Export neue Kennungen, gehen diese Verweise verloren.
+
+## 3 Export aus der Autorensoftware {data-zeit="70" data-art="Inhalt"}
+
+??? punkt "Die Exporteinstellung entscheidet über die Qualität der IFC-Datei."
+    In Revit legen Sie die Einstellung unter Datei, Exportieren, IFC fest. Dort wählen Sie Version und MVD und bestimmen, welche Merkmalgruppen und Mengen exportiert werden. Das Büro speichert eine geprüfte Einstellung als Vorlage.
+
+??? punkt "Die Zuordnung von Kategorien zu IFC-Klassen wird in einer Tabelle gepflegt."
+    Revit führt dafür eine Zuordnungstabelle für Kategorien. Einzelne Bauteile ordnen Sie über den Parameter IfcExportAs einer anderen Klasse zu. Das Proxy-Problem aus dem Einstieg lösen Sie an dieser Stelle.
+
+??? punkt praxis "Praxisproblem: Das Architekturmodell liegt im Koordinationsmodell 300 km neben dem Tragwerksmodell."
+    **Befund.** In Solibri oder Dalux erscheinen die Fachmodelle weit voneinander entfernt oder gegeneinander verdreht. Eine Kollisionsprüfung ist so nicht möglich.
+
+    **Ursache.** Ein Büro exportiert bezogen auf den internen Ursprung von Revit, das andere bezogen auf Landeskoordinaten. Beide Exporte sind für sich korrekt, passen aber nicht zusammen.
+
+    **Abhilfe.** Der BAP legt Projektnullpunkt, Koordinatensystem, Höhenbezug und Nordrichtung fest. Jedes Fachmodell enthält am Projektnullpunkt einen kleinen Kontrollkörper. In der Exporteinstellung wählen alle Büros dieselbe Koordinatenbasis und prüfen die Lage vor dem ersten Austausch.
+
+??? punkt "Jeden Export prüfen Sie vor dem Versand im Viewer."
+    Prüfen Sie mindestens Version, Lage, Geschossstruktur und die Klassen der wichtigsten Bauteile. Ein kostenfreier Viewer wie Solibri Anywhere oder der Dalux-Viewer genügt dafür. Seite 12 zeigt die regelbasierte Prüfung.
+
+## 4 COBie, GAEB und die Abgrenzung der Formate {data-zeit="85" data-art="Inhalt"}
+
+??? punkt "COBie übergibt die Informationen, die der Betrieb benötigt."
+    COBie enthält Räume, Bauteiltypen, Komponenten, Systeme, Hersteller und Wartungsangaben. COBie ist als Teilmenge von IFC definiert. Häufig wird COBie als Tabellenmappe mit festgelegten Blättern übergeben. Nur eine Mappe mit dieser Struktur ist COBie.
+
+??? punkt "GAEB ist der Standard für Leistungsverzeichnisse."
+    GAEB regelt den Austausch zwischen AVA-Programmen von der Ausschreibung bis zur Abrechnung. Jede Phase hat eine eigene Kennung, zum Beispiel X81 für das Leistungsverzeichnis und X84 für das Angebot. <span class="pruefen">aktuelle Version GAEB DA XML zu prüfen</span> GAEB enthält keine Bauteilgeometrie. NOVA AVA übernimmt Mengen aus dem IFC-Modell und gibt das Leistungsverzeichnis als GAEB-Datei aus.
+
+??? punkt "Jedes Format hat einen eigenen Zweck."
+    Ein Projekt benötigt in der Regel mehrere Formate nebeneinander. Die AIA legt fest, welches Format zu welchem Meilenstein geliefert wird.
+
+    | Format | Inhalt | Zweck | Bearbeitbar beim Empfänger |
+    | --- | --- | --- | --- |
+    | natives Format (RVT, PLN) | Modell mit Parametrik | Arbeit im eigenen Büro | nur mit derselben Software |
+    | IFC | Bauteile, Merkmale, Geometrie | Koordination, Prüfung, Übergabe | eingeschränkt |
+    | COBie | Räume, Typen, Komponenten, Wartung | Übergabe an den Betrieb | als Tabelle |
+    | GAEB | Leistungspositionen, Mengen, Preise | Ausschreibung, Vergabe, Abrechnung | in der AVA |
+    | PDF | Pläne und Dokumente | verbindliche Dokumentation | nein |
+
+## Übung 11: Ein IFC-Modell untersuchen {.uebung data-zeit="110" data-art="Übung" data-dauer="60 min, Einzelarbeit"}
+
+Die Übung prüft die Lernziele 4.3 und 4.4.
+
+??? punkt "Material: IFC-Datei, Viewer und Revit"
+    Sie verwenden die IFC-Datei aus Übung 10. Sie öffnen die Datei in Solibri Anywhere oder im Dalux-Viewer. Für Teil a öffnen Sie die Datei zusätzlich in einem Texteditor. Für Teil d benötigen Sie Revit mit dem Beispielprojekt.
+
+| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
+| --- | --- | --- | --- |
+| a | Ermitteln Sie aus der Kopfzeile der Datei die IFC-Version und die MVD. | 5 min | Version und MVD |
+| b | Ermitteln Sie im Viewer die Anzahl der Geschosse und deren Namen. | 10 min | Anzahl und Liste der Geschossnamen |
+| c | Wählen Sie eine Außentür. Notieren Sie Klasse, GlobalId und die Werte von FireRating und IsExternal aus Pset_DoorCommon. | 15 min | Vier Angaben zu einer Tür |
+| d | Ordnen Sie in Revit ein Geländer über IfcExportAs der Klasse IfcRailing zu. Exportieren Sie erneut und prüfen Sie die Klasse im Viewer. | 20 min | Klasse vor und nach der Änderung |
+| e | Begründen Sie, welches Format aus der Abgrenzungstabelle der Betreiber für die Wartungsplanung erhalten sollte. | 10 min | Ein Format mit Begründung in zwei Sätzen |
+
+??? punkt loesung "Musterlösung"
+    **Teil a.** Die Kopfzeile enthält die Angabe FILE_SCHEMA. Bei einem Export nach IFC 4 Reference View lautet sie FILE_SCHEMA(('IFC4')). Die MVD steht in der Angabe FILE_DESCRIPTION, zum Beispiel ViewDefinition [ReferenceView_V1.2]. <span class="pruefen">Schreibweise im aktuellen Revit-Export zu prüfen</span>
+
+    **Teil b.** Die Anzahl hängt vom Modell ab. Die Geschosse stehen im Modellbaum unter IfcBuilding. Richtig ist die vollständige Liste mit Namen. Englische Geschossnamen im Beispielprojekt sind kein Fehler der Bearbeitung. In einem deutschen Projekt regelt die Modellierungsrichtlinie die Benennung.
+
+    **Teil c.** Erwartet werden die Klasse IfcDoor, eine GlobalId mit 22 Zeichen und die beiden Merkmalwerte. Ein leeres FireRating ist ein Befund und kein Fehler der Bearbeitung. Es zeigt, dass das Merkmal im Revit-Modell nicht gepflegt oder nicht zugeordnet ist.
+
+    **Teil d.** Vor der Änderung erscheint das Geländer häufig als IfcBuildingElementProxy. Nach der Änderung erscheint es als IfcRailing. Der Vergleich beider Exporte im Viewer belegt die Wirkung der Einstellung.
+
+    **Teil e.** Der Betreiber sollte COBie erhalten. COBie enthält Typen, Komponenten, Hersteller und Wartungsangaben in festgelegter Struktur und lässt sich in ein CAFM-System übernehmen.
+
+    **Bewertung.** Teil a, b und e ergeben je 2 Punkte. Teil c ergibt 4 Punkte. Teil d ergibt 2 Punkte. Die Übung ist ab 7 von 12 Punkten bestanden.
+
+    **Häufiger Fehler in Teil c.** Studierende lesen den Wert aus einer projektbezogenen Gruppe statt aus Pset_DoorCommon. Der Wert kann gleich lauten, die Prüfregel auf Seite 12 findet ihn aber nur in der vereinbarten Gruppe.

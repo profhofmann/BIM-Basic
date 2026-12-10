@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="14" viewBox="0 0 520 200" role="img" aria-label="Kreislauf: AIA, IDS, IFC-Modell, Prüfbericht, BCF-Thema, zurück an die Autorensoftware">
+  <g class="schritt">
+    <rect x="10" y="30" width="80" height="44" class="z-linie f-1"/>
+    <text x="50" y="57" text-anchor="middle" class="z-fett">AIA</text>
+    <line x1="90" y1="52" x2="112" y2="52" class="z-linie"/>
+    <rect x="112" y="30" width="80" height="44" class="z-linie f-2"/>
+    <text x="152" y="57" text-anchor="middle" class="z-fett">IDS</text>
+  </g>
+  <g class="schritt">
+    <rect x="112" y="126" width="80" height="44" class="z-linie f-2"/>
+    <text x="152" y="153" text-anchor="middle" class="z-fett">IFC-Modell</text>
+    <line x1="192" y1="52" x2="228" y2="52" class="z-linie"/>
+    <line x1="192" y1="148" x2="228" y2="148" class="z-linie"/>
+    <line x1="228" y1="52" x2="228" y2="148" class="z-linie"/>
+    <line x1="228" y1="100" x2="250" y2="100" class="z-linie"/>
+    <rect x="250" y="78" width="90" height="44" class="z-linie f-3"/>
+    <text x="295" y="105" text-anchor="middle" class="z-fett">Prüfung</text>
+  </g>
+  <g class="schritt">
+    <line x1="340" y1="100" x2="362" y2="100" class="z-linie"/>
+    <rect x="362" y="78" width="70" height="44" class="z-rot f-rot-hell"/>
+    <text x="397" y="98" text-anchor="middle" class="z-fett">BCF</text>
+    <text x="397" y="114" text-anchor="middle" class="z-klein">Befund</text>
+  </g>
+  <g class="schritt">
+    <line x1="432" y1="100" x2="500" y2="100" class="z-rot"/>
+    <line x1="500" y1="100" x2="500" y2="190" class="z-rot"/>
+    <line x1="500" y1="190" x2="152" y2="190" class="z-rot"/>
+    <line x1="152" y1="190" x2="152" y2="170" class="z-rot"/>
+    <text x="330" y="184" text-anchor="middle" class="z-klein">Korrektur in der Autorensoftware, neue Modellfassung</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="14" viewBox="0 0 520 300" role="img" aria-label="Matrix mit den Achsen Closed BIM bis Open BIM und Little BIM bis Big BIM">
+  <line x1="100" y1="250" x2="500" y2="250" class="z-linie"/>
+  <line x1="100" y1="250" x2="100" y2="20" class="z-linie"/>
+  <text x="200" y="272" text-anchor="middle">Closed BIM</text>
+  <text x="400" y="272" text-anchor="middle">Open BIM</text>
+  <text x="300" y="292" text-anchor="middle" class="z-klein">Austausch: natives Format oder offener Standard</text>
+  <text x="90" y="195" text-anchor="end">Little</text>
+  <text x="90" y="80" text-anchor="end">Big</text>
+  <line x1="300" y1="250" x2="300" y2="20" class="z-strich"/>
+  <line x1="100" y1="135" x2="500" y2="135" class="z-strich"/>
+  <g class="schritt">
+    <rect x="110" y="145" width="180" height="95" class="z-duenn f-1"/>
+    <text x="200" y="185" text-anchor="middle" class="z-fett">ein Büro</text>
+    <text x="200" y="205" text-anchor="middle" class="z-klein">ein Hersteller</text>
+  </g>
+  <g class="schritt">
+    <rect x="110" y="30" width="180" height="95" class="z-duenn f-2"/>
+    <text x="200" y="70" text-anchor="middle" class="z-fett">alle Beteiligten</text>
+    <text x="200" y="90" text-anchor="middle" class="z-klein">ein Hersteller</text>
+  </g>
+  <g class="schritt">
+    <rect x="310" y="145" width="180" height="95" class="z-duenn f-1"/>
+    <text x="400" y="185" text-anchor="middle" class="z-fett">ein Büro</text>
+    <text x="400" y="205" text-anchor="middle" class="z-klein">offener Standard</text>
+  </g>
+  <g class="schritt">
+    <rect x="310" y="30" width="180" height="95" class="z-rot f-rot-hell"/>
+    <text x="400" y="70" text-anchor="middle" class="z-fett">alle Beteiligten</text>
+    <text x="400" y="90" text-anchor="middle" class="z-klein">offener Standard (openBIM)</text>
+  </g>
+</svg>
