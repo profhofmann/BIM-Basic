@@ -1,0 +1,45 @@
+site_name: BIM Basic
+site_description: Grundkurs BIM nach buildingSMART Foundation, THWS
+site_author: Prof. Christian Hofmann
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+strict: true
+
+theme:
+  name: null
+  custom_dir: theme
+  locale: de
+
+hooks:
+  - hooks/planblatt.py
+
+plugins: []
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - footnotes
+  - pymdownx.details
+  - toc:
+      permalink: false
+
+extra:
+  kurs: BIM Basic
+  untertitel: Grundkurs nach buildingSMART Foundation
+  seiten_gesamt: 17
+  # Die Navigation entsteht aus den Dateinamen. Bitte keinen nav-Abschnitt anlegen.
+  # true: Punkte sind beim Lesen aufgeklappt. false: Punkte sind zugeklappt.
+  punkte_offen: false
+  teile:
+    - {kennung: A, titel: Grundlagen, ordner: a-grundlagen/}
+    - {kennung: B, titel: Informationsmanagement, ordner: b-informationsmanagement/}
+    - {kennung: C, titel: openBIM, ordner: c-openbim/}
+    - {kennung: D, titel: Organisation, ordner: d-organisation/}
+    - {kennung: E, titel: Praxis, ordner: e-anwendungen/}
+    - {kennung: F, titel: Prüfung, ordner: f-pruefung/}
+
+exclude_docs: |
+  abb/

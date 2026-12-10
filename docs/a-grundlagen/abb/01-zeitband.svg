@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" font-size="14">
+<line class="z-hilfs" x1="170" y1="14" x2="170" y2="196"/>
+<text class="z-klein" x="170" y="216" font-size="13" text-anchor="middle">1960</text>
+<line class="z-hilfs" x1="280" y1="14" x2="280" y2="196"/>
+<text class="z-klein" x="280" y="216" font-size="13" text-anchor="middle">1970</text>
+<line class="z-hilfs" x1="390" y1="14" x2="390" y2="196"/>
+<text class="z-klein" x="390" y="216" font-size="13" text-anchor="middle">1980</text>
+<line class="z-hilfs" x1="500" y1="14" x2="500" y2="196"/>
+<text class="z-klein" x="500" y="216" font-size="13" text-anchor="middle">1990</text>
+<line class="z-hilfs" x1="610" y1="14" x2="610" y2="196"/>
+<text class="z-klein" x="610" y="216" font-size="13" text-anchor="middle">2000</text>
+<line class="z-hilfs" x1="720" y1="14" x2="720" y2="196"/>
+<text class="z-klein" x="720" y="216" font-size="13" text-anchor="middle">2010</text>
+<line class="z-hilfs" x1="830" y1="14" x2="830" y2="196"/>
+<text class="z-klein" x="830" y="216" font-size="13" text-anchor="middle">2020</text>
+<line class="z-hilfs" x1="940" y1="14" x2="940" y2="196"/>
+<text class="z-klein" x="940" y="216" font-size="13" text-anchor="middle">2030</text>
+<line class="z-linie" x1="170" y1="196" x2="940" y2="196"/>
+<line class="z-strich" x1="896" y1="14" x2="896" y2="196"/>
+<text class="z-klein" x="902" y="24" font-size="13">heute</text>
+<g class="schritt"><text x="0" y="47" font-size="15">Zeichenstift</text><rect class="f-tusche" x="170" y="30" width="385" height="24"/></g>
+<g class="schritt"><text x="0" y="80" font-size="15">CAD 2D</text><rect class="f-tusche" x="500" y="63" width="396" height="24"/></g>
+<g class="schritt"><text x="0" y="113" font-size="15">CAD 3D</text><rect class="f-tusche" x="588" y="96" width="88" height="24"/></g>
+<g class="schritt"><text x="0" y="146" font-size="15">BIM als Werkzeug</text><rect class="f-tusche" x="643" y="129" width="253" height="24"/></g>
+<g class="schritt"><text class="z-fett" x="0" y="179" font-size="15">BIM als Methode</text><rect class="f-rot" x="687" y="162" width="209" height="24"/></g>
+</svg>

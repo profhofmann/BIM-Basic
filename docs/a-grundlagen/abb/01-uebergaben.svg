@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-size="14">
+<line class="z-duenn" x1="260" y1="38" x2="425.1" y2="115.4"/>
+<line class="z-duenn" x1="260" y1="38" x2="362" y2="240.6"/>
+<line class="z-duenn" x1="260" y1="38" x2="158" y2="240.6"/>
+<line class="z-duenn" x1="260" y1="38" x2="94.9" y2="115.4"/>
+<line class="z-duenn" x1="425.1" y1="115.4" x2="362" y2="240.6"/>
+<line class="z-duenn" x1="425.1" y1="115.4" x2="158" y2="240.6"/>
+<line class="z-duenn" x1="425.1" y1="115.4" x2="94.9" y2="115.4"/>
+<line class="z-duenn" x1="362" y1="240.6" x2="158" y2="240.6"/>
+<line class="z-duenn" x1="362" y1="240.6" x2="94.9" y2="115.4"/>
+<line class="z-duenn" x1="158" y1="240.6" x2="94.9" y2="115.4"/>
+<rect class="z-linie f-papier" x="194" y="21" width="132" height="34"/>
+<text class="z-fett" x="260" y="43" text-anchor="middle">Bauherr</text>
+<rect class="z-linie f-papier" x="359.1" y="98.4" width="132" height="34"/>
+<text class="z-fett" x="425.1" y="120.4" text-anchor="middle">Architektur</text>
+<rect class="z-linie f-papier" x="296" y="223.6" width="132" height="34"/>
+<text class="z-fett" x="362" y="245.6" text-anchor="middle">TGA-Planung</text>
+<rect class="z-linie f-papier" x="92" y="223.6" width="132" height="34"/>
+<text class="z-fett" x="158" y="245.6" text-anchor="middle">Ausführung</text>
+<rect class="z-linie f-papier" x="28.9" y="98.4" width="132" height="34"/>
+<text class="z-fett" x="94.9" y="120.4" text-anchor="middle">Tragwerksplanung</text>
+<text class="z-klein" x="260" y="292" text-anchor="middle">5 Beteiligte, 10 Verbindungen, je Verbindung ein eigener Stand</text>
+</svg>

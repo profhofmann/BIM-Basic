@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 70 735 250" font-size="14">
+<g>
+<line class="z-linie" x1="70" y1="175" x2="173.9" y2="235"/>
+<line class="z-linie" x1="49.2" y1="187" x2="153.1" y2="247"/>
+<line class="z-strich" x1="70" y1="175" x2="49.2" y2="187"/>
+<line class="z-strich" x1="173.9" y1="235" x2="153.1" y2="247"/>
+<text class="z-eng" x="112" y="292" font-size="17" text-anchor="middle">Linie</text>
+<text class="z-klein" x="112" y="311" text-anchor="middle">CAD 2D, ab 1990</text>
+</g>
+<g class="schritt">
+<polygon class="z-linie f-papier" points="265,85 368.9,145 348.1,157 244.2,97"/>
+<polygon class="z-linie f-papier" points="244.2,187 348.1,247 348.1,157 244.2,97"/>
+<polygon class="z-linie f-papier" points="368.9,235 348.1,247 348.1,157 368.9,145"/>
+<polyline class="z-strich" points="244.2,187 265,175 368.9,235"/>
+<line class="z-strich" x1="265" y1="175" x2="265" y2="85"/>
+<text class="z-eng" x="307" y="292" font-size="17" text-anchor="middle">Körper</text>
+<text class="z-klein" x="307" y="311" text-anchor="middle">CAD 3D, 1998 bis 2006</text>
+</g>
+<g class="schritt">
+<polygon class="z-linie f-1" points="460,85 563.9,145 543.1,157 439.2,97"/>
+<polygon class="z-linie f-2" points="439.2,187 543.1,247 543.1,157 439.2,97"/>
+<polygon class="z-linie f-3" points="563.9,235 543.1,247 543.1,157 563.9,145"/>
+<text class="z-eng" x="501" y="292" font-size="17" text-anchor="middle">Objekt</text>
+<text class="z-klein" x="501" y="311" text-anchor="middle">BIM, ab 2003</text>
+</g>
+<g class="schritt">
+<polyline class="z-rot" points="553,190 600,150 612,150" stroke-width="1.5"/>
+<circle class="f-rot" cx="553" cy="190" r="4"/>
+<rect class="z-rot f-papier" x="612" y="88" width="146" height="124" stroke-width="1.5"/>
+<text class="z-fett" x="622" y="110">IfcWall</text>
+<text x="622" y="132">Stahlbeton C30/37</text>
+<text x="622" y="152">Dicke 24 cm</text>
+<text x="622" y="172">REI 90</text>
+<text x="622" y="192">tragend</text>
+</g>
+</svg>

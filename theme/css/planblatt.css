@@ -1,0 +1,257 @@
+/* Planblatt-Vorlage BIM Basic
+   Leitidee: Die Seite ist ein Planblatt mit Plankopf, Legende und Rotstift.
+   Farben: Papier, Tusche, Stahlgrau für Bauteile, Rot für Übung und Hervorhebung.
+   Schrift: Barlow Semi Condensed (Überschriften, DIN-nah), Barlow (Text). */
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(../fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(../fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:500;font-display:swap;src:url(../fonts/barlow-semi-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(../fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(../fonts/barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
+
+:root{color-scheme:light;--tusche:#15191E;--papier:#FFFFFF;--grau:#4B535C;--hauch:#EEF0F2;--haarlinie:#C9CED4;--rot:#D42E12;--rot-d:#B3260E;--rot-hell:#FBE9E5;--stahl-1:#D9DEE4;--stahl-2:#9AA6B3;--stahl-3:#66727F;--eng:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;--text:"Barlow",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--tusche);font:1rem/1.6 var(--text);overflow-x:clip}
+a{color:var(--tusche);text-underline-offset:.15em}
+a:hover{color:var(--rot-d)}
+:focus-visible{outline:3px solid var(--rot);outline-offset:2px}
+h1,h2,h3{font-family:var(--eng);letter-spacing:-.01em;line-height:1.1;margin:0}
+p{margin:0 0 .75rem}
+.sprung{position:absolute;left:-999rem}
+.sprung:focus{left:1rem;top:1rem;background:var(--papier);padding:.5rem 1rem;z-index:10}
+
+/* Kopfzeile */
+.kopf{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 2rem;padding:.6rem max(1rem,3vw);border-bottom:1.5px solid var(--tusche)}
+.marke{font:700 1.4rem/1 var(--eng);text-decoration:none}
+.teile{display:flex;flex-wrap:wrap;font-size:.95rem}
+.teile a,.teile span{padding:.6rem .6rem;text-decoration:none}
+.teile .aktiv{font-weight:600;box-shadow:inset 0 -3px 0 var(--rot)}
+.teile .leer{color:var(--grau)}
+
+/* Blatt */
+.rahmen{max-width:79.5rem;margin:1.75rem auto 3rem;padding:0 1rem}
+.blatt{border:1.5px solid var(--tusche);padding:5px}
+.blatt-innen{border:1px solid var(--tusche)}
+.blatt-innen>*+*{border-top:1px solid var(--tusche)}
+.textblatt{padding:2rem 2.25rem}
+.textblatt>*{border:0!important;max-width:46rem}
+.textblatt h1{font-size:2.6rem;margin-bottom:1rem}
+.textblatt h2{font-size:1.6rem;margin:1.75rem 0 .5rem}
+.textblatt h3{font-size:1.25rem;margin:1.25rem 0 .4rem}
+.textblatt table,.textblatt pre{max-width:none}
+.blaettern{display:flex;justify-content:space-between;gap:1rem;margin-top:1.25rem;font-weight:600}
+
+/* Titelfeld mit Plankopf */
+.titelfeld{display:grid;grid-template-columns:minmax(0,1fr) 27rem}
+.titel{padding:2rem 2.25rem 1.25rem;display:flex;flex-direction:column;gap:.85rem}
+.ort{margin:0;color:var(--grau);font-size:.95rem}
+h1{font-size:clamp(2rem,6vw,3.25rem);font-weight:700;line-height:1.04;max-width:12em;overflow-wrap:anywhere}
+.einleitung{margin:0;font-size:1.125rem;max-width:34em}
+.zeichnung{margin:auto 0 0}
+.zeichnung svg{display:block;width:100%;height:auto}
+.plankopf{border-left:1px solid var(--tusche);display:flex;flex-direction:column}
+.felder{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.felder>div{padding:.6rem .9rem;border-bottom:1px solid var(--tusche)}
+.felder>div:nth-child(odd){border-right:1px solid var(--tusche)}
+.felder dt{color:var(--grau);font-size:.85rem;line-height:1.3}
+.felder dd{margin:0;font-weight:600}
+.feld{padding:1.1rem 1.25rem;border-bottom:1px solid var(--tusche)}
+.feld h2{font-size:1.375rem;margin-bottom:.6rem}
+.lernziele{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.35rem}
+.lo{font-size:.8rem;font-weight:600;color:var(--grau);white-space:nowrap}
+.massstab{display:flex;height:1.9rem;border:1px solid var(--tusche)}
+.massstab span+span{border-left:1px solid var(--tusche)}
+.massstab .voll{background:var(--tusche)}
+.massstab .uebung{background:var(--rot)}
+.ablauf{list-style:none;margin:.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem 1rem;font-size:.95rem}
+.ablauf .t{display:inline-block;min-width:2.1em;font-weight:600;font-variant-numeric:tabular-nums}
+.ablauf .uebung{color:var(--rot-d);font-weight:600}
+.knoepfe{display:flex;flex-wrap:wrap;gap:.6rem;border-bottom:0;margin-top:auto}
+.knopf{font:600 .95rem/1.2 var(--text);padding:.7rem 1rem;border:1.5px solid var(--tusche);background:var(--papier);color:var(--tusche);text-decoration:none;cursor:pointer;border-radius:0}
+.knopf:hover{background:var(--hauch);color:var(--tusche)}
+.knopf.voll{background:var(--tusche);color:var(--papier)}
+.knopf.voll:hover{background:var(--rot-d);border-color:var(--rot-d);color:var(--papier)}
+
+/* Abschnitte: beim Vortragen je eine Folie */
+.abschnitt{display:grid;grid-template-columns:8.5rem minmax(0,1fr)}
+.rand{padding:2rem 0 1.5rem 2.25rem;display:flex;flex-direction:column;gap:.2rem}
+.zeitmarke{font:700 2.5rem/1 var(--eng);font-variant-numeric:tabular-nums}
+.randtext{color:var(--grau);font-size:.9rem;line-height:1.3}
+.abschnitt-inhalt{padding:2rem 2.25rem 1.75rem 1rem}
+.abschnitt-inhalt>h2{font-size:1.875rem;margin-bottom:.9rem}
+.abschnitt-inhalt>p,.abschnitt-inhalt>ul,.abschnitt-inhalt>ol{max-width:44rem;font-size:1.0625rem}
+.vorspann{padding:1.5rem 2.25rem}
+
+/* Punkte: auf- und zuklappbar, beim Vortragen je ein Schritt */
+.punkt{border-top:1px solid var(--haarlinie)}
+.punkt:last-of-type{border-bottom:1px solid var(--haarlinie)}
+.punkt>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.9rem;align-items:start;padding:.8rem 0;font:600 1.3rem/1.25 var(--eng)}
+.punkt>summary::-webkit-details-marker{display:none}
+.punkt>summary::before{content:"";width:1.25rem;height:1.25rem;margin-top:.15rem;border:1.5px solid var(--tusche);background:linear-gradient(var(--tusche),var(--tusche)) center/.65rem 1.5px no-repeat,linear-gradient(var(--tusche),var(--tusche)) center/1.5px .65rem no-repeat}
+.punkt[open]>summary::before{background:linear-gradient(var(--papier),var(--papier)) center/.65rem 1.5px no-repeat,var(--tusche)}
+.punkt>summary:hover{color:var(--rot-d)}
+.punkt-inhalt{padding:.15rem 0 1.4rem 2.5rem;font-size:1.0625rem}
+.punkt-inhalt>*{max-width:40rem}
+.punkt-inhalt>:last-child{margin-bottom:0}
+.punkt-inhalt:has(>figure){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:2.5rem;align-items:start}
+.punkt-inhalt:has(>figure)>*{grid-column:1;max-width:none}
+.punkt-inhalt:has(>figure)>figure{grid-column:2;grid-row:1/span 12}
+.punkt-inhalt:has(>figure.breit){display:block}
+.punkt-inhalt>figure.breit{max-width:none}
+
+/* Zeichnungen */
+figure{margin:0}
+figure.abb svg{display:block;width:100%;height:auto}
+figcaption{color:var(--grau);font-size:.875rem;margin-top:.5rem}
+svg text{font-family:var(--text);fill:var(--tusche)}
+svg .z-eng{font-family:var(--eng);font-weight:600}
+svg .z-fett{font-weight:600}
+svg .z-klein{fill:var(--grau)}
+svg .z-weiss{fill:var(--papier)}
+svg .z-rot-t{fill:var(--rot-d);font-weight:600}
+svg .z-linie{fill:none;stroke:var(--tusche);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+svg .z-dick{fill:none;stroke:var(--tusche);stroke-width:3;stroke-linejoin:miter}
+svg .z-duenn{fill:none;stroke:var(--tusche);stroke-width:1}
+svg .z-strich{fill:none;stroke:var(--tusche);stroke-width:1;stroke-dasharray:4 4}
+svg .z-hilfs{fill:none;stroke:var(--haarlinie);stroke-width:1}
+svg .z-rot{fill:none;stroke:var(--rot);stroke-width:2}
+svg .f-papier{fill:var(--papier)}
+svg .f-tusche{fill:var(--tusche)}
+svg .f-rot{fill:var(--rot)}
+svg .f-rot-hell{fill:var(--rot-hell)}
+svg .f-hauch{fill:var(--hauch)}
+svg .f-1{fill:var(--stahl-1)}
+svg .f-2{fill:var(--stahl-2)}
+svg .f-3{fill:var(--stahl-3)}
+
+/* Tabellen, Zitate */
+.tabelle-rollen{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:1rem;margin:0 0 1rem}
+th{text-align:left;font-weight:600;border-bottom:1.5px solid var(--tusche);padding:.45rem .75rem .45rem 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--haarlinie);padding:.5rem .75rem .5rem 0;vertical-align:top}
+blockquote{margin:0 0 1rem;padding:.1rem 0 .1rem 1.1rem;border-left:3px solid var(--tusche);font-size:1.125rem;font-weight:500}
+blockquote p:last-child{margin-bottom:0}
+mark{background:none;color:inherit;box-shadow:inset 0 -.45em 0 var(--rot-hell);font-weight:600}
+.pruefen,.hinweis-pruefen{color:var(--grau);font-size:.875rem}
+.pruefen::before{content:"["}.pruefen::after{content:"]"}
+
+/* Übung: Rotstift */
+.uebung .abschnitt-inhalt>h2{background:var(--rot);color:var(--papier);margin:0;padding:.65rem 1.1rem;font-size:1.5rem}
+.uebung-rumpf{border:2px solid var(--rot);border-top:0;padding:1rem 1.1rem 1.1rem}
+.uebung-rumpf>p{max-width:44rem}
+.uebung-rumpf>:last-child{margin-bottom:0}
+.uebung .zeitmarke,.uebung .randtext{color:var(--rot-d)}
+.uebung-rumpf>table td:first-child,.uebung-rumpf>table th:first-child{font-weight:600;color:var(--rot-d);white-space:nowrap;padding-right:1.25rem}
+.antwortblatt{display:none}
+
+/* Quiz */
+.frage{border:0;margin:0 0 1.75rem;padding:0;max-width:46rem}
+.frage legend{padding:0;font:600 1.3rem/1.3 var(--eng);margin-bottom:.75rem}
+.fragenr{display:block;font:400 .9rem/1.4 var(--text);color:var(--grau)}
+.antworten{display:flex;flex-direction:column;gap:.5rem}
+.antwort{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.75rem;text-align:left;font:1.0625rem/1.4 var(--text);padding:.7rem .9rem;min-height:2.75rem;background:var(--papier);color:var(--tusche);border:1.5px solid var(--tusche);border-radius:0;cursor:pointer}
+.antwort:hover{background:var(--hauch)}
+.buchstabe{font-weight:600}
+.antwort.gewaehlt.richtig{background:var(--tusche);color:var(--papier)}
+.antwort.gewaehlt.falsch{border-color:var(--rot);box-shadow:inset 0 0 0 1.5px var(--rot);text-decoration:line-through;text-decoration-color:var(--rot)}
+.antwort.aufloesung{box-shadow:inset 0 0 0 1.5px var(--tusche)}
+.rueckmeldung{margin:.6rem 0 0;min-height:1.6em}
+.loesungszeile{display:none}
+
+/* Legende, Quellen */
+.begriffe{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1rem 2rem}
+.begriffe dt{font-weight:600}
+.begriffe dd{margin:0;font-size:.95rem}
+.quellen ul{margin:0;padding-left:1.1rem;font-size:.95rem;max-width:52rem}
+.legende .abschnitt-inhalt>h2,.quellen .abschnitt-inhalt>h2{font-size:1.375rem}
+
+/* Vortragsleiste */
+.vortragsleiste{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:1.5rem;padding:.5rem max(1rem,3vw);background:var(--tusche);color:var(--papier);font-size:.8rem;z-index:5}
+.vortragsleiste[hidden]{display:none}
+.vl-stand{margin-left:auto;font-variant-numeric:tabular-nums}
+.vl-knoepfe{display:flex;gap:.4rem}
+.vortragsleiste button{font:600 .8rem/1 var(--text);padding:.55rem .8rem;background:transparent;color:var(--papier);border:1px solid var(--stahl-3);border-radius:0;cursor:pointer}
+.vortragsleiste button:hover{background:var(--papier);color:var(--tusche)}
+
+/* Vortragsmodus: ein Abschnitt je Bildschirm, Punkte erscheinen schrittweise */
+html.vortrag{font-size:clamp(17px,1.45vw,34px)}
+.vortrag body{overflow:hidden}
+.vortrag .kopf,.vortrag .blaettern,.vortrag .legende,.vortrag .quellen,.vortrag .knoepfe,.vortrag .vorspann,.vortrag .sprung{display:none}
+.vortrag .rahmen{max-width:none;margin:0;padding:0}
+.vortrag .blatt,.vortrag .blatt-innen{border:0;padding:0}
+.vortrag .folie{display:none;border:0}
+.vortrag .folie.aktiv{display:grid;height:calc(100vh - 2.6rem);height:calc(100dvh - 2.6rem);overflow-y:auto;align-content:start}
+.vortrag .titelfeld.aktiv{align-content:stretch;grid-template-columns:minmax(0,1fr) 24rem}
+.vortrag .titel{padding:2.5rem 3rem 1.5rem;justify-content:center}
+.vortrag .zeichnung{margin:1rem 0 0}
+.vortrag .plankopf{justify-content:center}
+.vortrag .feld:last-of-type{border-bottom:0}
+.vortrag .felder>div:nth-child(-n+2){border-top:1px solid var(--tusche)}
+.vortrag .abschnitt.aktiv{grid-template-columns:7rem minmax(0,1fr)}
+.vortrag .rand{padding:2.2rem 0 0 2.5rem}
+.vortrag .abschnitt-inhalt{padding:2.2rem 3rem 2rem 1rem}
+.vortrag .abschnitt-inhalt>h2{font-size:2.3rem;margin-bottom:1rem}
+.vortrag .punkt>summary{font-size:1.45rem;padding:.6rem 0}
+.vortrag .punkt-inhalt{padding-bottom:1rem}
+.vortrag .schritt.noch-nicht{display:none}
+.vortrag svg .schritt.noch-nicht{display:inline;visibility:hidden}
+.vortrag .schritt.vorbei{display:none}
+.vortrag .frage{max-width:52rem}
+
+/* Schmale Bildschirme */
+@media screen and (max-width:1000px){
+  .titelfeld{grid-template-columns:minmax(0,1fr)}
+  .plankopf{border-left:0;border-top:1px solid var(--tusche)}
+  .punkt-inhalt:has(>figure){display:block}
+  .punkt-inhalt>figure{margin-top:1rem}
+  html.vortrag .titelfeld.aktiv{grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (max-width:700px){
+  .abschnitt,.vortrag .abschnitt.aktiv{grid-template-columns:minmax(0,1fr)}
+  .rand{padding:1.25rem 1.1rem 0;flex-direction:row;align-items:baseline;gap:.75rem}
+  .zeitmarke{font-size:1.9rem}
+  .abschnitt-inhalt,.vortrag .abschnitt-inhalt{padding:.75rem 1.1rem 1.5rem}
+  .uebung .abschnitt-inhalt{padding:.75rem 1.1rem 1.5rem}
+  .titel{padding:1.5rem 1.1rem 1rem}
+  .punkt-inhalt{padding-left:0}
+  .vl-seite{display:none}
+  table{font-size:.9rem}
+  .stapel thead{display:none}
+  .stapel tr{display:block;padding:.5rem 0;border-bottom:1px solid var(--haarlinie)}
+  .stapel td{display:block;border:0;padding:.1rem 0}
+}
+
+/* Druck: alle Punkte offen, ohne Bedienelemente */
+@page{size:A4;margin:12mm}
+@media print{
+  html{font-size:10.5px}
+  .kopf,.blaettern,.knoepfe,.vortragsleiste,.sprung{display:none!important}
+  .rahmen{margin:0;padding:0;max-width:none}
+  .punkt,.frage,figure,tr,.begriffe>div{break-inside:avoid}
+  h2,summary{break-after:avoid}
+  .antwort{border-width:1px;min-height:0;padding:.35rem .6rem}
+  .loesungszeile{display:block;color:var(--grau);font-size:.9rem}
+  .rueckmeldung{display:none}
+  a{text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* Druck des Übungsblatts: nur die Übung, ohne Musterlösung, mit Antwortfeldern */
+.druck-uebung .folie:not(.uebung),.druck-uebung .legende,.druck-uebung .quellen,.druck-uebung .loesung,.druck-uebung .kopf,.druck-uebung .blaettern{display:none!important}
+.druck-uebung .blatt-kopfzeile{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 1.1rem;font-size:.95rem}
+.druck-uebung .antwortblatt{display:block;padding-top:1rem;padding-bottom:1.25rem}
+.antwortblatt h3{font-size:1.2rem;margin:.75rem 0 0}
+.antwortblatt .zeile{height:2.1rem;border-bottom:1px solid var(--stahl-2)}
+
+/* Praxisproblem: Punkt mit Rotstift */
+.punkt.praxis>summary{color:var(--rot-d)}
+.punkt.praxis>summary::before{border-color:var(--rot);background:linear-gradient(var(--rot),var(--rot)) center/.65rem 1.5px no-repeat,linear-gradient(var(--rot),var(--rot)) center/1.5px .65rem no-repeat}
+.punkt.praxis[open]>summary::before{background:linear-gradient(var(--papier),var(--papier)) center/.65rem 1.5px no-repeat,var(--rot)}
+
+/* Textseiten: Code und Listen */
+code{font:.9em/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--hauch);padding:.1em .3em}
+pre{background:var(--hauch);padding:1rem 1.1rem;overflow-x:auto;margin:0 0 1rem}
+pre code{background:none;padding:0;font-size:.85rem;line-height:1.5}
+.textblatt ul,.textblatt ol{padding-left:1.25rem}
+.textblatt li{margin-bottom:.25rem}
+.uebung-rumpf>table td:nth-child(3),.uebung-rumpf>table th:nth-child(3){white-space:nowrap}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 315" font-size="14">
+<text class="z-klein" x="64" y="61" font-size="12" text-anchor="middle">2.01</text>
+<text class="" x="64" y="78" font-size="13" text-anchor="middle">Büro</text>
+<text class="z-klein" x="64" y="95" font-size="13" text-anchor="middle">20,00 m²</text>
+<line class="z-linie" x1="108" y1="20" x2="108" y2="130" stroke-width="2"/>
+<text class="z-klein" x="152" y="61" font-size="12" text-anchor="middle">2.02</text>
+<text class="" x="152" y="78" font-size="13" text-anchor="middle">Büro</text>
+<text class="z-klein" x="152" y="95" font-size="13" text-anchor="middle">20,00 m²</text>
+<line class="z-linie" x1="196" y1="20" x2="196" y2="130" stroke-width="2"/>
+<text class="z-klein" x="251" y="61" font-size="12" text-anchor="middle">2.03</text>
+<text class="" x="251" y="78" font-size="13" text-anchor="middle">Büro</text>
+<text class="z-klein" x="251" y="95" font-size="13" text-anchor="middle">25,00 m²</text>
+<line class="z-linie" x1="306" y1="20" x2="306" y2="130" stroke-width="2"/>
+<rect class="f-rot-hell" x="306" y="20" width="154" height="110"/>
+<text class="z-klein" x="383" y="61" font-size="12" text-anchor="middle">2.04</text>
+<text class="z-fett" x="383" y="78" font-size="13" text-anchor="middle">Besprechung</text>
+<text class="z-rot-t" x="383" y="95" font-size="13" text-anchor="middle">35,00 m²</text>
+<text class="z-klein" x="86" y="209.5" font-size="12" text-anchor="middle">2.06</text>
+<text class="" x="86" y="226.5" font-size="13" text-anchor="middle">Büro</text>
+<text class="z-klein" x="86" y="243.5" font-size="13" text-anchor="middle">27,00 m²</text>
+<line class="z-linie" x1="152" y1="174" x2="152" y2="273" stroke-width="2"/>
+<rect class="f-rot-hell" x="152" y="174" width="110" height="99"/>
+<text class="z-klein" x="207" y="209.5" font-size="12" text-anchor="middle">2.07</text>
+<text class="z-fett" x="207" y="226.5" font-size="13" text-anchor="middle">Besprechung</text>
+<text class="z-rot-t" x="207" y="243.5" font-size="13" text-anchor="middle">22,50 m²</text>
+<line class="z-linie" x1="262" y1="174" x2="262" y2="273" stroke-width="2"/>
+<text class="z-klein" x="295" y="209.5" font-size="12" text-anchor="middle">2.08</text>
+<text class="" x="295" y="226.5" font-size="13" text-anchor="middle">Teeküche</text>
+<text class="z-klein" x="295" y="243.5" font-size="13" text-anchor="middle">13,50 m²</text>
+<line class="z-linie" x1="328" y1="174" x2="328" y2="273" stroke-width="2"/>
+<text class="z-klein" x="394" y="209.5" font-size="12" text-anchor="middle">2.09</text>
+<text class="" x="394" y="226.5" font-size="13" text-anchor="middle">Büro</text>
+<text class="z-klein" x="394" y="243.5" font-size="13" text-anchor="middle">27,00 m²</text>
+<text class="z-klein" x="240" y="156" font-size="12" text-anchor="middle">2.05 Flur, 40,00 m²</text>
+<line class="z-linie" x1="20" y1="130" x2="460" y2="130" stroke-width="2"/>
+<line class="z-linie" x1="20" y1="174" x2="460" y2="174" stroke-width="2"/>
+<line x1="70" y1="130" x2="90" y2="130" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 70 130 L 70 110 A 20 20 0 0 1 90 130"/>
+<line x1="158" y1="130" x2="178" y2="130" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 158 130 L 158 110 A 20 20 0 0 1 178 130"/>
+<line x1="266" y1="130" x2="286" y2="130" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 266 130 L 266 110 A 20 20 0 0 1 286 130"/>
+<line x1="320" y1="130" x2="340" y2="130" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 320 130 L 320 110 A 20 20 0 0 1 340 130"/>
+<line x1="110" y1="174" x2="130" y2="174" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 110 174 L 110 194 A 20 20 0 0 0 130 174"/>
+<line x1="164" y1="174" x2="184" y2="174" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 164 174 L 164 194 A 20 20 0 0 0 184 174"/>
+<line x1="276" y1="174" x2="296" y2="174" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 276 174 L 276 194 A 20 20 0 0 0 296 174"/>
+<line x1="342" y1="174" x2="362" y2="174" stroke="#FFFFFF" stroke-width="4"/>
+<path class="z-duenn" d="M 342 174 L 342 194 A 20 20 0 0 0 362 174"/>
+<rect class="z-dick" x="20" y="20" width="440" height="253"/>
+<line class="z-linie" x1="20" y1="299" x2="130" y2="299"/>
+<line class="z-duenn" x1="20" y1="295" x2="20" y2="303"/>
+<line class="z-duenn" x1="42" y1="295" x2="42" y2="303"/>
+<line class="z-duenn" x1="64" y1="295" x2="64" y2="303"/>
+<line class="z-duenn" x1="86" y1="295" x2="86" y2="303"/>
+<line class="z-duenn" x1="108" y1="295" x2="108" y2="303"/>
+<line class="z-duenn" x1="130" y1="295" x2="130" y2="303"/>
+<text class="z-klein" x="138" y="303" font-size="12">5 m</text>
+<text class="z-klein" x="460" y="303" font-size="12" text-anchor="end">Grundriss 2. Obergeschoss, Planstand unbekannt</text>
+</svg>

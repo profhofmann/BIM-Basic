@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-size="14">
+<line class="z-rot" x1="260" y1="38" x2="260" y2="150"/>
+<line class="z-rot" x1="425.1" y1="115.4" x2="260" y2="150"/>
+<line class="z-rot" x1="362" y1="240.6" x2="260" y2="150"/>
+<line class="z-rot" x1="158" y1="240.6" x2="260" y2="150"/>
+<line class="z-rot" x1="94.9" y1="115.4" x2="260" y2="150"/>
+<rect class="z-linie f-papier" x="194" y="21" width="132" height="34"/>
+<text class="z-fett" x="260" y="43" text-anchor="middle">Bauherr</text>
+<rect class="z-linie f-papier" x="359.1" y="98.4" width="132" height="34"/>
+<text class="z-fett" x="425.1" y="120.4" text-anchor="middle">Architektur</text>
+<rect class="z-linie f-papier" x="296" y="223.6" width="132" height="34"/>
+<text class="z-fett" x="362" y="245.6" text-anchor="middle">TGA-Planung</text>
+<rect class="z-linie f-papier" x="92" y="223.6" width="132" height="34"/>
+<text class="z-fett" x="158" y="245.6" text-anchor="middle">Ausführung</text>
+<rect class="z-linie f-papier" x="28.9" y="98.4" width="132" height="34"/>
+<text class="z-fett" x="94.9" y="120.4" text-anchor="middle">Tragwerksplanung</text>
+<rect class="f-rot" x="168" y="124" width="184" height="52"/>
+<text class="z-fett z-weiss" x="260" y="147" text-anchor="middle">Gemeinsame</text>
+<text class="z-fett z-weiss" x="260" y="165" text-anchor="middle">Datengrundlage</text>
+<text class="z-klein" x="260" y="292" text-anchor="middle">5 Beteiligte, 5 Verbindungen, ein abgestimmter Stand</text>
+</svg>

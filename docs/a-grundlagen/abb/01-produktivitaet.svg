@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 176" font-size="14">
+<text class="z-fett" x="0" y="16">Wachstum der Arbeitsproduktivität je Jahr</text>
+<text class="z-klein" x="0" y="36" font-size="13">weltweit, 1995 bis 2014</text>
+<rect class="f-rot" x="0" y="56" width="125" height="38"/>
+<text class="z-eng" x="137" y="83" font-size="24">1,0 %</text>
+<text x="214" y="82">Bauwirtschaft</text>
+<rect class="f-tusche" x="0" y="110" width="350" height="38"/>
+<text class="z-eng" x="362" y="137" font-size="24">2,8 %</text>
+<text x="439" y="136" font-size="13">Gesamt-</text>
+<text x="439" y="152" font-size="13">wirtschaft</text>
+<line class="z-linie" x1="0" y1="50" x2="0" y2="154"/>
+</svg>
