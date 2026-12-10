@@ -10,7 +10,7 @@ Der Schritt von der AIA zum BAP ist in Projekten eine häufige Fehlerquelle. Sei
 | Angabe | Festlegung |
 | --- | --- |
 | Rolle | Auftragnehmer (Teile a bis f), Auftraggeber (Teil g), Federführung Rolle 2, für Teil f Rolle 4 |
-| Werkzeuge | Plannerly (Dokumente, Scope, Zeitplan), Dalux (CDE und Abgabe) |
+| Werkzeuge | Plannerly (Module Docs, Scope und File Manager), Dalux (CDE und Abgabe) |
 | Abgabe Rückfragen | Teil a spätestens fünf Kalendertage nach Erhalt der AIA, Datei GS-KOO-ZZ-ZZ-CO-B-0001.pdf |
 | Abgabe Antworten | Teil g spätestens drei Kalendertage nach Erhalt der Rückfragen |
 | Abgabe BAP | vor Block 5, Datei GS-KOO-ZZ-ZZ-SP-B-0002.pdf |
@@ -29,7 +29,7 @@ Der Schritt von der AIA zum BAP ist in Projekten eine häufige Fehlerquelle. Sei
 | a | Prüfen Sie die erhaltene AIA Anforderung für Anforderung. Erfassen Sie jede Unklarheit als Rückfrage mit Art des Bruchs, Lösungsvorschlag und Frist. | 120 min | Rückfragenliste mit mindestens fünf Rückfragen |
 | b | Erstellen Sie in Plannerly den BAP mit einer Abgleichtabelle. Die Tabelle ordnet jeder Anforderung der AIA die Festlegung im BAP zu. | 180 min | Abgleichtabelle ohne Anforderung ohne Antwort |
 | c | Ergänzen Sie die RACI-Matrix um die Lieferungen der Meilensteine 4 bis 6. Prüfen Sie jede Zeile auf genau ein A. | 60 min | RACI-Matrix und KPI „Anteil der Zeilen mit genau einem A“ |
-| d | Erstellen Sie den Lieferplan in Plannerly. Jede Lieferung nennt Dateiname, verantwortliche Rolle, Termin und Zielstatus. | 60 min | Lieferplan mit allen Lieferungen bis Meilenstein 6 |
+| d | Erstellen Sie den Lieferplan in Plannerly im Modul File Manager. Jede Lieferung nennt Dateiname, verantwortliche Rolle, Termin und Zielstatus. | 60 min | Lieferplan mit allen Lieferungen bis Meilenstein 6 |
 | e | Legen Sie die Modellierungsrichtlinie für Revit fest: Projektbasispunkt und gemeinsame Koordinaten, Prüfwürfel, Geschosse, Einheiten, Merkmale mit Eigenschaftssatz und Einstellungen des IFC-Exports. | 90 min | Modellierungsrichtlinie als Kapitel des BAP |
 | f | Richten Sie Ihr Dalux-Projekt nach dem BAP ein: Ordner, Statuswerte, Benutzergruppen und Zugriffsrechte. | 60 min | Rechtematrix und Bildschirmfoto der Ordnerstruktur im BAP |
 | g | Beantworten Sie als Auftraggeber die Rückfragen der Partnergruppe zu Ihrer AIA. Treffen Sie zu jeder Rückfrage eine Entscheidung. | 60 min | Antwortliste mit einer Entscheidung je Rückfrage |

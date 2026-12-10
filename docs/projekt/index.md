@@ -48,7 +48,7 @@ Federführung bedeutet, dass die Person das Ergebnis vorlegt und in der Abschlus
 
 | Werkzeug | Aufgabe im Projekt | Kursseiten |
 | --- | --- | --- |
-| Plannerly | Ziele, Anwendungsfälle, AIA, BAP, Informationsanforderungen je Bauteil (Modul Scope), Lieferplan, Prüfung gegen Anforderungen (Modul Verify) | 05, 06, 07, 09 |
+| Plannerly | Ziele, Anwendungsfälle, AIA und BAP (Modul Docs), Informationsanforderungen je Bauteil (Modul Scope), Lieferplan (Modul File Manager), Prüfung gegen Anforderungen (Modul Verify) | 05, 06, 07, 09 |
 | Dalux | CDE mit Statuswerten, Abgabe aller Ergebnisse, Modellansicht, Themen zur Abstimmung | 08, 12 |
 | Revit | Architekturmodell, gemeinsame Koordinaten, IFC-Export | 09, 11 |
 | Solibri Office | Lageprüfung, Prüfung gegen IDS, Kollisionsprüfung, BCF-Themen, Mengenauswertung | 03, 12, 16 |
@@ -73,6 +73,8 @@ Jeder Meilenstein folgt auf die Kursblöcke, deren Inhalte er anwendet. Die Abga
 Der Gesamtaufwand beträgt rund 72 Stunden je Gruppe, also rund 18 Stunden je Person. Die Schätzung ist nach dem ersten Durchlauf an der tatsächlichen Bearbeitungszeit zu prüfen.
 
 ## Abgabe über die CDE
+
+Für die Projektaufgabe gilt eine Spielregel: Was nicht in Dalux steht, ist nicht geschehen. Private Messenger sind für Projektinformationen ausgeschlossen.
 
 Sie geben alle Ergebnisse in Ihrem Dalux-Projekt im Ordner 07_ABGABE ab. Eine Abgabe gilt als erfolgt, wenn die Datei den Status Geteilt trägt. Dateien in einem anderen Ordner, per E-Mail oder per Messenger gelten als nicht abgegeben.
 

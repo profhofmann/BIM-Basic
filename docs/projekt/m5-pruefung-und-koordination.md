@@ -37,5 +37,5 @@ Die IDS-Datei enthält sechs Grundanforderungen des Lehrprojekts: Prüfwürfel v
 - Eine Kollisionsprüfung mit Modellen in falscher Lage meldet keine Treffer. Dieses Ergebnis ist kein Nachweis für ein kollisionsfreies Projekt.
 - Solibri prüft nur Modelle gegeneinander, denen Sie eine Disziplin zugeordnet haben.
 - Ein Thema für ein Fachmodell der Lehrperson richten Sie an die Rolle TGA-Planung oder Tragwerksplanung. Die Lehrperson beantwortet das Thema in dieser Rolle.
-- Ob Dalux BCF-Dateien aus Solibri übernimmt, hängt von der Lizenz ab. Ist der Import nicht möglich, legen Sie das Thema in Dalux an und hängen die BCF-Datei an. <span class="pruefen">BCF-Import in der Dalux-Lizenz der Hochschule zu prüfen</span>
+- Solibri übergibt Themen über den BCF Live Connector an Dalux. Steht der Connector nicht zur Verfügung, legen Sie das Thema in Dalux an und hängen die BCF-Datei an. <span class="pruefen">BCF Live Connector in der Dalux-Lizenz der Hochschule zu prüfen</span>
 - Eine Information, die Sie außerhalb der CDE erhalten, ist für das Projekt erst gültig, wenn sie in der CDE geteilt ist.

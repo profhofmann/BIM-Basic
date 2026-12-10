@@ -8,7 +8,7 @@ Ihre Gruppe arbeitet in diesem Meilenstein als BIM-Management des Auftraggebers.
 | Angabe | Festlegung |
 | --- | --- |
 | Rolle | Auftraggeber, Federführung Rolle 1 |
-| Werkzeuge | Plannerly (Projekt GS, Bereich für Dokumente), Dalux (Abgabe) |
+| Werkzeuge | Plannerly (Projekt GS, Modul Docs), Dalux (Abgabe) |
 | Abgabe | vor Block 3, Datei GS-AG-ZZ-ZZ-SP-B-0001.pdf, Teil 1 |
 | Aufwand | rund 6 Stunden je Gruppe |
 

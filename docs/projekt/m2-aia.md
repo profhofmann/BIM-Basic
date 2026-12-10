@@ -8,7 +8,7 @@ Ihre Gruppe arbeitet weiter als BIM-Management des Auftraggebers. Sie leiten aus
 | Angabe | Festlegung |
 | --- | --- |
 | Rolle | Auftraggeber, Federführung Rolle 1 |
-| Werkzeuge | Plannerly (Dokumente und Modul Scope), Dalux (Abgabe) |
+| Werkzeuge | Plannerly (Module Docs und Scope), Dalux (Abgabe) |
 | Abgabe | vor Block 4, Datei GS-AG-ZZ-ZZ-SP-B-0001.pdf mit Teil 1 und Teil 2, dazu der Export der Scope-Tabelle als CSV |
 | Aufwand | rund 10 Stunden je Gruppe |
 

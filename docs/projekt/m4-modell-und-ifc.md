@@ -48,7 +48,8 @@ Fenster, Treppen und Ausbau sind nicht Teil der Aufgabe.
 Die Menüpfade gelten für Revit 2025 und können in anderen Versionen abweichen. <span class="pruefen">Menüpfade in der eingesetzten Revit-Version zu prüfen</span>
 
 - Gemeinsame Koordinaten weisen Sie über Verwalten, Koordinaten, „Koordinaten an Punkt angeben“ zu. Wählen Sie dafür den Schnittpunkt der Achsen A und 1 auf Ebene EG.
-- Im IFC-Export legt die Option Koordinatenbasis fest, ob Revit gemeinsame Koordinaten oder den internen Ursprung schreibt. Ihr BAP legt die Option fest.
+- Im IFC-Export legt die Option Koordinatenbasis fest, auf welchen Punkt Revit die Bauteilkoordinaten bezieht. Wählen Sie den Projekt-Basispunkt. Revit schreibt die Landeskoordinaten dann in die Georeferenzierung der Datei und nicht in die Bauteile.
+- Die Einstellung „Gemeinsam genutzte Koordinaten“ ist der häufigste Exportfehler. Die Bauteile tragen dann Koordinaten in Millionenhöhe. Das Modell liegt in anderen Programmen weit vom Gebäude entfernt. <span class="pruefen">Verhalten der Exportoptionen in der eingesetzten Revit-Version zu prüfen</span>
 - Basismengen schreibt Revit nur, wenn die Option „Basismengen exportieren“ aktiv ist. Ohne Basismengen fehlen in Meilenstein 6 die Mengen für die Kostenschätzung.
 - Eigene Eigenschaftssätze wie GS_Raum exportieren Sie über eine Zuordnungsdatei für benutzerdefinierte Eigenschaftssätze.
 - Revit rechnet intern in Fuß. Prüfen Sie nach dem Export, ob die IFC-Datei als Längeneinheit Meter oder Millimeter angibt.
