@@ -40,7 +40,7 @@
         <div><dt>Kursteil</dt><dd>{{ m.teil|e }} {{ m.teil_titel|e }}</dd></div>
         <div><dt>Seite</dt><dd>{{ '%02d'|format(m.seite) }} von {{ config.extra.seiten_gesamt }}</dd></div>
         <div><dt>Umfang</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
-        <div><dt>Lernziele bSI</dt><dd>{% for z in m.lernziele %}{% if z.lo %}{{ 'LO ' if loop.first }}{{ z.lo|e }}{{ ', ' if not loop.last }}{% endif %}{% endfor %}</dd></div>
+        <div><dt>Lernziele bSI</dt><dd>{% set los = (m.lernziele or [])|selectattr('lo')|map(attribute='lo')|unique|list %}{% if los %}LO {{ los|join(', ')|e }}{% else %}ohne{% endif %}</dd></div>
       </dl>
       {% if m.lernziele %}
       <div class="feld">

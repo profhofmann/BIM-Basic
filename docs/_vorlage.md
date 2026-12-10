@@ -106,6 +106,8 @@ Ein Praxisproblem zeigt einen typischen Fehler aus Projekten und Werkzeugen, zum
 - Die Zeichnung steht als eigener Absatz. Die Vorlage bettet das SVG in die Seite ein. In einem Punkt steht sie rechts neben dem Text.
 - `{.abb .breit}` setzt die Zeichnung über die volle Breite.
 - Das SVG hat eine `viewBox` von etwa 520 Einheiten Breite (volle Breite: 960) und `font-size="14"`. Es enthält keine Leerzeilen.
+- Die Kopfzeichnung (`zeichnung` in den Kopfdaten) hat eine `viewBox` von etwa 735 Einheiten Breite und 250 Einheiten Höhe. Eine breitere `viewBox` verkleinert Schrift und Linien im Titelfeld.
+- Ein Lernziel ohne `lo` ist zulässig. Der Plankopf nennt jede LO-Nummer einmal.
 - Das SVG verwendet die Klassen der Vorlage statt eigener Farben und Schriften: Linien `z-linie`, `z-duenn`, `z-dick`, `z-strich`, `z-hilfs`, `z-rot`. Flächen `f-papier`, `f-hauch`, `f-1`, `f-2`, `f-3`, `f-tusche`, `f-rot`, `f-rot-hell`. Text `z-fett`, `z-eng`, `z-klein`, `z-rot-t`, `z-weiss`.
 - Rot kennzeichnet genau das, worauf die Aussage des Punkts zielt.
 - Elemente mit `class="schritt"` erscheinen im Vortrag nacheinander.
