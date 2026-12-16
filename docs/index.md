@@ -33,7 +33,7 @@ Eine UE dauert 45 Minuten. In der Foundation lesen Sie die Inhaltsteile einer Se
 | 07 | [BAP, Rollen und Verantwortlichkeiten](b-informationsmanagement/07-bap-rollen-und-verantwortlichkeiten.md) | 4 UE | Termin 2 |
 | 07a | [Rechtliche Aspekte](b-informationsmanagement/07a-rechtliche-aspekte.md) | 2 UE | Termin 2 |
 | 08 | [CDE, Informationsaustausch und Informationssicherheit](b-informationsmanagement/08-cde-informationsaustausch-und-sicherheit.md) | 3 UE | Termin 2 |
-| 09 | [Informationstiefe: LOIN, LOD, LoG und LoI](b-informationsmanagement/09-informationstiefe.md) | 3 UE | Termin 2 |
+| 09 | [Informationstiefe: LOIN, LOG, LOI und LOD](b-informationsmanagement/09-informationstiefe.md) | 3 UE | Termin 2 |
 | 10 | [buildingSMART und openBIM](c-openbim/10-buildingsmart-und-openbim.md) | 2 UE | Termin 3 |
 | 11 | [Daten und Dateien: IFC, MVD, COBie und GAEB](c-openbim/11-daten-und-dateien.md) | 4 UE | Termin 3 |
 | 12 | [Prüfen und Abstimmen: IDS, BCF und bSDD](c-openbim/12-pruefen-und-abstimmen.md) | 3 UE | Termin 3 |
