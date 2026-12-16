@@ -109,7 +109,14 @@ def _abschnitte(inhalt):
     return "\n".join(ausgabe)
 
 
+PRUEFEN = re.compile(r'\s*<span class="pruefen">.*?</span>', re.S)
+
+
 def on_page_content(inhalt, page, config, files):
+    # Prüfvermerke sind Arbeitsnotizen der Lehrenden. In den Kursform-Websites
+    # für Studierende erscheinen sie nicht, nur in der Gesamtfassung.
+    if (config.get("extra") or {}).get("kursform"):
+        inhalt = PRUEFEN.sub("", inhalt)
     ordner = os.path.dirname(page.file.abs_src_path)
     inhalt = _abbildungen(inhalt, ordner)
     if "seite" not in page.meta:

@@ -169,7 +169,7 @@
     <div class="abschnitt-inhalt">
       <h2 id="quellen">Quellen</h2>
       <ul>
-        {% for q in m.quellen %}<li>{% if q.url %}<a href="{{ q.url|e }}">{{ q.text|e }}</a>{% else %}{{ q.text|e }}{% endif %}{% if q.pruefen %} <span class="pruefen">{{ q.pruefen|e }}</span>{% endif %}</li>{% endfor %}
+        {% for q in m.quellen %}<li>{% if q.url %}<a href="{{ q.url|e }}">{{ q.text|e }}</a>{% else %}{{ q.text|e }}{% endif %}{% if q.pruefen and not fest %} <span class="pruefen">{{ q.pruefen|e }}</span>{% endif %}</li>{% endfor %}
       </ul>
     </div>
   </section>

@@ -438,3 +438,17 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 @media (prefers-reduced-motion:no-preference){.blatt figure.zeitbild img{transition:filter .2s}}
 .person-text h1 .zeile{display:block;white-space:nowrap}
 @media (max-width:700px){.person-text h1 .zeile{white-space:normal}}
+
+/* Zeitleiste der Abgaben: Termine und Abgaben abwechselnd auf einer Linie */
+.textblatt>ol.abgabenleiste,.abgabenleiste{max-width:none;list-style:none;margin:2rem 0 2.5rem;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:2px solid var(--tinte)}
+.abgabenleiste li{position:relative;margin:0;padding:1.4rem 1rem 0 0;display:flex;flex-direction:column;gap:.2rem;font-size:.9375rem;line-height:1.4;hyphens:manual}
+.abgabenleiste li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;box-sizing:border-box;border:2px solid var(--tinte);background:var(--papier)}
+.abgabenleiste li.termin::before{background:var(--tinte)}
+.abgabenleiste li.abgabe::before{background:var(--marker);border-radius:50%}
+.abgabenleiste strong{font:600 .8125rem/1.3 var(--mono);text-transform:none}
+.abgabenleiste .klein{color:var(--grau);font-size:.8125rem}
+@media (max-width:800px){
+  .textblatt>ol.abgabenleiste,.abgabenleiste{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--tinte);margin-left:7px;padding:0}
+  .abgabenleiste li{padding:0 0 1.25rem 1.5rem}
+  .abgabenleiste li::before{top:.2rem;left:-8px}
+}

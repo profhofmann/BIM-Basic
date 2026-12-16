@@ -18,6 +18,15 @@ Diese Fassung gilt für die Foundation mit drei Präsenzterminen. Sie verwendet 
 
 ## Abgaben
 
+<ol class="abgabenleiste">
+<li class="termin"><strong>Termin 1</strong><span>Kursauftakt und Start der Projektaufgabe</span></li>
+<li class="abgabe"><strong>Abgabe A1</strong><span>Ziele und AIA</span><span class="klein">Rolle Auftraggeber, ca. 11 h</span></li>
+<li class="termin"><strong>Termin 2</strong><span>Rückblick auf A1, Start von A2</span></li>
+<li class="abgabe"><strong>Abgabe A2</strong><span>BAP, CDE und IFC</span><span class="klein">Rolle Auftragnehmer, ca. 17 h</span></li>
+<li class="termin"><strong>Termin 3</strong><span>Rückblick auf A2, Start von A3</span></li>
+<li class="abgabe"><strong>Abgabe A3</strong><span>Prüfung und Abnahme</span><span class="klein">beide Rollen, ca. 13 h</span></li>
+</ol>
+
 | Abgabe | Rolle der Gruppe | Teilaufgaben | Kursseiten | Fällig | Aufwand |
 | --- | --- | --- | --- | --- | --- |
 | A1 Ziele und AIA | Auftraggeber | M1 a, b, d; M1 c nur für einen Anwendungsfall; M2 a, b, d, e | 03, 05, 06, 09 | vor Termin 2 | 11 h |
