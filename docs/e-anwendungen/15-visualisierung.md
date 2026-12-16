@@ -117,8 +117,19 @@ quellen:
 
 ## Ziel, Adressat und Methode {data-zeit="10" data-art="Inhalt"}
 
-??? punkt "Eine Visualisierung bereitet eine Entscheidung vor."
-    Sie beginnen mit der Frage, wer welche Entscheidung treffen soll. Daraus folgt, was die Darstellung zeigen muss. Alles Weitere ist Aufwand ohne Nutzen für diese Entscheidung.
+??? punkt "Visualisieren heißt, etwas für andere visuell wahrnehmbar zu machen."
+    Erste Gedanken, Konzepte oder Entwürfe werden mit unterschiedlichen Methoden veranschaulicht. Beispiele sind perspektivische Skizzen, Fotomontagen, Renderings, Augmented Reality, Virtual Reality und gebaute oder 3D-gedruckte Modelle. Alle Visualisierungsarten lassen sich miteinander kombinieren (Deck 080, Folien 4 und 7).
+
+    Visualisierung gilt als Anwendungsfall von BIM. Sie ist oft eine der ersten BIM-Anwendungen, weil die Software ausgereift ist. Bei richtiger Voreinstellung im Modell ist ein großer Teil der Arbeit bereits erledigt. Oft müssen nur noch Staffage wie Bäume, Menschen und Autos sowie Licht ergänzt werden (Deck 080, Folie 5).
+
+??? punkt "Eine Visualisierung verfolgt drei Ziele: Vermitteln, Kommunikation und Überzeugen."
+    | Ziel | Bedeutung |
+    | --- | --- |
+    | Vermitteln | Das häufigste Ziel. Das Gegenüber soll das eigene Konzept, die eigene Idee verstehen. |
+    | Kommunikation | Planer und Team verständigen sich mit der Visualisierung schneller und sehen selbst besser, was gefällt. Das reicht von der Raumwirkung ohne Material bis zur fotorealistischen Darstellung mit Material und Licht. |
+    | Überzeugen, Präsentieren, Vermarkten | Meist steht die Zustimmung des anderen im Vordergrund. Deshalb werden Visualisierungen in Präsentationen vor Kunden eingesetzt. |
+
+    Um ein Ziel zu erreichen, muss die Visualisierung beim Betrachter eine Wirkung erzielen. Wer die Visualisierung erstellt, beginnt deshalb mit der Frage, wer sie betrachtet (Deck 080, Folie 6).
 
 ??? punkt "Die Methoden reichen von der Skizze bis zum Echtzeit-Rendering."
     | Methode | Stärke | Grenze |
@@ -132,6 +143,9 @@ quellen:
 
 ??? punkt "Ein fotorealistisches Bild wirkt als Zusage."
     Laien lesen ein Rendering als verbindliches Ergebnis. Zeigt das Bild eine Holzfassade, erwartet der Bauherr eine Holzfassade. Für frühe Leistungsphasen ist deshalb eine abstrakte Darstellung oft ehrlicher. Sie kennzeichnet offene Entscheidungen als offen.
+
+??? punkt "Eine Visualisierung erzeugt immer Emotionen."
+    Ein Bild, ein Modell oder ein Film erzeugt Gefühle, die zu Zustimmung oder Ablehnung führen. Diese Wirkung lässt sich bis zu einem gewissen Grad steuern: über Licht, Staffage wie Menschen, Tiere und Pflanzen, Materialität, Wetter, Tageszeit und Fokussierung (Deck 080, Folie 14).
 
 ??? punkt "Für Fachplaner zählt die Information und nicht das Bild."
     Fachplaner benötigen Schnitte, Maße und Bauteilbezüge. Ein Viewer wie Dalux oder Solibri zeigt das Modell mit Bauteileigenschaften. Fachplaner klicken ein Bauteil an und lesen seine Eigenschaften ab. Diese Darstellung ersetzt in Koordinationsbesprechungen das gerenderte Bild.

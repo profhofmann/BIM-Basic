@@ -82,6 +82,9 @@ quellen:
 ??? punkt "Ein Modell enthält die Informationen, die zu einem Zeitpunkt für einen Zweck nötig sind."
     Ein Wettbewerbsmodell zeigt eine Außenwand als einfachen Körper. Ein Ausführungsmodell zeigt dieselbe Wand mit Schichten und Anschlüssen. Beide Modelle sind für ihren Zweck richtig. Fehler entstehen, wenn ein Beteiligter vom Modell mehr erwartet, als vereinbart wurde.
 
+??? punkt "Im Modell arbeiten Sie immer im Maßstab 1:1. An die Stelle des Maßstabs tritt die Detaillierung."
+    Ein Modell enthält am Anfang keine Informationen, es ist ein „weißer Raum“. In der 2D-Planung bestimmte der Maßstab, wie viel ein Plan zeigt. Einen Maßstab für die Informationsdichte gibt es nach HOAI nicht. Er wurde mit dem geometrischen Maßstab verbunden und vom Planer selbst festgelegt oder vom Auftraggeber vorgegeben. Für die Detaillierung von Geometrie, Information und Koordination gibt es weltweit noch unterschiedliche Begriffe (Deck 050, Folie 4).
+
 ??? punkt "Zu wenig Information verhindert eine Auswertung, zu viel Information kostet Planungszeit."
     Die Tragwerksplanung braucht in der Entwurfsplanung keine Türbeschläge. Wenn das Architekturbüro sie trotzdem modelliert, steigen Aufwand und Dateigröße. Fehlt dagegen die Angabe „tragend“ an einer Wand, kann die Tragwerksplanung das Modell nicht filtern.
 
@@ -197,6 +200,9 @@ quellen:
     | 300 | Größe, Form und Lage festgelegt | Lauf mit exakter Stufenanzahl und Laufbreite |
     | 400 | zusätzlich Angaben für Herstellung und Montage | Bewehrung, Auflager, Fugen |
 
+??? punkt "Neben LOG und LOI ist der Koordinationsstand eines Bauteils (LoC) bedeutend."
+    LoC steht für Level of Coordination. In vielen Dokumentationen ist der Koordinationsstand nicht Teil des LOD. Für einen klaren Leistungsstand im BIM-Prozess kann er aber bedeutend sein: Ein Bauteil ist erst dann belastbar, wenn es mit den anderen Fachmodellen abgestimmt ist (Deck 050, Folien 8 und 9). Die Stufe 350 des BIMForum greift diesen Gedanken auf. Das Schweizer Verständigungspapier kennt keine Stufe 350, weil es die Koordination voraussetzt (Deck 050, Folie 16).
+
 ??? punkt "Eine Stufenzahl beschreibt eine Detaillierungsstufe, aber keinen Informationsbedarf."
     Die Angabe „LOD 300“ sagt nicht, welche Merkmale eine Tür tragen muss. Zwei Büros lesen dieselbe Stufe deshalb unterschiedlich. Viele deutsche AIA verwenden trotzdem LOD-Stufen. Ergänzen Sie diese Stufen immer um eine LOIN-Angabe mit Merkmalliste je Anwendungsfall.
 
@@ -209,11 +215,19 @@ quellen:
 
     Viele Büros führen eine eigene Modellierungsrichtlinie. Die Abbildung zeigt das Beispiel eines Architekturbüros. Die Richtlinie eines Projekts geht der Büroregel vor, wenn der BAP das festlegt.
 
+??? punkt "Es gibt allgemeine, bürospezifische und projektspezifische Modellierungsrichtlinien."
+    Allgemeine Modellierungsrichtlinien stammen von Softwarefirmen, Verbänden und Organisationen. Bürospezifische Richtlinien gelten im eigenen Büro. Auftraggeber- oder projektspezifische Richtlinien gelten für ein Projekt. Für die Zusammenarbeit mit externen Planungspartnern gibt es noch keine allgemeingültige Modellierungsrichtlinie. Eine Modellierungsrichtlinie regelt typischerweise die Benennung der Elemente, den Schichtenaufbau, Parametrik und Property Sets, die Modellierungstiefe (LOG) und den Datenaustausch (IFC). Die Richtlinie erstellt und schreibt die BIM-Koordination fort (Deck 050, Folien 25 und 26; Deck 020, Folie 36).
+
 ??? punkt "Ein Bauteil wird nur so genau dargestellt, wie die Planung entschieden ist."
     Ein hoch detailliertes Bauteil erweckt den Eindruck einer festgelegten Planung. Wenn der Wandaufbau noch offen ist, sollte die Wand keine Schichten zeigen. Andernfalls übernehmen Beteiligte Annahmen als feste Planung.
 
 ??? punkt "Die Unsicherheit eines Bauteils kennzeichnen Sie im Modell als Merkmal."
     DIN EN ISO 7817-1 verlangt in Abschnitt 6.1, dass Status, Toleranz, Genauigkeit und Zuverlässigkeit über Metadaten verwaltet werden. Manche Projekte verwenden dafür ein Merkmal „Planungsstand“ mit den Werten „Annahme“ und „abgestimmt“. Der Empfänger erkennt damit, welchen Werten er vertrauen kann. Die Regel gehört in die Modellierungsrichtlinie.
+
+??? punkt "In der Praxis bleibt oft unklar, wie tief modelliert wird."
+    Typische Fragen sind: Wird die Fase am Betonfertigteil modelliert? Werden Bewehrungseisen und Körbe modelliert? Werden PE-Folie und Abdichtungsfolien modelliert? Werden alle Aussparungen und Schlitze modelliert? Wo liegt die Schnittstelle zwischen Autorenprogramm und AVA-Software? Büros und Anwender müssen solche Fragen oft selbst in Pilotprojekten klären. Hilfreich sind Schulungsvideos mit Best-Practice-Beispielen und mehr Klarheit in den Normen.
+
+    Eine Frage ist eindeutig zu beantworten: Alle Schlitze und Durchbrüche werden modelliert und sind damit im Modell verortet (Deck 050, Folie 27).
 
 ??? punkt praxis "Praxisproblem: Die AIA verlangt LOD 300, der BAP übernimmt die Zahl ohne Merkmalliste."
     **Befund.** Zum Ende der Leistungsphase 3 importiert die Kostenplanung das Modell in NOVA AVA. Die Wände tragen keine Kostengruppe nach DIN 276, und die Zuordnung zu Kostenelementen scheitert. Das Büro verweist darauf, dass das Modell LOD 300 erfüllt.

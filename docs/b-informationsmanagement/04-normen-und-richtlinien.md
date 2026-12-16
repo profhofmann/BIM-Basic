@@ -93,6 +93,8 @@ quellen:
 ??? punkt "BIM-Normen entstehen auf drei Ebenen: international bei ISO, europäisch bei CEN und national bei DIN."
     Bei ISO bearbeitet das Komitee ISO/TC 59/SC 13 die Normen zum Informationsmanagement. Bei CEN ist das Komitee CEN/TC 442 zuständig. Bei DIN spiegelt ein Arbeitsausschuss im Normenausschuss Bauwesen diese Arbeit <span class="pruefen">zu prüfen</span>. Eine Norm mit dem Kürzel DIN EN ISO gilt auf allen drei Ebenen.
 
+    Der Fachbereich BIM bei DIN gliedert seine Arbeit in vier Arbeitsausschüsse: Strategie, Terminologie und Infrastruktur; Datenaustausch; Informationsmanagement mit BIM; Datenstrukturen für BIM-Kataloge (Deck 030, Folie 5). Alle derzeit gültigen und in Bearbeitung befindlichen Normen und Richtlinien listet buildingSMART Deutschland unter buildingsmart.de/normen-und-richtlinien. Über die Bibliothek der Hochschule haben Sie kostenlos Zugriff auf alle Normen.
+
 ??? punkt "VDI-Richtlinien ergänzen die Normen um Festlegungen für die deutsche Praxis."
     Der Verein Deutscher Ingenieure gibt mit VDI 2552 eine Richtlinienreihe zu BIM heraus. Einige Blätter entstehen gemeinsam mit buildingSMART Deutschland oder mit DIN. Das erkennen Sie an Kürzeln wie VDI/bS oder VDI/DIN.
 
@@ -126,8 +128,19 @@ quellen:
 ??? punkt "Teil 2 beschreibt die Prozessschritte der Lieferphase von der Bewertung des Bedarfs bis zum Projektabschluss."
     Die Schritte reichen von der Festlegung der Anforderungen über Ausschreibung, Beauftragung und Mobilisierung bis zur gemeinsamen Erzeugung der Informationen und zur Übergabe. Für jeden Schritt nennt Teil 2 die verantwortliche Partei. Die Seiten 06 und 07 greifen diese Schritte auf.
 
+??? punkt "Abschnitt 5.1.9 von Teil 2 verlangt, dass das Projektteam seine Kompetenz und Befähigung nachweist."
+    Das Team muss zeigen, dass es die Anforderungen fachlich und organisatorisch erfüllen kann. Abschnitt 5.1.9 ist die Grundlage für Kompetenzabfragen in Vergaben, für Rollenbeschreibungen und für nachvollziehbare Qualifikationskriterien. Es geht dabei nicht nur um Softwarekenntnis. Es geht um die Fähigkeit, den Informationsprozess einzuhalten. Die Mobilisierung ist der Start des Systems. Dort entscheidet sich der Projekterfolg (Deck 035, Folien 18 und 19).
+
+??? punkt "Teil 3 überträgt die Logik auf die Betriebsphase."
+    Projekte sind phasenorientiert, der Betrieb ist ereignisorientiert. Informationsbedarfe entstehen durch Wartungszyklen, Störungen, Umbauten, Inspektionen oder Compliance-Anforderungen. Das AIM ist im Betrieb die zentrale Informationsbasis. Es wird fortgeschrieben und muss organisatorisch gepflegt werden, mit Verantwortlichkeiten und Prozessen (Deck 035, Folien 21 und 22).
+
 ??? punkt "Teil 4 regelt, wie ein Informationscontainer vor dem Statuswechsel geprüft wird."
     Ein Informationscontainer wird geprüft, bevor er geteilt oder veröffentlicht wird. Teil 4 legt Kriterien für diese Prüfung fest. Die Prüfung verhindert, dass ungeprüfte Stände in den Umlauf gelangen (Seite 08).
+
+??? punkt "Die Teile wirken zusammen: Teil 1 ist die Sprache, Teil 2 und 3 sind die Prozesse, Teil 4 sichert die Qualität, Teil 5 die Sicherheit."
+    Teil 1 definiert Begriffe, Prinzipien und die Informationslogik. Teil 2 und Teil 3 setzen den Prozess im Projekt und im Betrieb um. Teil 4 sichert die Qualität an den Austauschpunkten. Teil 5 ergänzt Sicherheitsanforderungen (Deck 035, Folie 26).
+
+    Für die Praxis folgen daraus drei Kernaussagen (Deck 035, Folie 27). Erstens: Ohne klar definierte AIA gibt es keinen steuerbaren Prozess, und BIM wird zur Modellierungsübung. Zweitens: Die Mobilisierung ist ernst zu nehmen, einschließlich des Kompetenznachweises nach Abschnitt 5.1.9. Drittens: Die CDE ist eine kontrollierte Umgebung mit Status und keine Dateiablage.
 
 ??? punkt "Teil 5 und Teil 6 behandeln besondere Arten von Informationen."
     Teil 5 behandelt Informationen, deren Veröffentlichung die Sicherheit eines Bauwerks oder seiner Nutzer gefährdet, zum Beispiel Lagepläne von Sicherheitseinrichtungen. Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit über den Lebenszyklus, zum Beispiel Gefährdungen bei Wartungsarbeiten.
@@ -161,22 +174,20 @@ quellen:
 ??? punkt "DIN EN ISO 7817-1 legt fest, wie die Informationstiefe beschrieben wird."
     Die Norm beschreibt die Methode für den Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. LOIN beschreibt Geometrie, alphanumerische Information und Dokumentation getrennt. Die Ausgabe DIN EN ISO 7817-1:2024-11 ersetzt DIN EN 17412-1:2021-06. Ältere AIA und Fachartikel nennen deshalb noch die alte Nummer. Seite 09 behandelt LOIN ausführlich und zeigt die Entwicklung von den LOD-Stufen bis zur heutigen Norm.
 
-## 4 Reifegrad des Informationsmanagements {data-zeit="40" data-art="Inhalt"}
+## 4 Reifestadien von BIM {data-zeit="40" data-art="Inhalt"}
 
-??? punkt "ISO 19650-1 beschreibt den Reifegrad des Informationsmanagements in Stufen."
-    Die Norm stellt die Entwicklung von analogem zu digitalem Informationsmanagement in drei Stufen dar. Jede Stufe wird auf drei Ebenen betrachtet: Standards, Technologie und Geschäftsprozesse. Die Darstellung ist eine Einordnungshilfe und keine Zertifizierungsstufe <span class="pruefen">zu prüfen am Bild der DIN EN ISO 19650-1</span>.
-
-??? punkt "Stufe 1 bis Stufe 3 unterscheiden sich darin, wie strukturiert und vernetzt Informationen ausgetauscht werden."
-    | Stufe | Kennzeichen in der Praxis |
+??? punkt "Der Reifegrad von BIM wird in vier Stadien beschrieben, Stage 0 bis Stage 3."
+    | Stadium | Kennzeichen |
     | --- | --- |
-    | 1 | Zeichnungen und Modelle je Fachplanung, Austausch von Dateien ohne gemeinsame Regeln |
-    | 2 | Fachmodelle nach gemeinsamen Regeln, Austausch über eine gemeinsame Datenumgebung, Anforderungen nach ISO 19650 |
-    | 3 | Vernetzte Informationen auf Objektebene über Organisationen und Lebenszyklus hinweg |
+    | Stage 0 | 2D, unstrukturiert, Austausch von Dateien und Plänen, keine gemeinsamen Standards |
+    | Stage 1 | „Managed CAD“: Standards und Struktur je Organisation, gegebenenfalls gemeinsamer Datenraum, aber begrenzte Kollaboration |
+    | Stage 2 | Kollaboratives Arbeiten mit CDE, definierten Informationsanforderungen, Rollen, Status und Revision, Qualitätssicherung; föderierte, koordinierte Modelle. Durchgängiger Einsatz von ISO 19650 |
+    | Stage 3 | Voll integriertes, hochgradig vernetztes Modell-Ökosystem mit starker Datenintegration, „Single Source“ als Zielbild |
 
-    Die Beschreibung der Stufen ist eine Vereinfachung für die Lehre und am Normtext zu prüfen.
+    Quelle: Deck 100 Masterpläne, Folie 9. <span class="pruefen">Darstellung der Stufen in DIN EN ISO 19650-1, Bild 1, zu prüfen</span>
 
-??? punkt "Die Normenreihe ISO 19650 beschreibt Informationsmanagement auf Stufe 2."
-    Wer ISO 19650 anwendet, arbeitet mit Fachmodellen, vereinbarten Anforderungen und einer gemeinsamen Datenumgebung. Stufe 3 setzt Standards voraus, die heute erst entstehen. Ein Büro kann seine eigene Arbeitsweise anhand der Tabelle einordnen.
+??? punkt "Stage 0 bis 3 sind ein Reifegradmodell und nicht die acht Aktivitäten aus ISO 19650-2."
+    ISO 19650 beschreibt Prozesse, Rollen, CDE und Informationsanforderungen. Das entspricht dem, was Stage 2 unter „kollaborativ gemanagt“ versteht. Auch hier wird von „Reifegrad“ gesprochen, allerdings in Bezug auf BIM insgesamt. Verwechseln Sie diesen Begriff nicht mit den Detaillierungsstufen von Bauteilen im Modell (Seite 09). Treffender ist der Begriff Reifestadien von BIM.
 
 ??? punkt "Der Masterplan BIM des Bundes verwendet eigene Stufen, die nicht mit den Stufen der ISO 19650-1 übereinstimmen."
     Der Stufenplan von 2015 und der Masterplan BIM für Bundesbauten beschreiben, ab wann und in welchem Umfang der Bund BIM fordert. Diese Stufen beziehen sich auf die Einführung bei öffentlichen Auftraggebern. Seite 13 behandelt den Masterplan <span class="pruefen">zu prüfen: aktuelle Stufenbezeichnung im Masterplan</span>.

@@ -158,6 +158,11 @@ quellen:
 
 ## Kostenermittlung als Anwendungsfall {data-zeit="10" data-art="Inhalt"}
 
+??? punkt "Der Prozess ist in vielen Büros noch wenig digital."
+    Über drei Viertel der Architektinnen, Architekten und Ingenieure ermitteln Massen und Mengen noch ohne 3D-Bauwerksinformationsmodell. Leistungsbeschreibungen werden aus gegebenenfalls veralteten Stamm-LVs kopiert. Die Mengen werden mit Taschenrechner oder in Excel berechnet und erst danach in das AVA-Programm übertragen. Bei jeder Planungsänderung ist händisches Nacharbeiten nötig. Ohne lückenlose grafische Dokumentation ist die Mengenermittlung nicht nachvollziehbar. Nur 24 % der Befragten setzen BIM-Funktionen in ihrer Baukostenmanagementsoftware ein (Deck 200, Folien 8 und 9). <span class="pruefen">Quelle der Umfragewerte zu ergänzen</span>
+
+    Mengenlisten, die aus dem 3D-Modell generiert werden, sind ein Zwischenschritt. Sie sind meist gut mit dem Modell verknüpft, aber nicht mit dem AVA-System. Bei Änderungen bleibt händisches Nacharbeiten in Kostenermittlung und LV erforderlich (Deck 200, Folie 10).
+
 ??? punkt "„5D“ ist ein Anwendungsfall und keine Eigenschaft des Modells."
     Seite 05 hat die BIM-„Dimensionen“ auf Anwendungsfälle zurückgeführt. Hinter „5D“ steht der Anwendungsfall Kostenermittlung aus dem Modell. Er hat ein Ziel, einen Zeitpunkt und Beteiligte wie jeder andere Anwendungsfall.
 
@@ -237,6 +242,9 @@ quellen:
 
 ??? punkt "Die Kostenschätzung entsteht als Auswertung nach Kostengruppen."
     NOVA AVA summiert die Kosten der Kostenelemente je Kostengruppe. Sie ergänzen Pauschalen für Kosten ohne Bauteil. Die Auswertung exportieren Sie als PDF. Die Schrittanleitung mit Menüpfaden liegt als eigenes Dokument bei der Übung, weil sich die Oberfläche mit jeder Version ändert.
+
+??? punkt "AVA im BIM-Prozess funktioniert und ist wirtschaftlich."
+    Das Fazit aus der Praxis lautet (Deck 200, Folie 28): AVA im BIM-Prozess funktioniert, und BIM-unterstützte AVA ist wirtschaftlich. In modularer Standardbauweise ist der Prozess vollständig automatisierbar. Das Ergebnis hängt stark von der Modellqualität in Geometrie, Struktur und Information ab. Die BIM-Methode braucht aber nicht zwingend Modularität und standardisierte Geometrie. Anspruchsvolle Architektur bleibt möglich.
 
 ??? punkt "Die Plausibilitätsprüfung vergleicht den Kennwert mit einem Referenzwert."
     Sie teilen die Kosten der KG 300 durch die Brutto-Grundfläche (BGF). Den Kennwert in €/m² BGF vergleichen Sie mit einem Referenzwert für vergleichbare Gebäude. Referenzwerte stammen aus Kostendatenbanken wie dem BKI oder aus eigenen abgerechneten Projekten. Eine Abweichung über 30 % ist zu begründen oder zu korrigieren.

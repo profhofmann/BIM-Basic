@@ -344,5 +344,26 @@ quellen:
     | MVD und IDS | Teilmenge des Schemas gegenüber projektspezifischer Anforderung | 11, 12 |
     | Geteilt und veröffentlicht | Abstimmung gegenüber angenommener Stand | 08 |
 
+??? punkt "Wiederholungsfragen zum Basiswissen prüfen die Inhalte der Seiten 01 bis 16."
+    Beantworten Sie jede Frage in zwei bis drei Sätzen. Die Seitenangabe zeigt, wo Sie die Antwort finden (Deck 999, Folien 3 und 4).
+
+    | Frage | Seite |
+    | --- | --- |
+    | Worin unterscheiden sich 2D, 3D und BIM hinsichtlich Daten und Informationen? | 01 |
+    | Wie steht die Bauwirtschaft bei der Digitalisierung im Branchenvergleich da? | 01 |
+    | Welche vier Bausteine enthält eine Definition von BIM? | 01 |
+    | Welche sechs Thesen beschreiben, was die BIM-Methode für Planungsbüros bedeutet? | 01 |
+    | Welche grundlegenden Arten der Zusammenarbeit gibt es bei der BIM-Methode? | 01 |
+    | Verlagert BIM Informationen zeitlich nach vorn? Was bedeutet das für die Kosten? | 03 |
+    | Was unterscheidet AIA und BAP? | 06, 07 |
+    | Wer kann das BIM-Management übernehmen? Welche Aufgaben haben BIM-Management und BIM-Koordination? | 07 |
+    | Wie nennt man eine gemeinsame Arbeitsplattform in der Cloud? | 08 |
+    | Was bedeuten LOD, LOG und LOI? | 09 |
+    | Nennen Sie zwei Autorensoftwareprodukte für die Erstellung digitaler Bauwerksmodelle. | 10 |
+    | Nennen Sie ein internationales, softwareunabhängiges Austauschformat für kollaboratives Arbeiten mit BIM. | 10, 11 |
+    | Ist es immer sinnvoll, alle Informationen in ein IFC-Modell zu exportieren? | 11 |
+    | Welche Ziele verfolgt der Masterplan BIM des Bundes? | 13 |
+    | Welche Arten der Visualisierung lassen sich aus dem 3D-Modell ableiten? | 15 |
+
 ??? punkt "Die Projektaufgabe verbindet die Lernziele mit einem durchgehenden Fall."
     Die Projektaufgabe wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von der Bearbeitung der Projektaufgabe.

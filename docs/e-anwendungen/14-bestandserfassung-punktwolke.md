@@ -149,13 +149,17 @@ In der Foundation ist dieser Abschnitt Pflicht.
     Jeder Punkt trägt Koordinaten im Raum. Viele Verfahren speichern zusätzlich Farbe oder Intensität. Die Punktwolke enthält keine Wände und keine Decken. Diese Bauteile entstehen erst, wenn Sie auf der Punktwolke modellieren.
 
 ??? punkt "Der terrestrische Laserscan misst Entfernungen von festen Standpunkten aus."
-    Der Scanner steht auf einem Stativ und tastet die Umgebung mit einem Laserstrahl ab. Mehrere Standpunkte werden anschließend zu einer Punktwolke registriert. Das Verfahren erreicht eine Genauigkeit im Millimeter- bis unteren Zentimeterbereich. Der Aufwand für Scan und Registrierung ist hoch.
+    Der Scanner steht auf einem Stativ und tastet die Umgebung mit einem Laserstrahl ab. Mehrere Standpunkte werden anschließend zu einer Punktwolke registriert. Das Verfahren erreicht eine Genauigkeit im Millimeter- bis unteren Zentimeterbereich. Der Aufwand für Scan und Registrierung ist hoch. Ein spezieller Laser scannt georeferenziert. Ein Scan dauert etwa 2 bis 4 Minuten je Standpunkt. Für die Registrierung sind Referenzmarken erforderlich (Deck 070, Folie 5).
+
+    Eine Punktwolke besteht aus Millionen von Punkten. Für die Bearbeitung unterteilen Sie sie gegebenenfalls in Innen und Außen, nach Geschossen oder nach Bauteilen (Deck 070, Folie 3).
 
 ??? punkt "Photogrammetrie berechnet Punkte aus überlappenden Fotos."
     Eine Software erkennt gleiche Bildpunkte in mehreren Fotos und berechnet daraus ihre Lage im Raum. Drohnen erfassen auf diese Weise Dächer und Fassaden. Die Genauigkeit hängt von Kamera, Abstand und Passpunkten ab. Gleichförmige oder dunkle Oberflächen liefern schlechte Ergebnisse.
 
+    Die Kamera nimmt in festgelegtem Abstand wiederholt Bilder auf. Die Software errechnet aus den Perspektiven ein 3D-Modell und erzeugt daraus eine Punktwolke. Der Aufwand für die Nachbereitung ist hoch. Photogrammetrie ist derzeit das Hauptmesssystem mit Drohnen. Bei 100 m Flughöhe liegt die Genauigkeit bei ca. 2,5 cm in der Lage und ca. 5 cm in der Höhe. Künftig wird Photogrammetrie mit LiDAR kombiniert (Deck 070, Folie 7). <span class="pruefen">Genauigkeitswerte zu prüfen</span>
+
 ??? punkt "Mobiles LiDAR in Tablets und Smartphones liefert schnelle, aber ungenaue Punktwolken."
-    Einige Tablets und Smartphones besitzen einen LiDAR-Sensor mit wenigen Metern Reichweite. Apps erzeugen damit in Minuten eine Punktwolke eines Raums. Die Abweichungen liegen im Zentimeterbereich und wachsen mit der Raumgröße <span class="pruefen">zu prüfen</span>. Das Verfahren eignet sich für Raumbuch, Vorentwurf und Dokumentation, nicht für Ausführungsmaße.
+    LiDAR (Light Detection and Ranging) ist eine lasergestützte Vermessungstechnologie. Man unterscheidet Rotations-LiDAR und Festkörper-LiDAR (Deck 070, Folie 9). Einige Tablets und Smartphones besitzen einen LiDAR-Sensor mit wenigen Metern Reichweite. Apps erzeugen damit in Minuten eine Punktwolke eines Raums. Die Abweichungen liegen im Zentimeterbereich und wachsen mit der Raumgröße <span class="pruefen">zu prüfen</span>. Das Verfahren eignet sich für Raumbuch, Vorentwurf und Dokumentation, nicht für Ausführungsmaße.
 
     | Verfahren | Genauigkeit (Richtwert) | Aufwand | Typischer Einsatz |
     | --- | --- | --- | --- |
@@ -173,6 +177,8 @@ In der Foundation ist dieser Abschnitt Pflicht.
     Für eine Machbarkeitsstudie genügen wenige Zentimeter. Für vorgefertigte Fassadenelemente sind Millimeter nötig. Eine höhere Genauigkeit als nötig erhöht die Kosten, ohne die Planung zu verbessern. Deshalb beschreiben Sie zuerst den Zweck und leiten daraus die Genauigkeit ab.
 
 ??? punkt "Das Vermessungsbüro benötigt eine eindeutige Leistungsbeschreibung."
+    Das Vermessungsbüro benötigt zuerst den Zweck, zum Beispiel Gebäude oder Gelände. Die Genauigkeit und damit die Art der Vermessung hängen vom Einsatzzweck ab: tachymetrisch oder mittels Punktwolke. Bei einer Punktwolke aus dem Laserscan ist außerdem festzulegen, ob sie farbig oder schwarz-weiß geliefert wird (Deck 070, Folie 10).
+
     Die Leistungsbeschreibung enthält mindestens diese Angaben:
 
     - Zweck der Erfassung und geplante Nutzung der Ergebnisse
