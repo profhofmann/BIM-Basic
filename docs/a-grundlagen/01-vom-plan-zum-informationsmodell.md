@@ -90,7 +90,7 @@ quellen:
 
 ## Einstieg: Welche Datei beantwortet die Frage? {data-zeit="0" data-art="Einstieg"}
 
-Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechungsräume im 2. Obergeschoss. Ihnen liegt der Grundriss als PDF vor. Außerdem liegt dasselbe Geschoss als Bauwerksinformationsmodell vor, im Kurs kurz Modell genannt.
+Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechungsräume im 2. Obergeschoss. Ihnen liegt der Grundriss als PDF vor. Außerdem liegt dasselbe Geschoss als Bauwerksinformationsmodell, kurz Modell, vor.
 
 ??? punkt "Im PDF lesen Sie jeden Flächenstempel einzeln ab und addieren von Hand."
     Sie suchen im Plan die Räume mit der Bezeichnung Besprechung. Sie lesen zwei Flächenstempel ab und addieren die Werte. Ob die Stempel zum aktuellen Planstand passen, erkennen Sie am PDF nicht.

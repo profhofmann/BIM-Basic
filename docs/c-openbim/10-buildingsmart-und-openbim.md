@@ -91,7 +91,7 @@ quellen:
     | IDM | Methode zur Beschreibung von Austauschprozessen (ISO 29481) | 05 |
 
 ??? punkt "buildingSMART zertifiziert Software und Personen."
-    Die Software-Zertifizierung prüft, ob ein Programm IFC nach einer bestimmten MVD korrekt exportiert oder importiert. Die Personenzertifizierung prüft Wissen auf den Stufen Foundation und Practitioner. Dieser Kurs bereitet auf die Foundation-Stufe vor.
+    Die Software-Zertifizierung prüft, ob ein Programm IFC nach einer bestimmten MVD korrekt exportiert oder importiert. Die Personenzertifizierung prüft Wissen auf den Stufen Foundation und Practitioner. Die Themenseiten bereiten auf die Foundation-Stufe vor.
 
 ## 2 openBIM und die Matrix {data-zeit="30" data-art="Inhalt"}
 
