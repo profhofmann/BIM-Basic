@@ -7,7 +7,7 @@ ue: 2
 foundation: {termin: 1, praesenz: 25, selbststudium: 45, hinweis: "Impuls in Präsenz, Übung 04 gekürzt als Hausarbeit, Quiz im Selbststudium"}
 einleitung: >-
   Normen und Richtlinien legen fest, wie Informationen in einem BIM-Projekt angefordert, erzeugt, geprüft und übergeben werden.
-  Diese Seite ordnet ISO 19650, VDI 2552 und DIN EN 17412-1 ein und zeigt, welches Dokument welche Frage regelt.
+  Diese Seite ordnet ISO 19650, VDI 2552 und DIN EN ISO 7817-1 ein und zeigt, welches Dokument welche Frage regelt.
 lernziele:
   - lo: "1.3"
     text: die sechs Teile der Normenreihe ISO 19650 und ihren Gegenstand benennen.
@@ -158,8 +158,8 @@ quellen:
 ??? punkt "Die Blätter 11 und 12 verbinden Anwendungsfälle mit konkreten Austauschanforderungen."
     Blatt 12.1 beschreibt, wie ein Anwendungsfall strukturiert beschrieben wird. Die Blätter 11.x legen für einzelne Anwendungsfälle fest, welche Informationen ausgetauscht werden, zum Beispiel für die Schlitz- und Durchbruchsplanung. Seite 05 nutzt diese Struktur.
 
-??? punkt "DIN EN 17412-1 legt fest, wie die Informationstiefe beschrieben wird."
-    Die Norm führt den Begriff Level of Information Need (LOIN) ein. Er beschreibt Geometrie, alphanumerische Information und Dokumentation getrennt. Seite 09 behandelt LOIN ausführlich.
+??? punkt "DIN EN ISO 7817-1 legt fest, wie die Informationstiefe beschrieben wird."
+    Die Norm beschreibt die Methode für den Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. LOIN beschreibt Geometrie, alphanumerische Information und Dokumentation getrennt. Die Ausgabe DIN EN ISO 7817-1:2024-11 ersetzt DIN EN 17412-1:2021-06. Ältere AIA und Fachartikel nennen deshalb noch die alte Nummer. Seite 09 behandelt LOIN ausführlich und zeigt die Entwicklung von den LOD-Stufen bis zur heutigen Norm.
 
 ## 4 Reifegrad des Informationsmanagements {data-zeit="40" data-art="Inhalt"}
 
@@ -214,7 +214,7 @@ Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
     | 3 | DIN EN ISO 19650-4, Prüfung vor dem Statuswechsel |
     | 4 | DIN EN ISO 19650-5, schutzbedürftige Informationen |
     | 5 | VDI 2552 Blatt 10, Aufbau des BAP |
-    | 6 | DIN EN 17412-1 für die Struktur der Informationstiefe, ergänzend VDI/bS 2552 Blatt 11.7 Türplanung |
+    | 6 | DIN EN ISO 7817-1 für die Struktur der Informationstiefe, ergänzend VDI/bS 2552 Blatt 11.7 Türplanung |
 
     Bei Frage 6 ist jede der beiden Angaben allein als richtig zu werten.
 

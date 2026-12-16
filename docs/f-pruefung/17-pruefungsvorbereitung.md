@@ -192,7 +192,7 @@ quiz:
         rueck: Seite 11.
       - text: ISO 19650-1
         rueck: ISO 19650 regelt das Informationsmanagement. Seite 04.
-      - text: DIN EN 17412-1
+      - text: DIN EN ISO 7817-1
         rueck: Diese Norm beschreibt LOIN. Seite 09.
       - text: ISO 12006-2
         rueck: Diese Norm beschreibt Klassifikationssysteme. Seite 11.

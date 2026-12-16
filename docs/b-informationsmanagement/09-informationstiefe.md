@@ -67,6 +67,8 @@ begriffe:
   - {begriff: Modellierungsrichtlinie, text: "Projektdokument mit Regeln, wie Bauteile modelliert, benannt, klassifiziert und Geschossen zugeordnet werden."}
 quellen:
   - {text: "DIN EN ISO 7817-1:2024-11: Bauwerksinformationsmodellierung – Informationsbedarfstiefe – Teil 1: Konzepte und Grundsätze (ersetzt DIN EN 17412-1:2021-06)", url: "https://www.dinmedia.de/de/norm/din-en-iso-7817-1/382382712"}
+  - {text: "DIN Media: DIN EN 17412-1:2021-06, zurückgezogen, ersetzt durch DIN EN ISO 7817-1:2024-11", url: "https://www.dinmedia.de/en/standard/din-en-17412-1/327868247"}
+  - {text: "BIMForum: Level of Development Specification 2013 (Nachdruck, mit Entstehungsgeschichte ab AIA E202-2008)", url: "https://bimforum.org/wp-content/uploads/2022/06/BIMForum_LOD_2013_reprint.pdf"}
   - {text: "Bauen digital Schweiz / buildingSMART Switzerland: Level of Information Need – Grundlagen, Januar 2024 (Kapitel 7 bis 9 und 14; bezieht sich auf die Vorgängernorm SN EN 17412-1:2020)"}
   - {text: "Bauen digital Schweiz / buildingSMART Switzerland: Level of Information Need – Hochbau – Anwendung, Januar 2024 (Kapitel 5 bis 7, Elementkatalog Innenwand Ortbeton, Tabelle Architektur S. 43), Lizenz CC BY-NC-SA 4.0"}
   - {text: "BIMForum: Level of Development (LOD) Specification", url: "https://bimforum.org/resource/lod-level-of-development-lod-specification/", pruefen: "aktuelle Ausgabe zu prüfen"}
@@ -125,6 +127,22 @@ quellen:
     | Dokumentation | keine zu diesem Meilenstein |
 
 ## 2 LOG, LOI und LOD in der Praxis {data-zeit="35" data-art="Inhalt"}
+
+??? punkt "Die Begriffe haben sich in mehreren Schritten von LOD zu LOIN entwickelt."
+    Die Stufenzahlen stammen aus amerikanischen Vertragsmustern. Europäische Leitfäden haben Geometrie und Information später getrennt. Die Normung hat schließlich die Stufen aufgegeben und den Bedarf in den Mittelpunkt gestellt. Die Zeitleiste zeigt die wichtigsten Schritte.
+
+    | Jahr | Dokument | Bedeutung für die Informationstiefe |
+    | --- | --- | --- |
+    | 2008 | AIA Document E202-2008 des American Institute of Architects | Erste Definitionen des Level of Development mit den Stufen 100 bis 500 als Anlage zum Vertrag |
+    | 2013 | BIMForum Level of Development Specification 2013 | Präzisiert die Stufen je Bauteil und ergänzt die Stufe 350. Das BIMForum schreibt die Spezifikation seither fort, zuletzt in der Ausgabe 2025. |
+    | 2013 | PAS 1192-2 der British Standards Institution | Trennt die geometrische Detaillierung vom Informationsumfang des Modells <span class="pruefen">zu prüfen</span> |
+    | 2018 | Swiss BIM LOIN-Definition (LOD), Version 07/2018, Bauen digital Schweiz | Schweizer Verständigungspapier mit Stufen für Geometrie und Information |
+    | 2018 | ISO 19650-1:2018 | Führt den Begriff Level of Information Need in das Informationsmanagement ein |
+    | 2020 | EN 17412-1:2020, deutsch DIN EN 17412-1:2021-06 | Erste Norm mit der Methode für LOIN: Voraussetzungen und Informationsumfang statt Stufenzahl |
+    | 2024 | ISO 7817-1:2024, deutsch DIN EN ISO 7817-1:2024-11 | Überführt die Methode in die internationale Normung und ersetzt DIN EN 17412-1:2021-06 |
+    | 2024 | LOIN Grundlagen und LOIN Hochbau Anwendung, Bauen digital Schweiz und buildingSMART Switzerland | Ordnen LOG und LOI als Hilfsbegriffe unter LOIN ein und lösen das Papier von 2018 ab |
+
+    Die Zeitleiste erklärt, warum in AIA und BAP noch alle drei Begriffswelten nebeneinander vorkommen. Ältere Vorlagen verwenden LOD-Stufen. Neuere Vorlagen verweisen auf LOIN, behalten aber oft die Stufen als Hilfe.
 
 ??? punkt "In der Praxis bezeichnen LOG und LOI die Geometrie- und die Alphanumerik-Komponente von LOIN."
     LOG steht für Level of Geometry, LOI für Level of Information. Die Publikationen von Bauen digital Schweiz und buildingSMART Switzerland ordnen beide Begriffe unter LOIN ein. Der Auftraggeber definiert seinen Bedarf als LOIN in den Ausschreibungsunterlagen. Der Auftragnehmer beschreibt seine Lieferung mit LOG für die Geometrie, LOI für die Alphanumerik und DOC für die Dokumente. LOG, LOI und DOC beziehen sich dabei immer auf die Aspekte aus Schritt 2 und werden unabhängig voneinander festgelegt.
