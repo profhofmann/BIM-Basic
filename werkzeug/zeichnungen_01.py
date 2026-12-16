@@ -114,8 +114,8 @@ svg("01-grundriss.svg", 480, round(ym + 16), "\n".join(teile))
 XA, XE, J0, J1 = 170, 940, 1960, 2030
 pj = (XE - XA) / (J1 - J0)
 baender = [("Zeichenstift", 1960, 1995, "f-tusche"), ("CAD 2D", 1990, 2026, "f-tusche"),
-           ("CAD 3D", 1998, 2006, "f-tusche"), ("BIM als Werkzeug", 2003, 2026, "f-tusche"),
-           ("BIM als Methode", 2007, 2026, "f-rot")]
+           ("CAD 3D", 1998, 2006, "f-tusche"), ("BIM, 3D-Modell mit Datenbank", 2003, 2026, "f-tusche"),
+           ("BIM, durchgängiger Prozess", 2007, 2026, "f-rot")]
 t = []
 for j in range(J0, J1 + 1, 10):
     x = XA + (j - J0) * pj
@@ -259,7 +259,7 @@ def schacht(kollision):
     else:
         t += ['<rect class="f-rot" x="250" y="150" width="80" height="25"/>',
               '<polyline class="z-rot" points="330,162 372,220 384,220" stroke-width="1.5"/>',
-              '<rect class="z-rot f-papier" x="384" y="200" width="118" height="50" stroke-width="1.5"/>',
+              '<rect class="z-rot f-papier" x="384" y="200" width="128" height="50" stroke-width="1.5"/>',
               '<text class="z-fett" x="394" y="221">Kollision</text>',
               '<text x="394" y="240" font-size="13">25 cm im Unterzug</text>',
               '<text class="z-rot-t" x="340" y="136">Schacht neu</text>']

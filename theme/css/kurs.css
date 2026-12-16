@@ -414,3 +414,10 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 .blatt p.loesung-hinweis{display:flex;align-items:center;gap:.6rem;margin:1.25rem 0 0;padding:.7rem 1rem;border:1px dashed var(--grau);background:var(--hauch);font:500 .875rem/1.4 var(--mono);color:var(--grau);hyphens:manual}
 .blatt p.loesung-hinweis::before{content:"";flex:none;width:.7rem;height:.7rem;border:2px solid var(--grau);border-radius:50%}
 .vortrag .blatt p.loesung-hinweis,.druck p.loesung-hinweis{display:none}
+
+/* Breite Ablaufgrafiken: auf dem Telefon waagerecht scrollen statt unlesbar klein */
+@media (max-width:700px){
+  figure.abb.breit{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  figure.abb.breit svg{min-width:640px}
+  figure.abb.breit figcaption{position:sticky;left:0}
+}
