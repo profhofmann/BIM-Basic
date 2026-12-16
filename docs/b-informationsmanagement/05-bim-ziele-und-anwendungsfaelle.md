@@ -125,6 +125,10 @@ quellen:
 ??? punkt "Ein Anwendungsfall wird mit Zweck, Zeitpunkt, Beteiligten und benötigten Informationen beschrieben."
     VDI/DIN EE 2552 Blatt 12.1 schlägt eine Struktur für diese Beschreibung vor. Blatt 12.2 ergänzt Metadaten, mit denen sich Anwendungsfälle identifizieren und wiederfinden lassen. Beide Blätter liegen als Entwurf vor.
 
+    ![Das BIM-Portal von BIM Deutschland beschreibt, was ein BIM-Anwendungsfall festlegt, und stellt eine Mustervorlage für den Steckbrief bereit.](bilder/05-bim-portal-anwendungsfall.jpg)
+
+    Bildschirmfoto: BIM-Portal von BIM Deutschland, bimdeutschland.de <span class="pruefen">Stand der Seite zu prüfen</span>
+
     | Merkmal | Beispiel Kollisionsprüfung |
     | --- | --- |
     | Zweck | Konflikte zwischen Fachmodellen vor der Ausführung erkennen |
@@ -178,6 +182,10 @@ quellen:
 
 ??? punkt "Das Use Case Management (UCM) ist eine Plattform von buildingSMART, auf der Anwendungsfälle strukturiert beschrieben und geteilt werden."
     Die Plattform ist unter ucm.buildingsmart.org erreichbar. Sie deckt den Lebenszyklus von der Planung bis zum Rückbau ab. Den Betrieb verantwortet laut buildingSMART das Chapter für Deutschland, Österreich und die Schweiz, die strategische Ausrichtung ein internationales Gremium.
+
+    ![Die Übersicht im UCM listet veröffentlichte Anwendungsfälle mit Titel, Chapter und Datum. Filter am linken Rand grenzen nach Sprache, Phase und Chapter ein.](bilder/05-ucm-anwendungsfaelle.png)
+
+    Bildschirmfoto: Use Case Management von buildingSMART, ucm.buildingsmart.org <span class="pruefen">Stand der Seite zu prüfen</span>
 
 ??? punkt "Ein Anwendungsfall im UCM besteht aus vier Kernelementen."
     | Element | Inhalt |

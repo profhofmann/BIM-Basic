@@ -128,6 +128,10 @@ quellen:
 ??? punkt "Die Modellierungsrichtlinie legt fest, wie ein Bauteil modelliert wird."
     Sie regelt Geschosszuordnung, Bauteilklasse, Benennung und Aufteilung von Bauteilen. Ein Beispiel ist die Regel, dass Wände geschossweise getrennt werden. Ohne diese Regel ergibt die Mengenermittlung je Geschoss falsche Werte.
 
+    ![Deckblatt des Leitfadens für die BIM-Modellierung in Revit, Version 1.04, des Büros mayarchitekten ebner hofmann.](bilder/09-leitfaden-modellierung.jpg)
+
+    Viele Büros führen eine eigene Modellierungsrichtlinie. Die Abbildung zeigt das Beispiel eines Architekturbüros. Die Richtlinie eines Projekts geht der Büroregel vor, wenn der BAP das festlegt.
+
 ??? punkt "Ein Bauteil wird nur so genau dargestellt, wie die Planung entschieden ist."
     Ein hoch detailliertes Bauteil erweckt den Eindruck einer festgelegten Planung. Wenn der Wandaufbau noch offen ist, sollte die Wand keine Schichten zeigen. Andernfalls übernehmen Beteiligte Annahmen als feste Planung.
 
