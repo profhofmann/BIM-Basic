@@ -288,11 +288,11 @@ quellen:
 
     Quelle: BIM4INFRA2020, Handreichungen und Leitfäden, Teil 6: Steckbriefe der wichtigsten BIM-Anwendungsfälle, Abschnitt 3 Übersicht der Anwendungsfälle. <span class="pruefen">Jahr und Seite zu prüfen</span>
 
-??? punkt "Die Übungen und die Projektaufgabe folgen zwei Anwendungsfällen aus der harmonisierten Liste."
-    | Anwendungsfall in den Übungen | Bezug zur harmonisierten Liste | Ziel | Seiten und Abgaben |
+??? punkt "Die Übungen folgen zwei Anwendungsfällen aus der harmonisierten Liste."
+    | Anwendungsfall in den Übungen | Bezug zur harmonisierten Liste | Ziel | Seiten |
     | --- | --- | --- | --- |
-    | Koordination mit modellbasierter Qualitätsprüfung | 050 Koordination der Fachgewerke und 060 Planungsfortschrittskontrolle und Qualitätsprüfung | Kollisionen und Modellfehler vor der Ausführung erkennen und mit Verantwortlichen lösen | Seiten 02, 03, 11, 12; Abgaben A2 und A3 |
-    | Übergabe und Abnahme von Informationsmodellen | 060 (Abnahme der Leistung an Meilensteinen) und 190 Projekt- und Bauwerksdokumentation | Ein Informationsmodell nach Prüfung gegen die AIA annehmen oder zurückweisen | Seiten 06, 08, 12; Abgabe A3 |
+    | Koordination mit modellbasierter Qualitätsprüfung | 050 Koordination der Fachgewerke und 060 Planungsfortschrittskontrolle und Qualitätsprüfung | Kollisionen und Modellfehler vor der Ausführung erkennen und mit Verantwortlichen lösen | Seiten 02, 03, 11 und 12 |
+    | Übergabe und Abnahme von Informationsmodellen | 060 (Abnahme der Leistung an Meilensteinen) und 190 Projekt- und Bauwerksdokumentation | Ein Informationsmodell nach Prüfung gegen die AIA annehmen oder zurückweisen | Seiten 06, 08 und 12 |
 
     Beide Anwendungsfälle sind etabliert und lassen sich mit den Werkzeugen der Übungen vollständig durchführen. Die Zuordnung zu den Nummern ist eine eigene Ableitung. Die harmonisierte Liste beschreibt in 060 die Abnahme der Planungsleistung. 170 Abnahme- und Mängelmanagement betrifft dagegen die Abnahme der Bauleistung.
 

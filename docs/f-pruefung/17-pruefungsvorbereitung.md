@@ -365,5 +365,5 @@ quellen:
     | Welche Ziele verfolgt der Masterplan BIM des Bundes? | 13 |
     | Welche Arten der Visualisierung lassen sich aus dem 3D-Modell ableiten? | 15 |
 
-??? punkt "Die Projektaufgabe verbindet die Lernziele mit einem durchgehenden Fall."
-    Die Projektaufgabe wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von der Bearbeitung der Projektaufgabe.
+??? punkt "Die Übung am Beispielprojekt verbindet die Lernziele mit einem durchgehenden Fall."
+    Die Übung am Beispielprojekt Grundschule wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von dieser Übung.

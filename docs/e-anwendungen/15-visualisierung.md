@@ -141,11 +141,26 @@ quellen:
     | Echtzeit-Rendering, VR | freie Bewegung im Modell | hoher Anspruch an Modellqualität |
     | Modell im Viewer auf dem Tablet | vor Ort und in Besprechungen verfügbar | geringe Darstellungsqualität |
 
+    Deck 080, Folie 7, ordnet die Erzeugung einer Visualisierung drei Wegen zu. Eine Zeichnung oder Skizze entsteht auf Papier und wird bei Bedarf in einem Bildbearbeitungsprogramm wie Photoshop weiterbearbeitet. Ein physisches Modell entsteht im 3D-Druck oder wird gebaut. Ein 3D-Modell im Rechner entsteht aus dem BIM-Modell, und eine Rendersoftware erzeugt daraus Bilder und Filme. Alle Wege lassen sich miteinander kombinieren.
+
+??? punkt "Die Darstellungsart prägt die Aussage des Bildes."
+    Deck 080 zeigt auf den Folien 8 bis 13 Beispiele für unterschiedliche Darstellungsarten.
+
+    | Darstellungsart | Beispiel auf der Folie | Wirkung |
+    | --- | --- | --- |
+    | Kombination von Bild und Text (Folie 8) | Arbeitsmodell mit handschriftlichen Notizen und Maßlinien | erklärt den Gedanken hinter dem Entwurf |
+    | Fotomontage (Folien 9 und 10) | Foto einer Baulücke in einer Straßenzeile, danach dasselbe Foto mit eingefügtem Neubau | zeigt den Neubau im realen Kontext |
+    | Gemälde und Rendering mit Textur und Schatten (Folie 11) | gerendertes Haus vor einer gemalten Landschaft | verbindet atmosphärischen Hintergrund mit genauem Gebäude |
+    | Abstraktion mit ausschließlich Texturflächen (Folie 12) | Collage aus Flächen mit Material- und Bildtexturen | betont Stimmung und Material statt Detail |
+    | Perspektivische Regeln nutzen (Folie 13) | Hofraum mit Fluchtpunkt und Personen als Maßstab | lenkt den Blick und macht Größen lesbar |
+
 ??? punkt "Ein fotorealistisches Bild wirkt als Zusage."
     Laien lesen ein Rendering als verbindliches Ergebnis. Zeigt das Bild eine Holzfassade, erwartet der Bauherr eine Holzfassade. Für frühe Leistungsphasen ist deshalb eine abstrakte Darstellung oft ehrlicher. Sie kennzeichnet offene Entscheidungen als offen.
 
 ??? punkt "Eine Visualisierung erzeugt immer Emotionen."
     Ein Bild, ein Modell oder ein Film erzeugt Gefühle, die zu Zustimmung oder Ablehnung führen. Diese Wirkung lässt sich bis zu einem gewissen Grad steuern: über Licht, Staffage wie Menschen, Tiere und Pflanzen, Materialität, Wetter, Tageszeit und Fokussierung (Deck 080, Folie 14).
+
+    Deck 080, Folie 16, zeigt dasselbe Gebäude in sechs Varianten. Das Modell bleibt gleich. Himmel, Lichtstimmung, Jahreszeit und Staffage ändern sich, und mit ihnen die Wirkung des Bildes. Folie 15 zeigt ein Gebäude in Nebel und Winterstimmung. Die Folien 17 bis 23 zeigen fotorealistische Renderings für unterschiedliche Aufgaben: ein Stadtquartier mit Menschen auf der Straße, ein Wohnhaus im Garten, ein Haus am See in der Dämmerung, ein Bürogebäude bei Regen, einen Wohnraum, eine Brücke in der Landschaft als Beispiel aus dem Infrastrukturbau und eine Hotellobby.
 
 ??? punkt "Für Fachplaner zählt die Information und nicht das Bild."
     Fachplaner benötigen Schnitte, Maße und Bauteilbezüge. Ein Viewer wie Dalux oder Solibri zeigt das Modell mit Bauteileigenschaften. Fachplaner klicken ein Bauteil an und lesen seine Eigenschaften ab. Diese Darstellung ersetzt in Koordinationsbesprechungen das gerenderte Bild.
@@ -153,7 +168,7 @@ quellen:
 ## Ableitung aus dem Modell {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "Eine Visualisierung aus dem Modell bleibt beim nächsten Planstand aktuell."
-    Revit erzeugt Kameraansichten direkt aus dem Modell. Echtzeit-Programme wie Twinmotion übernehmen das Modell über eine Verknüpfung und aktualisieren es. Ein separat nachgebautes Modell müssen Sie bei jeder Planänderung von Hand nachführen.
+    Revit erzeugt Kameraansichten direkt aus dem Modell. Echtzeit-Programme wie Twinmotion übernehmen das Modell über eine Verknüpfung und aktualisieren es. Deck 080, Folie 24, nennt Twinmotion als Echtzeit-Rendering, das für Revit-Nutzer kostenfrei nutzbar ist. <span class="pruefen">Lizenzbedingungen von Twinmotion für Revit-Nutzer und Hochschulen aktuell zu prüfen</span> Ein separat nachgebautes Modell müssen Sie bei jeder Planänderung von Hand nachführen.
 
 ??? punkt "Das Modell muss Materialien und Umgebung enthalten."
     Eine Visualisierung zeigt Fehler im Modell sofort. Fehlende Materialien, offene Wandanschlüsse oder schwebende Bauteile fallen im Rendering auf. Deshalb prüfen Sie das Modell vor der Visualisierung in einer 3D-Ansicht. Das Gelände und die Nachbarbebauung liegen oft nicht im Modell und sind zu ergänzen.

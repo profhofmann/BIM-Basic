@@ -3,7 +3,7 @@ title: Übungsmaterial Seiten 02 bis 08
 ---
 # Übungsmaterial Seiten 02 bis 08
 
-Diese Seite beschreibt das Material, das die Übungen der Seiten 02 bis 08 voraussetzen. Kurs und Projektaufgabe verwenden dasselbe Lehrprojekt. Die IFC-Modelle erzeugt das Skript `werkzeug/material_02_08.py`. Dalux-Projekt, Plannerly-Projekt und Solibri-Prüfung richtet die Lehrperson nach den folgenden Angaben ein.
+Diese Seite beschreibt das Material, das die Übungen der Seiten 02 bis 08 voraussetzen. Alle Übungen verwenden dasselbe Lehrprojekt. Die IFC-Modelle erzeugt das Skript `werkzeug/material_02_08.py`. Dalux-Projekt, Plannerly-Projekt und Solibri-Prüfung richtet die Lehrperson nach den folgenden Angaben ein.
 
 ## Lehrprojekt
 

@@ -12,10 +12,10 @@ Sie lesen die Inhaltsteile einer Seite vor dem Termin. Im Termin bearbeiten Sie 
 
 | Termin | Inhalt in Präsenz | Vor dem Termin |
 | --- | --- | --- |
-| 1 | Kursauftakt und Start der Projektaufgabe (ca. 30 min), Seiten 01 bis 06 mit Schwerpunkt Anwendungsfälle auf Seite 05 | Seiten 01 und 04 lesen, Zugang zu Dalux und Plannerly einrichten |
-| 2 | Seite 07, Seite 07a zu den rechtlichen Aspekten, Seiten 08 und 09, Rückblick auf Abgabe A1 und Start von Abgabe A2 (ca. 30 min) | Abgabe A1, Quizze der Seiten 01 bis 04, Seiten 07 und 08 lesen |
-| 3 | Rückblick (ca. 10 min), Seiten 10 bis 12, Seite 13 mit den Perspektiven, Pflichtabschnitte der Seite 14, Probeprüfung mit Seite 17 | Abgabe A2, Übung 10 als Voraussetzung für Übung 11, Seiten 10, 11 und 13 lesen, Solibri installieren |
+| 1 | Kursauftakt und Start der begleitenden Übung (ca. 30 min), Seiten 01 bis 06 mit Schwerpunkt Anwendungsfälle auf Seite 05 | Seiten 01 und 04 lesen, Zugang zu Dalux und Plannerly einrichten |
+| 2 | Seite 07, Seite 07a zu den rechtlichen Aspekten, Seiten 08 und 09, Besprechung von Schritt 1 und Start von Schritt 2 der begleitenden Übung mit NOVA AVA (ca. 30 min) | Schritt 1 der begleitenden Übung, Quizze der Seiten 01 bis 04, Seiten 07 und 08 lesen |
+| 3 | Besprechung von Schritt 2 der begleitenden Übung (ca. 15 min), Seiten 10 bis 12, Seite 13 mit den Perspektiven, Pflichtabschnitte der Seite 14, Probeprüfung mit Seite 17 | Schritt 2 der begleitenden Übung, Seite 16 lesen, Übung 10 als Voraussetzung für Übung 11, Seiten 10, 11 und 13 lesen, Solibri installieren |
 
-## Projektaufgabe
+## Begleitende Übung
 
-Die Projektaufgabe der Kurzform umfasst drei Abgaben. Sie bearbeiten sie in Gruppen zwischen den Terminen. Die Aufgabe steht unter [Projektaufgabe Kurzform](projekt/foundation.md).
+Die begleitende Übung umfasst zwei Schritte. Jeder Schritt beginnt im Termin und wird zu Hause fertiggestellt. Sie bearbeiten die Übung in Gruppen. Die Aufgabe steht unter [Begleitende Übung](projekt/foundation.md).

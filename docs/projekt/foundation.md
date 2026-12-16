@@ -1,63 +1,61 @@
 ---
-title: Projektaufgabe, Foundation-Fassung
+title: Begleitende Übung
 ---
-# Projektaufgabe, Foundation-Fassung
+# Begleitende Übung: Kosten einer Grundschule aus dem Modell
 
-Diese Fassung gilt für die Foundation mit drei Präsenzterminen. Sie verwendet das Lehrprojekt, die Rollen, die Abgaberegeln und die Störungen der [vollständigen Fassung](index.md). Sie umfasst drei Abgaben statt sechs Meilensteinen. Die Teilaufgaben verweisen auf die Meilensteine M1 bis M6 der vollständigen Fassung.
+Die begleitende Übung verbindet die Inhalte der drei Termine an einem Beispielprojekt. Sie besteht aus zwei Schritten. Jeder Schritt beginnt im Termin und wird zu Hause fertiggestellt. Der zweite Schritt baut auf dem Ergebnis des ersten auf. Die Übung wird nicht bewertet.
 
-## Unterschiede zur vollständigen Fassung
+Sie verfolgen einen Anwendungsfall vom Ziel des Bauherrn bis zum Ergebnis. Der Anwendungsfall ist die Kostenermittlung aus dem Modell. In Schritt 1 legen Sie fest, welche Informationen der Auftraggeber für diesen Anwendungsfall benötigt. In Schritt 2 prüfen Sie, ob das Modell diese Informationen liefert, und erzeugen eine Kostenschätzung in NOVA AVA.
 
-| Thema | Foundation-Fassung |
-| --- | --- |
-| Abgaben | drei Abgaben A1 bis A3, jeweils zwischen zwei Terminen oder nach Termin 3 |
-| Modell | Die Lehrperson stellt ein Rohmodell des Klassentrakts bereit. Sie modellieren keine Bauteile, Sie richten Koordinaten ein, belegen Merkmale und exportieren. <span class="pruefen">Rohmodell als Revit-Datei vor Kursbeginn bereitzustellen</span> |
-| Kosten | Die Kostenschätzung mit NOVA AVA entfällt. Seite 16 ist freiwillig. |
-| Präsentation | Die Abschlusspräsentation entfällt. Jede Person beantwortet eine Frage zu ihrer Rolle schriftlich mit der Abgabe A3. |
-| Störungen | höchstens eine Störung je Abgabe |
-| Aufwand | rund 41 Stunden je Gruppe, also rund 10 Stunden je Person ohne Abstimmung in der Gruppe |
+Sie arbeiten in Gruppen mit zwei bis vier Personen. Sie richten keine Projekte ein. Die Lehrperson stellt einen eingerichteten Projektraum in Dalux, eine Vorlage für die AIA, eine Vorlage für den BAP und ein fertiges IFC-Modell bereit. <span class="pruefen">Dalux-Projektraum, AIA-Vorlage und BAP-Vorlage vor Termin 1 bereitzustellen; NOVA-AVA-Zugang und Kostenelementkatalog vor Termin 2</span>
 
-## Abgaben
+## Ablauf
 
 <ol class="abgabenleiste">
-<li class="termin"><strong>Termin 1</strong><span>Kursauftakt und Start der Projektaufgabe</span></li>
-<li class="abgabe"><strong>Abgabe A1</strong><span>Ziele und AIA</span><span class="klein">Rolle Auftraggeber, ca. 11 h</span></li>
-<li class="termin"><strong>Termin 2</strong><span>Rückblick auf A1, Start von A2</span></li>
-<li class="abgabe"><strong>Abgabe A2</strong><span>BAP, CDE und IFC</span><span class="klein">Rolle Auftragnehmer, ca. 17 h</span></li>
-<li class="termin"><strong>Termin 3</strong><span>Rückblick auf A2, Start von A3</span></li>
-<li class="abgabe"><strong>Abgabe A3</strong><span>Prüfung und Abnahme</span><span class="klein">beide Rollen, ca. 13 h</span></li>
+<li class="termin"><strong>Termin 1</strong><span>Einführung in die Übung, Start von Schritt 1</span></li>
+<li class="abgabe"><strong>Schritt 1</strong><span>Vom Ziel zur Anforderung</span><span class="klein">zu Hause ca. 2 h</span></li>
+<li class="termin"><strong>Termin 2</strong><span>Besprechung von Schritt 1, Start von Schritt 2</span></li>
+<li class="abgabe"><strong>Schritt 2</strong><span>Von der Anforderung zur Kostenschätzung</span><span class="klein">zu Hause ca. 3 h</span></li>
+<li class="termin"><strong>Termin 3</strong><span>Besprechung von Schritt 2</span></li>
 </ol>
 
-| Abgabe | Rolle der Gruppe | Teilaufgaben | Kursseiten | Fällig | Aufwand |
-| --- | --- | --- | --- | --- | --- |
-| A1 Ziele und AIA | Auftraggeber | M1 a, b, d; M1 c nur für einen Anwendungsfall; M2 a, b, d, e | 03, 05, 06, 09 | vor Termin 2 | 11 h |
-| A2 BAP, CDE und IFC | Auftragnehmer | M3 a, b, c, f; M4 a, c, d, e, f mit dem Rohmodell | 07, 08, 09, 11 | vor Termin 3 | 17 h |
-| A3 Prüfung und Abnahme | Auftragnehmer und Auftraggeber | M5 a bis d; M6 d, e, f; Rollenfrage je Person | 08, 12 | nach Termin 3 | 13 h |
+Sie legen das Ergebnis jedes Schritts vor dem folgenden Termin in Dalux im Ordner 07_ABGABE ab und setzen den Status Geteilt. Die Besprechung im Termin dauert ca. 15 min.
 
-Die genauen Daten legt die Lehrperson zu Kursbeginn fest. Die Abgabe ist jeweils um 18 Uhr fällig. <span class="pruefen">Abstand zwischen den Terminen mindestens zwei Wochen, sonst Umfang erneut prüfen</span>
+## Beispielprojekt
 
-Folgende Teilaufgaben entfallen in der Foundation: M1 e (Export in Dalux ist Teil von M2 e), M2 c (das Statusmodell gibt die Lehrperson vor: In Bearbeitung, Geteilt, Veröffentlicht, Archiviert, Freigabe durch die BIM-Gesamtkoordination), M3 d (Lieferplan), M3 e als eigenes Kapitel (die Festlegungen zu Koordinaten und IFC-Export stehen in der Abgleichtabelle), M3 g (die Lehrperson beantwortet die Rückfragen), M4 b (Modellieren), M5 e und f (Revision P02 und Störfallprotokoll), M6 a bis c (Mengen und Kostenschätzung).
+Der Landkreis plant den Neubau einer Grundschule. Die Übung betrachtet den Klassentrakt mit Erdgeschoss und 1. Obergeschoss. Projekt und Auftraggeber sind fiktiv.
 
-## Abgabe in Dalux
-
-Es gelten die Spielregel und die Dateibenennung der vollständigen Fassung. Sie geben alle Ergebnisse im Ordner 07_ABGABE mit dem Status Geteilt ab.
-
-| Abgabe | Dateien |
+| Angabe | Festlegung |
 | --- | --- |
-| A1 | GS-AG-ZZ-ZZ-SP-B-0001.pdf (Ziele, Anwendungsfall und AIA), Scope-Tabelle als CSV |
-| A2 | GS-KOO-ZZ-ZZ-CO-B-0001.pdf (Rückfragen), GS-KOO-ZZ-ZZ-SP-B-0002.pdf (BAP), GS-ARC-ZZ-ZZ-M3-A-0001.ifc mit Eigenprüfprotokoll |
-| A3 | GS-KOO-ZZ-ZZ-RP-B-0001.pdf (Prüfbericht), GS-AG-ZZ-ZZ-RP-B-0002.pdf (Abnahmeprotokoll mit KPI-Bericht und Antworten auf die Rollenfragen) |
+| Projektkürzel | GS |
+| Klassentrakt | 24 × 12 m, Erdgeschoss und 1. Obergeschoss, Achsraster 6 m |
+| Brutto-Grundfläche | 576 m² (zwei Geschosse zu je 288 m²) |
+| Räume | 16 Räume, davon 12 Klassenräume und 4 Verwaltungsräume |
+| Modell | Architekturmodell als IFC-Datei [GS-ARC-ZZ-ZZ-M3-A-0001.ifc](../material/modelle/GS-ARC-ZZ-ZZ-M3-A-0001.ifc) |
 
-## Bewertung
+Der Schulträger nennt als Organisationsziel: Die Kosten der Kostengruppen 300 und 400 überschreiten die Kostenberechnung um höchstens 5 %.
 
-Die Bewertung folgt der [Bewertungsrubrik](bewertung.md) mit angepassten Gewichten. Die Stufen je Kriterium gelten für die Teilaufgaben, die in der Foundation bearbeitet werden.
+## Schritt 1: Vom Ziel zur Anforderung
 
-| Nr. | Kriterium | Punkte | Grundlage |
-| --- | --- | --- | --- |
-| K1 | BIM-Ziele, KPI und Anwendungsfall | 15 | A1 |
-| K2 | Prüfbarkeit und Vollständigkeit der AIA | 20 | A1, Rückfragen der Partnergruppe |
-| K3 | Schritt von der AIA zum BAP | 20 | A2 |
-| K4 | Koordinaten, Merkmale und IFC-Export | 15 | A2 |
-| K5 | Prüfung, Koordination und Abnahme | 20 | A3 |
-| K7 | Umgang mit Störungen | 5 | Themen in Dalux, Abgaben |
-| K8 | Rollenfragen | 5 | A3 |
-| | Summe | 100 | |
+Sie arbeiten als BIM-Management des Auftraggebers. Sie übersetzen das Kostenziel des Schulträgers in ein BIM-Ziel und in Informationsanforderungen an das Modell. Der Schritt wendet die Seiten 03, 05 und 06 an. Sie beginnen in Termin 1 und stellen den Schritt zu Hause fertig. Der Aufwand zu Hause beträgt ca. 2 h.
+
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Formulieren Sie zum Organisationsziel des Schulträgers ein BIM-Ziel mit einem KPI. Der KPI nennt Messgröße, Zielwert, Messzeitpunkt und Messverfahren. | Ein BIM-Ziel mit vollständigem KPI |
+| b | Beschreiben Sie den Anwendungsfall Kostenermittlung aus dem Modell als Steckbrief. Der Steckbrief nennt Zweck, Leistungsphase, Beteiligte, benötigte Informationen und Ergebnis. | Ein Steckbrief mit fünf Angaben |
+| c | Ergänzen Sie in der AIA-Vorlage rund acht Informationsanforderungen für diesen Anwendungsfall. Jede Anforderung nennt Bauteil, Merkmal oder Menge und eine Prüfbedingung. | AIA mit rund acht prüfbaren Anforderungen in Dalux, Status Geteilt |
+
+Eine Anforderung ist prüfbar, wenn die Prüfung ein eindeutiges Ergebnis liefert. „Die Wände sind vollständig attribuiert“ ist nicht prüfbar. „Jede IfcWall trägt Pset_WallCommon.IsExternal, Wert wahr oder falsch“ ist prüfbar.
+
+## Schritt 2: Von der Anforderung zur Kostenschätzung
+
+Sie arbeiten als Auftragnehmer. Sie legen fest, wie die Anforderungen aus Schritt 1 erfüllt werden. Dann prüfen Sie das gestellte Modell und erzeugen daraus eine Kostenschätzung. Der Schritt wendet die Seiten 07, 08, 09 und 16 an. Sie beginnen in Termin 2 und stellen den Schritt zu Hause fertig. Der Aufwand zu Hause beträgt ca. 3 h.
+
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Legen Sie in der BAP-Vorlage zu jeder Anforderung aus Schritt 1 fest, wer sie liefert, zu welchem Zeitpunkt und in welchem Format. | BAP mit einer Festlegung je Anforderung |
+| b | Öffnen Sie das IFC-Modell im Dalux-Viewer. Prüfen Sie für jede Anforderung, ob das Modell die Information enthält. | Befundliste mit dem Ergebnis erfüllt oder nicht erfüllt je Anforderung |
+| c | Laden Sie das IFC-Modell in NOVA AVA. Ordnen Sie den Bauteilen der Kostengruppen 330, 340 und 350 Kostenelemente aus dem Katalog zu und erzeugen Sie eine Kostenschätzung nach DIN 276 bis zur zweiten Ebene. | Kostenschätzung als PDF |
+| d | Berechnen Sie den Kennwert der Kostengruppe 300 in €/m² BGF und vergleichen Sie ihn mit dem Referenzwert, den die Lehrperson in Termin 2 nennt. Nennen Sie die Kosten der Kostengruppe 300, die das Modell nicht liefert. | Kennwert mit Plausibilitätsaussage in drei bis fünf Sätzen und Liste der fehlenden Kosten |
+
+Die Kostenschätzung ist nur so vollständig wie die Informationen im Modell. Fehlt eine Information, die Sie in Schritt 1 gefordert haben, halten Sie das in Teil b fest. Teil c zeigt dann, welche Auswirkung die Lücke auf die Kostenschätzung hat.

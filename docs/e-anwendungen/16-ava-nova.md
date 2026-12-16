@@ -4,7 +4,7 @@ teil: E
 teil_titel: Anwendungsfälle in der Praxis
 seite: 16
 ue: 6
-foundation: {freiwillig: true, selbststudium: 300, hinweis: "Freiwillige Vertiefung, nicht prüfungsrelevant"}
+foundation: {termin: 2, praesenz: 0, selbststudium: 90, hinweis: "Inhalt bis Ablauf in NOVA AVA vor Schritt 2 der begleitenden Übung lesen. Einführung in NOVA AVA beim Start von Schritt 2 in Termin 2. Übung 16 entfällt, Schritt 2 ersetzt sie."}
 einleitung: >-
   Kosten aus dem Modell abzuleiten ist der Anwendungsfall, den Marketing gern
   als „5D“ bezeichnet. Diese Einheit führt ihn auf die konkrete Aufgabe
@@ -163,8 +163,15 @@ quellen:
 
     Mengenlisten, die aus dem 3D-Modell generiert werden, sind ein Zwischenschritt. Sie sind meist gut mit dem Modell verknüpft, aber nicht mit dem AVA-System. Bei Änderungen bleibt händisches Nacharbeiten in Kostenermittlung und LV erforderlich (Deck 200, Folie 10).
 
+??? punkt "AVA und GAEB sind die Grundbegriffe der Kostenermittlung und Vergabe."
+    Ausschreibung, Vergabe und Abrechnung (AVA) ist eine standardisierte Leistung. Sie umfasst die Erstellung von Leistungsverzeichnissen (LV) auf Basis der Ausführungsplanung, die Angebotseinholung, den Preisspiegel, die Auftragsvergabe, die Erfassung von Nachträgen und die Abrechnung der Bauleistungen. Den Rahmen bildet die VOB/A (Deck 200, Folie 5).
+
+    GAEB steht für den Gemeinsamen Ausschuss Elektronik im Bauwesen. Das GAEB-Format ist das Austauschformat zwischen Planer und ausführender Firma. Je nach Informationsgehalt hat die Datei unterschiedliche Endungen, zum Beispiel X81 oder X82 (Deck 200, Folie 5). Seite 11 ordnet GAEB neben IFC ein.
+
 ??? punkt "„5D“ ist ein Anwendungsfall und keine Eigenschaft des Modells."
     Seite 05 hat die BIM-„Dimensionen“ auf Anwendungsfälle zurückgeführt. Hinter „5D“ steht der Anwendungsfall Kostenermittlung aus dem Modell. Er hat ein Ziel, einen Zeitpunkt und Beteiligte wie jeder andere Anwendungsfall.
+
+    Deck 200, Folie 6, beschreibt die „5. Dimension Kosten“ als Verknüpfung des 3D-Modells mit Kosten und Leistungen nach STLB-Bau gemäß DIN SPEC 91400. Das Standardleistungsbuch Bau (STLB-Bau) liefert standardisierte Leistungsbeschreibungen. DIN SPEC 91400 beschreibt, wie Bauteile im Modell mit diesen Leistungsbeschreibungen verknüpft werden.
 
     | Merkmal | Kostenermittlung aus dem Modell |
     | --- | --- |
@@ -190,6 +197,16 @@ quellen:
 
 ??? punkt "Ein Teil der Kosten hängt nicht an Bauteilen."
     Baustelleneinrichtung, Gerüste und Baunebenkosten haben keine Entsprechung im Modell. Auch Leistungen ohne Geometrie fehlen, zum Beispiel Abdichtungen, die nicht modelliert sind. Diese Kosten ergänzen Sie in der AVA als Pauschale oder als Zuschlag. Die modellbasierte Kostenermittlung ist deshalb nie vollständig automatisch.
+
+??? punkt "Ein Teil der Informationen entsteht im Modell, ein anderer erst im AVA-Programm."
+    Deck 200, Folie 7, fragt, was wann modelliert wird. Am Beispiel eines Stahlbetonträgers zeigt die Folie, wie die Informationen von LOD 100 bis LOD 400 zunehmen. Ein Legostein verdeutlicht den Unterschied: Eine 2D-Zeichnung zeigt Maße, ein 3D-Modell zeigt die Form, ein BIM-Objekt trägt zusätzlich Informationen wie Farbe, Material und Hersteller. Seite 09 ersetzt die Stufen LOD durch die Festlegung nach LOIN.
+
+    Deck 200 unterscheidet zwei Orte der Informationspflege. Im 3D-Modell pflegt das Autorenprogramm Informationen, zum Beispiel Allplan, Archicad, Revit oder Vectorworks. Merkmale lassen sich dort mit Bausteinen wie DBD-BIM (Dynamische BauDaten) je Detaillierungsstufe hinterlegen (Folie 12). Viele Informationen werden aber erst im AVA-Programm ergänzt, zum Beispiel in iTWO, NOVA AVA, NEVARIS, ORCA AVA oder California.pro. Die Bemusterung mit dem Standardleistungsbuch erleichtert diese Arbeit (Folie 13). Die Frage, wann, wo und in welchem Umfang Daten in das Modell kommen, beeinflusst Planungsablauf und Vergütung.
+
+??? punkt "Mit dem Modell beginnt die Kostenermittlung nach Bauteilen früher."
+    Herkömmlich entsteht in Leistungsphase 2 die Kostenschätzung nach Kubatur. Die Kostenberechnung nach Bauteilen folgt in Leistungsphase 3, der Kostenanschlag nach LV und die Kostenfeststellung nach Rechnungen folgen später. Mit dem Modell stehen geometrische Daten schon in einer frühen Projektphase zur Verfügung. Sie lassen sich automatisiert in eine Kostenermittlung übertragen. Eine Kostenermittlung nach Bauteilen ist deshalb bereits in Leistungsphase 2 möglich (Deck 200, Folie 16).
+
+    Änderungen lassen sich durch einen Variantenvergleich einfach verfolgen. Die Programme erkennen einmal bemusterte oder zugeordnete Bauteile automatisch wieder. Die Folie fasst das als „Kostenermittlung fast auf Knopfdruck“ zusammen.
 
 ## Was das Modell liefern muss {data-zeit="35" data-art="Inhalt"}
 
@@ -232,6 +249,8 @@ quellen:
 ??? punkt "Solibri prüft das Modell vor der Übernahme mit Regeln."
     Solibri öffnet das IFC-Modell und prüft es mit Regelsätzen. Regeln finden doppelte Bauteile, fehlende Eigenschaften und Bauteile ohne Geschoss. Mit der Informationsauswertung (Information Takeoff) zählen Sie Bauteile je Klasse und summieren Mengen <span class="pruefen">zu prüfen, Bezeichnung in der aktuellen Version</span>. Diese Zahlen dienen später als Kontrolle für den Import in die AVA.
 
+    Deck 200, Folie 15, empfiehlt für die fehlerfreie Übertragung über IFC eine Software, die das Modell automatisch auf Fehler prüft. Ein Nebeneffekt ist die Reduzierung von Planungsfehlern. Die Folie nennt als Beispiele für Prüfregeln: geschossabhängige Brüstungshöhen, die Vollständigkeit der Informationen nach Detaillierungsstufe, Mindestabstände zu Grundstücksgrenzen, Fluchtweglängen, Vorwände unter 1,50 m als nicht raumbegrenzend für die Wohnfläche und Nischen ab einer bestimmten Tiefe als Teil der Wohnfläche. <span class="pruefen">Folie 15 nennt „Nischen über 0,12 cm“; Maß und Einheit an der Wohnflächenverordnung prüfen</span>
+
 ## Ablauf in NOVA AVA {data-zeit="60" data-art="Beispiel"}
 
 ??? punkt "NOVA AVA ist eine Webanwendung mit Modellansicht."
@@ -242,6 +261,29 @@ quellen:
 
 ??? punkt "Die Kostenschätzung entsteht als Auswertung nach Kostengruppen."
     NOVA AVA summiert die Kosten der Kostenelemente je Kostengruppe. Sie ergänzen Pauschalen für Kosten ohne Bauteil. Die Auswertung exportieren Sie als PDF. Die Schrittanleitung mit Menüpfaden liegt als eigenes Dokument bei der Übung, weil sich die Oberfläche mit jeder Version ändert.
+
+??? punkt "Das Modell begleitet die AVA bis zur Abrechnung."
+    Deck 200 zeigt an einem Praxisbeispiel die Schritte nach der Kostenschätzung (Folien 17 bis 22):
+
+    | Schritt | Inhalt |
+    | --- | --- |
+    | Kostenermittlung nach Bauteilen | Die Bauteile erscheinen in einer einfachen Struktur nach Geschossen und lassen sich filtern. |
+    | Kostenelement zuweisen | Den Bauteilen werden Kostenelemente mit DBD-BIM und STLB-Bau zugewiesen. |
+    | LV erzeugen | Das Programm erzeugt Leistungsverzeichnisse automatisch aus den zugeordneten Bauteilen. |
+    | Angebote einholen | Die Angebotseinholung läuft über die Plattform. |
+    | Abrechnungs-LV am 3D-Modell | Bauteile werden nach Leistungsfortschritt markiert. Daraus entstehen Abrechnungs-LV. Positionen mit mehreren Bauteilen werden in Unterpositionen je Bauteil unterteilt. |
+    | Verknüpfung mit dem Terminplan | Die Bauteile werden mit Vorgängen des Terminplans verknüpft. |
+
+??? punkt "Der flächendeckende Einsatz scheitert bisher an fünf Herausforderungen."
+    Deck 200 nennt auf den Folien 23 bis 27 Probleme und Lösungsansätze.
+
+    | Herausforderung | Problem | Lösungsansatz |
+    | --- | --- | --- |
+    | Fachkräfte (Folie 23) | 58 % der Befragten sehen den Fachkräftemangel als Problem. Viele Studierende haben zu wenig Wissen, um es in die Wirtschaft zu tragen. | Ausbildungsoffensive der Kammern, Prämienanreize der Politik wie ein Zuschuss je Lizenz, intensivere Ausbildung an Hochschulen, eine einheitliche freie Wissensplattform mit frei zugänglichen Normen, zum Beispiel auf dem BIM-Portal der Bundesregierung |
+    | Akzeptanz im Betrieb (Folie 24) | Abneigung, gewohnte Verhaltensweisen zu ändern. Digitalisierung erscheint kompliziert, die Software ist oft sehr komplex. | Geschäftsführung und Inhaber sind überzeugt und investieren. Softwareentwickler gestalten intuitivere Anwendungen. Erfahrene Berater führen gezielte Schulungen durch. |
+    | Fachplaner (Folie 25) | Die Planungen von Haustechnik und Tragwerk sind für eine BIM-gestützte AVA erforderlich. | Architekten und Planer führen BIM als Methode im Büro ein und überzeugen den Bauherrn. Softwarefirmen erleichtern den Austausch für Fachplaner. Planer werden gezielt nach BIM-Anwendungen ausgeschrieben und ausgewählt. |
+    | Detaillierungsgrad (Folie 26) | Modellierungsgrad und Informationstiefe sind ungeklärt, zum Beispiel bei Fasen an Betonfertigteilen, Bewehrung, Abdichtungsfolien, Aussparungen und Schlitzen. Die Datenschnittstelle zwischen Autorenprogramm und AVA-Software ist offen. | Schulungsvideos mit Best-Practice-Beispielen, mehr Klarheit in den Normen (LOD, LOIN). Die Folie legt fest: Alle Schlitze und Durchbrüche werden modelliert und sind damit im Modell verortet. |
+    | Softwareentwicklung (Folie 27) | Zu komplexe Oberflächen, zu wenig mobil, Entwicklung am Kunden, schlechte Kompatibilität und Insellösungen | Neue Softwareentwicklungen, die mit den Kunden weiterentwickelt werden |
 
 ??? punkt "AVA im BIM-Prozess funktioniert und ist wirtschaftlich."
     Das Fazit aus der Praxis lautet (Deck 200, Folie 28): AVA im BIM-Prozess funktioniert, und BIM-unterstützte AVA ist wirtschaftlich. In modularer Standardbauweise ist der Prozess vollständig automatisierbar. Das Ergebnis hängt stark von der Modellqualität in Geometrie, Struktur und Information ab. Die BIM-Methode braucht aber nicht zwingend Modularität und standardisierte Geometrie. Anspruchsvolle Architektur bleibt möglich.
