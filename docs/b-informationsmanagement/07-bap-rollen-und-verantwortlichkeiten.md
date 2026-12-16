@@ -98,6 +98,8 @@ quellen:
 ??? punkt "Der BAP ist das Pflichtenheft des Projektteams."
     Die AIA beschreiben, was der Auftraggeber benötigt. Der BAP beschreibt Leistungen, Rollen, Zuständigkeiten und Abläufe, mit denen das Projektteam diese Anforderungen erfüllt (Deck 060). Der BAP wird während des Projekts fortgeschrieben. Die Leitung liegt bei der BIM-Gesamtkoordination.
 
+    ![Interne Dokumente des Auftraggebers wie BIM-Strategie und BIM-Ziele führen zu den AIA und der Modellierungsrichtlinie. Daraus entstehen der vorläufige BAP und der BAP.](bilder/07-dokumentenkette-aia-bap.png)
+
 ??? punkt "ISO 19650-2 unterscheidet den BAP vor und nach der Beauftragung."
     Mit dem Angebot reicht der Bieter einen BAP vor Beauftragung ein. Er zeigt, wie der Bieter die AIA erfüllen will, und enthält eine grobe Verantwortlichkeitsmatrix. Nach der Beauftragung wird der BAP bestätigt und um die detaillierte Matrix und den Lieferplan ergänzt <span class="pruefen">Abschnitte 5.3 und 5.4 zu prüfen</span>.
 
@@ -137,6 +139,10 @@ quellen:
 
 ??? punkt "Ohne klar definierte Rollen entstehen Lücken und Doppelarbeit."
     Prüfen zwei Rollen dasselbe Modell, entsteht Doppelarbeit. Prüft keine Rolle, gelangt ein fehlerhaftes Modell in den Umlauf. Die Rollen müssen außerdem mit den Leistungsbildern der Planerverträge übereinstimmen. Eine Rolle, die vertraglich niemand übernommen hat, bleibt unbesetzt.
+
+    ![Die Informationsautorinnen und -autoren modellieren. Die Fachkoordination prüft das Fachmodell. Die Gesamtkoordination prüft das zusammengeführte Koordinationsmodell. Der Auftraggeber prüft das Ergebnis.](bilder/07-pruefebenen.png)
+
+    Die Abbildung zeigt zwei Ebenen der Qualitätsprüfung: das einzelne Fachmodell und das zusammengeführte Modell. Darstellung in Anlehnung an Dirk Hennings.
 
 ## 3 Verantwortlichkeitsmatrix nach RACI {data-zeit="55" data-art="Inhalt"}
 

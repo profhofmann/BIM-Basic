@@ -140,6 +140,8 @@ quellen:
 ??? punkt "BCF überträgt Abstimmungsthemen zwischen Programmen verschiedener Hersteller."
     BCF steht für BIM Collaboration Format. Ein BCF-Thema enthält kein Modell. Es verweist über die GlobalId auf die betroffenen Bauteile. Der Empfänger öffnet das Thema in seiner eigenen Software und springt zur gespeicherten Ansicht.
 
+    ![Ein Lüftungskanal durchdringt eine Stütze. Ein BCF-Thema hält diese Stelle mit Ansicht und betroffenen Bauteilen fest.](bilder/12-kollision-kanal-stuetze.png)
+
 ??? punkt "Ein BCF-Thema besteht aus Beschreibung, Zuständigkeit und Ansicht."
     | Bestandteil | Inhalt | Beispiel |
     | --- | --- | --- |

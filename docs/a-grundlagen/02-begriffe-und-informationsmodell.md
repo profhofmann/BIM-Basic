@@ -98,6 +98,8 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 ??? punkt "ISO 19650-1 beschreibt ein Informationsmodell als Satz strukturierter und unstrukturierter Informationscontainer."
     Ein Informationsmodell besteht aus Dateien, Datensätzen und Dokumenten. Die Geometrie eines Bauwerks ist darin eine Information unter vielen.
 
+    ![Das Koordinationsmodell setzt sich aus Fachmodellen zusammen. Ein Fachmodell kann aus mehreren Teilmodellen bestehen.](bilder/02-fachmodell-teilmodell.png)
+
     <span class="pruefen">Wortlaut der deutschen Fassung zu prüfen</span>
 
 ??? punkt "Strukturierte Information kann eine Software auswerten."
@@ -128,6 +130,8 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 
 ??? punkt "Das Projektinformationsmodell (PIM) ist das Informationsmodell der Lieferphase."
     Die Lieferphase umfasst Planung, Ausführung und Inbetriebnahme. Das PIM enthält alle Informationen, die das Projektteam dafür erzeugt und benötigt: Fachmodelle, Pläne, Kollisionsberichte, Terminpläne und Protokolle.
+
+    ![Das 3D-Modell ist ein Teil des Projektinformationsmodells. Zum PIM gehören auch Pläne, Tabellen, Berichte und Dokumente.](bilder/02-3d-modell-pim.jpg)
 
 ??? punkt "Das Asset-Informationsmodell (AIM) ist das Informationsmodell der Betriebsphase."
     Ein Asset ist ein Gegenstand, der für eine Organisation einen Wert hat, zum Beispiel ein Gebäude, eine Brücke oder eine Lüftungsanlage. Das AIM enthält die Informationen für Betrieb, Wartung und spätere Umbauten.

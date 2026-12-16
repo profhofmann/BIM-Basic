@@ -117,6 +117,10 @@ quellen:
 ??? punkt "Jedes Bauteil gehört zu einer Klasse und kann einen Typ haben."
     Die Klasse beschreibt die Art des Bauteils, zum Beispiel IfcDoor. Der Typ fasst gleiche Bauteile zusammen, zum Beispiel alle Türen T30 mit 1,01 m Breite. Merkmale am Typ gelten für alle Exemplare dieses Typs.
 
+    ![Die Klasse IfcWindow erbt ihre Attribute über mehrere Stufen von der obersten Klasse IfcRoot.](bilder/11-vererbung-ifcwindow.png)
+
+    Jede Klasse erbt die Attribute der Klassen über ihr. Deshalb besitzt ein Fenster wie jedes Objekt eine GlobalId. <span class="pruefen">IfcWindowStandardCase ist in IFC 4.3 nicht mehr enthalten, Abbildung zu prüfen</span>
+
 ??? punkt "Merkmale stehen in Gruppen, den Property Sets."
     buildingSMART definiert Standardgruppen mit dem Präfix Pset_. Die Gruppe Pset_DoorCommon enthält zum Beispiel FireRating und IsExternal. Projektbezogene Merkmale stehen in eigenen Gruppen, deren Namen die AIA festlegen sollte.
 
@@ -130,6 +134,10 @@ quellen:
 
 ??? punkt "Die Exporteinstellung entscheidet über die Qualität der IFC-Datei."
     In Revit legen Sie die Einstellung unter Datei, Exportieren, IFC fest. Dort wählen Sie Version und MVD und bestimmen, welche Merkmalgruppen und Mengen exportiert werden. Das Büro speichert eine geprüfte Einstellung als Vorlage.
+
+    ![Der Dialog für die IFC-Exporteinstellung in Autodesk Revit. Auf der Registerkarte Allgemein stehen IFC-Version, Austauschanforderung und Koordinatenbasis.](bilder/11-revit-ifc-export.png)
+
+    Das Feld Koordinatenbasis entscheidet über die Lage des Modells. Das Praxisproblem weiter unten zeigt die Folgen einer falschen Wahl.
 
 ??? punkt "Die Zuordnung von Kategorien zu IFC-Klassen wird in einer Tabelle gepflegt."
     Revit führt dafür eine Zuordnungstabelle für Kategorien. Einzelne Bauteile ordnen Sie über den Parameter IfcExportAs einer anderen Klasse zu. Das Proxy-Problem aus dem Einstieg lösen Sie an dieser Stelle.
