@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 7
 ue: 4
-foundation: {termin: 2, praesenz: 90, selbststudium: 40, hinweis: "Schwerpunkt, Übung 07 und Praxisproblem vollständig"}
+foundation: {termin: 2, praesenz: 90, selbststudium: 70, hinweis: "Schwerpunkt, Übung 07 und Praxisproblem vollständig"}
 einleitung: >-
   Der BIM-Abwicklungsplan (BAP) beschreibt, wie das Projektteam die Anforderungen der AIA erfüllt. Er legt Rollen,
   Verantwortlichkeiten, Lieferplan und Abläufe fest. Diese Seite zeigt den Weg von den AIA zum BAP, die Verantwortlichkeitsmatrix
@@ -19,7 +19,8 @@ lernziele:
   - text: Brüche zwischen AIA und BAP erkennen und benennen.
 ablauf:
   - {start: 0, dauer: 10, titel: "Einstieg: Wer gibt frei?"}
-  - {start: 10, dauer: 25, titel: "Der BAP als Antwort auf die AIA"}
+  - {start: 10, dauer: 15, titel: "Der BAP als Antwort auf die AIA"}
+  - {start: 25, dauer: 10, titel: "Der BAP als Prozessbeschreibung der Anwendungsfälle"}
   - {start: 35, dauer: 20, titel: "Rollen im BIM-Projekt"}
   - {start: 55, dauer: 25, titel: "Verantwortlichkeitsmatrix nach RACI"}
   - {start: 80, dauer: 15, titel: "Prüfung der Lieferkette"}
@@ -82,6 +83,7 @@ quellen:
   - {text: "BIM für Bundesbauten: Arbeitshilfe Muster-AIA, Kapitel 5.2 BIM-Rollen", url: "https://fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/BIM_AH_Muster-AIA.pdf"}
   - {text: "Baustein RACI aus Uebergabe-BIM-Basic.md (Stand 08.12.2026)"}
   - {text: "BIM 2, Projektaufgabe Lindenhain: BAP v0.9 Entwurf (Lücken als Lernanlass)"}
+  - {text: "BIM 1, Vorlesung 06 (BAP), Folien 5 bis 16; BIM 1, Vorlesung 07, Folien 15 bis 17; BIM 2, Vorlesung 02, Folien 9 bis 20"}
   - {text: "Deck 060 AIA und BAP (Folien 10 bis 13), Deck 035 (Folien 16 bis 19), Deck 020 (Folie 6)"}
 ---
 
@@ -100,6 +102,24 @@ quellen:
 
     ![Interne Dokumente des Auftraggebers wie BIM-Strategie und BIM-Ziele führen zu den AIA und der Modellierungsrichtlinie. Daraus entstehen der vorläufige BAP und der BAP.](bilder/07-dokumentenkette-aia-bap.png)
 
+??? punkt "Die AIA beschreiben das Was, der BAP beschreibt das Wie."
+    BIM 1, Vorlesung 06, Folie 5, stellt beide Dokumente nach VDI 2552 Blatt 10 gegenüber:
+
+    | AIA (Auftraggeberseite) | BAP (Auftragnehmer- und Projektteamseite) |
+    | --- | --- |
+    | beschreiben Anforderungen an Informationslieferungen | beschreibt die konkrete Umsetzung |
+    | definieren Ziele, Anwendungsfälle, Lieferobjekte, Qualitäten und Termine | regelt Prozesse, Rollen, Workflows, CDE, Software, Prüfungen und Lieferwege |
+    | sind in der Regel Vertragsbestandteil | wird nach Vertragsschluss abgestimmt und fortgeschrieben |
+    | | ist die Antwort auf die AIA, nicht ihr Ersatz |
+
+    Merksatz der Folie: Der BAP muss immer den Bezug zu den AIA halten und konkret machen, wie sich das Wie auf das Was bezieht. VDI 2552 Blatt 10 beschreibt den BAP als Dokument, in dem nach Vertragsschluss die abgestimmte Vorgehensweise zur Lieferung von Informationen und Daten und zur Erfüllung der vereinbarten AIA dokumentiert wird. Vorgaben aus den AIA, Ergänzungen im BAP und gemeinsam vereinbarte Anpassungen müssen unterscheidbar bleiben. Deshalb ist es sinnvoll, AIA und BAP gleich zu gliedern.
+
+??? punkt "Die AIA leitet das BIM-Management, den BAP leitet die BIM-Gesamtkoordination."
+    Deck 060, Folien 10 und 11, fasst beide Dokumente so zusammen:
+
+    - AIA: Lastenheft. Sie definieren Ziel-, Struktur- und Inhaltsvorgaben der Auftraggeberseite. Sie sind Vertragsgrundlage für alle am Bauwerk Beteiligten und werden kollaborativ zum BAP fortgeschrieben. Die Leitung hat das BIM-Management.
+    - BAP: Pflichtenheft. Er regelt vertragliche Leistungen, Rollen, Zuständigkeiten und Verantwortlichkeiten der Projektbeteiligten, um einen durchgängigen Datentransfer sicherzustellen. Alle am Bau Beteiligten entwickeln ihn iterativ weiter. Ziel ist die Erfüllung der BIM-Vorgaben aus den AIA mit eigens definierten Prozessen. Die Leitung hat die BIM-Gesamtkoordination.
+
 ??? punkt "ISO 19650-2 unterscheidet den BAP vor und nach der Beauftragung."
     Mit dem Angebot reicht der Bieter einen BAP vor Beauftragung ein. Er zeigt, wie der Bieter die AIA erfüllen will, und enthält eine grobe Verantwortlichkeitsmatrix. Nach der Beauftragung wird der BAP bestätigt und um die detaillierte Matrix und den Lieferplan ergänzt <span class="pruefen">Abschnitte 5.3 und 5.4 zu prüfen</span>.
 
@@ -115,13 +135,209 @@ quellen:
     | Software und Austauschformate | Archicad, Revit, Solibri, IFC 4 |
     | Qualitätssicherung | Eigenprüfung vor dem Teilen, Prüfung gegen IDS |
 
+??? punkt "VDI 2552 Blatt 10 empfiehlt eine Struktur für den BAP."
+    BIM 1, Vorlesung 06, Folie 6, gibt die empfohlene Struktur nach VDI 2552 Blatt 10, Abschnitt 6.3, wieder:
+
+    | Abschnitt | Inhalt |
+    | --- | --- |
+    | 6.3.1 Einleitung | Umgang mit dem Dokument; Rahmenbedingungen aus den AIA übernehmen und konkretisieren |
+    | 6.3.2 Projektspezifische Einleitung | Vorgaben der AIA überprüfen und projektspezifisch konkretisieren |
+    | 6.3.3 Projektziele | BIM-Ziele aus den AIA bestätigen, ergänzen und projektbezogen schärfen |
+    | 6.3.4 Rollen und Verantwortlichkeiten | Projektorganisations- und Verantwortlichkeitsmatrix mit Ansprechpartnern und Vertretungen; projektspezifische Schulungs- und Trainingsmaßnahmen |
+    | 6.3.5 Prozesse | Daten- und Informationsmanagement einschließlich Eignungscodes nach VDI 2552 Blatt 1; Planungskoordination, Häufigkeit und Durchführung der Besprechungen; Qualitätssicherung und Plausibilitätskontrolle; Datensicherheit; festgelegte BIM-Anwendungsfälle |
+    | 6.3.6 Technologie | Gemeinsame Datenumgebung (CDE) und Schnittstellen für den Datenaustausch; Software und Lizenzen für Autoren-, Aggregations-, Analyse- und Prüfwerkzeuge |
+    | 6.3.7 Daten- und Informationslieferung | Übergabe an Auftragnehmer und Auftraggeber; Liefergegenstände aus Modellen; Modellbereinigung; Datensicherheit |
+
+    Der Schwerpunkt eines BAP liegt nicht im Inhaltsverzeichnis, sondern in den Prozessen (Folie 16). <span class="pruefen">Abschnittsnummern am Normtext VDI 2552 Blatt 10 zu prüfen</span>
+
 ??? punkt "Der Lieferplan legt jede Lieferung mit Verantwortlichen und Termin fest."
     Jedes Teilteam erstellt einen eigenen Lieferplan (TIDP). Die BIM-Gesamtkoordination führt die Pläne zum Gesamtplan (MIDP) zusammen. Jede Lieferung im MIDP braucht eine Zeile in der Verantwortlichkeitsmatrix.
+
+??? punkt "Ein Data Drop ist eine vereinbarte Informationslieferung, kein Upload."
+    BIM 1, Vorlesung 07, Folie 15, beschreibt den Data Drop als qualifizierten Übergabepunkt mit fünf Merkmalen:
+
+    | Merkmal | Frage |
+    | --- | --- |
+    | Lieferobjekte | Welche Informationscontainer werden geliefert: Fachmodell, Koordinationsmodell, Bericht, Tabelle oder Dokument? |
+    | Status | In welchem Status der CDE liegt die Information vor: in Bearbeitung, geteilt, veröffentlicht oder archiviert? |
+    | Qualitätsnachweis | Welche Prüfung wurde vor der Übergabe durchgeführt und wie wird sie dokumentiert? |
+    | Entscheidung | Wer akzeptiert die Lieferung, fordert Nacharbeit oder gibt sie für den nächsten Prozess frei? |
+    | Rücklauf | Was geschieht bei Mängeln? Wer korrigiert bis wann, und wie wird die Nachprüfung dokumentiert? |
+
+    Merksatz der Folie: Ein Data Drop ist eine vereinbarte Informationslieferung mit Zweck, Inhalt, Status, Prüfregel und Verantwortlichkeit.
+
+??? punkt "TIDP und MIDP bilden den Lieferfahrplan, Hol- und Bringschuld klären die Richtung der Lieferung."
+    BIM 1, Vorlesung 07, Folie 16:
+
+    - TIDP (Task Information Delivery Plan): Lieferplan einer Fachdisziplin, zum Beispiel Architektur, Tragwerk oder TGA. Verantwortlich ist die jeweilige Fachdisziplin mit ihrer BIM-Fachkoordination. Der TIDP legt fest, welche Informationen dieser Fachbereich wann, in welchem Format und an wen liefert.
+    - MIDP (Master Information Delivery Plan): konsolidierter Gesamtlieferplan aus allen TIDP. Er enthält alle Data Drops, Meilensteine, Lieferpfade und Schnittstellen über das gesamte Projekt.
+    - Bringschuld des Auftragnehmers: Der Auftragnehmer muss die geforderten Informationen termingerecht und im vereinbarten Format liefern, ohne dass der Auftraggeber erinnern muss. Die Folgen eines Verzugs (Pönale, Nacharbeit, Eskalation) sind vertraglich zu regeln.
+    - Holschuld des Empfängers: Der Empfänger, oft Auftraggeber, BIM-Management oder Prüfer, muss die gelieferte Information abrufen, prüfen und archivieren.
+
+    Ist nicht eindeutig geregelt, ob aktiv geholt oder geliefert wird, entstehen Lücken. Der BAP legt deshalb je Datentyp und Lieferzeitpunkt fest, welche Seite verantwortlich ist. Die Folie verweist auf den KPI Termintreue von mindestens 95 % (Seite 05).
+
+    Hinweis zur Folie: Die Folie ordnet die Verantwortung für den MIDP dem BIM-Management beziehungsweise dem Informationsmanagement des Auftraggebers zu. Nach DIN EN ISO 19650-2:2019-08, Abschnitt 5.4.5, aggregiert der federführende Informationsbereitsteller, also die Auftragnehmerseite, die TIDP der Aufgabenteams zum MIDP des Bereitstellungsteams. Im deutschen Sprachgebrauch übernimmt das in der Regel die BIM-Gesamtkoordination. Die Begriffe Hol- und Bringschuld stammen aus dem deutschen Vertragsrecht und sind keine Begriffe der ISO 19650 <span class="pruefen">zu prüfen</span>.
 
 ??? punkt "In Plannerly wird der BAP als strukturierter Online-Plan geführt."
     Das Modul Docs erzeugt AIA und BAP aus Vorlagen. Jeder Abschnitt trägt einen Status (In Progress, Shared, Published), der den Status der CDE nachbildet. Änderungen sind im Versionsverlauf nachvollziehbar. Gegenüber einer Word-Datei lässt sich so erkennen, welcher Abschnitt abgestimmt ist.
 
-## 2 Rollen im BIM-Projekt {data-zeit="35" data-art="Inhalt"}
+??? punkt "Vom Entwurf zum verbindlichen BAP führen sechs Schritte."
+    BIM 2, Vorlesung 02, Folie 9, beschreibt den Ablauf vom BAP-Entwurf zum freigegebenen BAP 1.0:
+
+    1. Prüfen: AIA, Projekthandbuch, Lieferplan und BAP-Entwurf abgleichen. Lücken und Widersprüche werden mit Fundstelle als Klärungspunkte erfasst.
+    2. Abstimmen: Festlegungen mit den Fachplanern klären, also Software, Formate, Zuständigkeiten und Termine. In der Praxis geschieht das im BAP-Workshop.
+    3. Entscheiden lassen: Was nur der Bauherr entscheiden kann, geht als Entscheidungsvorlage an den Bauherrn.
+    4. Einarbeiten: Entscheidungen in den BAP übernehmen, Änderungen im Änderungsverzeichnis eintragen, mitgeltende Dokumente mit Stand angeben.
+    5. Freigeben: Prüfung durch BIM-Management oder Bauherrn, Freigabe mit Datum und Name, Veröffentlichung in der CDE.
+    6. Einführen: Alle Beteiligten informieren und einweisen, Abläufe im Testlauf erproben (Upload, Prüfung, BCF).
+
+    Danach wird der BAP fortgeschrieben. Jede Änderung erhält einen Index (1.1, 1.2 …), ein Datum, einen Anlass und eine erneute Freigabe.
+
+??? punkt "Verbindlich wird der BAP vertraglich, organisatorisch und technisch."
+    BIM 2, Vorlesung 02, Folie 10:
+
+    | Ebene | Merkmale |
+    | --- | --- |
+    | Vertraglich | Die AIA sind in der Regel Vertragsbestandteil und fordern den BAP. Der BAP gilt für alle Projektbeteiligten, auch für später beauftragte. Abweichungen von den AIA sind im BAP erkennbar und vom Auftraggeber genehmigt. |
+    | Organisatorisch | Erstellt, mitgewirkt, geprüft und freigegeben stehen mit Namen und Datum auf dem Deckblatt. Der freigegebene Stand liegt veröffentlicht in der CDE, ältere Stände sind archiviert. Die Beteiligten sind eingewiesen, Rückfragen laufen über festgelegte Wege. |
+    | Technisch | Die Regeln sind in der CDE eingestellt: Benennungsvorlage, Rechte, Freigabeablauf. Prüfregeln sind maschinenlesbar, zum Beispiel als IDS. Eingestellte Regeln prüft die CDE beim Hochladen, nicht der Mensch im Nachgang. |
+
+??? punkt "Deckblatt und Änderungsverzeichnis zeigen, welcher Stand gilt und warum er sich geändert hat."
+    BIM 2, Vorlesung 02, Folie 11. Das Änderungsverzeichnis folgt direkt nach dem Deckblatt.
+
+    - Deckblatt: Projekt, Dokumenttitel, Version (Index), Datum und Status; Verantwortlichkeiten für den BAP (erstellt, mitgewirkt, geprüft, freigegeben) mit Name und Datum; mitgeltende Dokumente mit Version und Datum, also AIA, Projekthandbuch, Lieferplan und LOIN.
+    - Änderungsverzeichnis: eine Zeile je Index mit Datum, Änderung und betroffenen Abschnitten; Grundlage der Änderung als Verweis auf Klärungspunkt oder Entscheidung; Prüfung und Freigabe mit Name.
+
+    Ein Beispiel für eine Zeile: Index 1.1, Kapitel 7.4, die Freigabe des Koordinationsstands erfolgt durch das BIM-Management statt durch den Bauherrn, Grundlage Klärungspunkt K-17 und Entscheidung des Bauherrn (Folie 12, fiktives Projekt).
+
+## 2 Der BAP als Prozessbeschreibung der Anwendungsfälle {data-zeit="25" data-art="Inhalt"}
+
+??? punkt "Ein Anwendungsfall wird im BAP erst umsetzbar, wenn acht Fragen geregelt sind."
+    BIM 1, Vorlesung 06, Folie 7:
+
+    | Frage | Inhalt |
+    | --- | --- |
+    | Auslöser | Wann beginnt der Prozess? |
+    | Rollen | Wer ist beteiligt? |
+    | Input | Welche Modelle, Daten und Dokumente werden benötigt? |
+    | Ablauf | Welche Schritte werden durchgeführt? |
+    | Output | Welches Ergebnis entsteht? |
+    | Prüfung | Woran wird die Qualität gemessen? |
+    | Freigabe | Wann darf das Ergebnis verwendet werden? |
+    | Rücklauf | Was geschieht bei Mängeln? |
+
+    Ein Anwendungsfall wie die Kollisionsprüfung ist zunächst nur eine fachliche Absicht. Der BAP macht daraus einen Projektprozess mit Uploadterminen, Modellständen, Fachmodellprüfung, Koordinationsmodell, Prüfung, Besprechung der Konflikte, BCF-Themen, Nachverfolgung und Freigabe.
+
+    Die Brücke zum LOIN: Der LOIN-Anhang legt für jeden Anwendungsfall fest, welche Modellelemente und Merkmale geliefert werden müssen. Er ist die prüfbare Schnittstelle zwischen der Anforderung in den AIA und dem Prozess im BAP. Er definiert je Modellelement geometrische und alphanumerische Anforderungen je Leistungsphase (Seite 09).
+
+??? punkt "Für den Anwendungsfall Koordination der Fachgewerke regelt der BAP neun Fragen."
+    BIM 1, Vorlesung 06, Folie 8. Die AIA fordern: Fachmodelle sollen koordiniert und Konflikte erkannt werden. Der BAP regelt daraufhin:
+
+    1. Welche Fachmodelle werden koordiniert?
+    2. Wann werden sie geliefert?
+    3. In welchem Status der CDE?
+    4. Wer prüft das Fachmodell vorher?
+    5. Wer erstellt das Koordinationsmodell?
+    6. Welche Toleranzen gelten?
+    7. Wie werden Konflikte dokumentiert?
+    8. Wer bearbeitet die Konflikte?
+    9. Wann ist der Prozess abgeschlossen?
+
+    Toleranzen sind nicht trivial. Ein realer Pre-BAP legt in Leistungsphase 2 eine Toleranz von 50 mm fest. Der Muster-BAP für Bundesbauten nennt je nach Phase 5 bis 10 cm.
+
+??? punkt "Der Muster-BAP des Bundes beschreibt die Prozesslogik der Koordination."
+    BIM 1, Vorlesung 06, Folie 9, verweist auf drei Kapitel des Muster-BAP für Bundesbauten:
+
+    - Kapitel 6.2 BIM-Koordination: Welche Fachmodelle werden in welcher Version für welchen Zweck zu einem Koordinationsmodell zusammengeführt?
+    - Kapitel 6.2.3 Modellbasiertes Aufgabenmanagement: Dokumentierte Konflikte werden einer zuständigen Person modellbasiert zugewiesen und über ein Aufgabenmanagementsystem mit BCF-Schnittstelle nachverfolgt.
+    - Kapitel 6.2.4 Testläufe: Sie dienen der Erprobung von Datenübergaben und Prozessen.
+
+    Der Muster-BAP gibt die Struktur vor. Die konkreten Inhalte müssen für jedes Projekt gefüllt werden. Ein Muster-BAP ist deshalb kein fertiger BAP.
+
+??? punkt "Ein realer Pre-BAP legt Formate und Intervalle der Zusammenarbeit fest."
+    BIM 1, Vorlesung 06, Folie 10, zeigt einen Auszug aus einem realen Pre-BAP:
+
+    - BIM-Kick-off
+    - BAP-Workshop
+    - Freigabe des BAP
+    - BIM-Gesamtkoordination alle 14 Tage
+    - BIM-Jour-fixe alle vier Wochen
+    - Testphase: Fachmodelle, CDE, Koordinationsmodell, Kompatibilität, Issue-Management
+
+    Der Auszug enthält bereits echte Projektlogik, aber auch Platzhalter und Kommentare. Ein Pre-BAP oder Arbeitsstand ist deshalb noch kein fertiger, belastbarer BAP.
+
+??? punkt "Testläufe prüfen den Informationsprozess, nicht das Gebäude."
+    BIM 1, Vorlesung 06, Folie 12. Im Testlauf wird geprüft:
+
+    - Können Fachmodelle erzeugt und exportiert werden?
+    - Enthalten die Modelle die geforderten Grundinformationen?
+    - Funktioniert der Upload in die CDE?
+    - Können Fachmodelle zu einem Koordinationsmodell zusammengeführt werden?
+    - Funktioniert der Import in andere Autorensoftware?
+    - Funktioniert das BCF- und Issue-Management?
+    - Wird ein Testbericht erzeugt?
+
+    VDI 2552 Blatt 10 nennt Testläufe als Mittel, um Festlegungen im BAP zu plausibilisieren und Schnittstellenprobleme früh zu erkennen. Der Muster-BAP sieht für Testdaten einen eigenen Bereich in der CDE vor. Der reale Pre-BAP führt jeden Testschritt mit Start- und Endzeitpunkt auf.
+
+??? punkt "Aus einem Anforderungssatz der AIA wird ein Prozess mit zehn Schritten."
+    BIM 1, Vorlesung 06, Folie 13. Die AIA fordern: „Die Fachmodelle sind regelmäßig zur Koordination bereitzustellen.“ Der BAP macht daraus diesen Prozess:
+
+    1. Das Fachmodell wird intern erstellt.
+    2. Die BIM-Autorin oder der BIM-Autor prüft die Modellgrundlagen.
+    3. Die BIM-Fachkoordination prüft das Fachmodell.
+    4. Das Fachmodell wird im Status „geteilt“ in die CDE hochgeladen.
+    5. Die BIM-Gesamtkoordination erstellt das Koordinationsmodell.
+    6. Die Modellprüfung wird durchgeführt.
+    7. Konflikte werden als BCF-Issues dokumentiert.
+    8. Die Verantwortlichen bearbeiten die Issues.
+    9. Die Nachprüfung erfolgt.
+    10. Der koordinierte Modellstand wird freigegeben und veröffentlicht.
+
+    Der LOIN-Anhang sorgt dafür, dass die Fachmodelle die richtigen Inhalte haben. Der BAP-Prozess sorgt dafür, dass die Modelle zur richtigen Zeit am richtigen Ort sind.
+
+??? punkt "Ein Statuswechsel in der CDE ist eine Qualitätsentscheidung."
+    BIM 1, Vorlesung 06, Folie 14, zeigt die Statusübergänge nach dem Muster-BAP (Tabelle 19):
+
+    | Übergang | Prüfung und Verantwortung |
+    | --- | --- |
+    | In Bearbeitung zu Geteilt | Prüfung der Planungs- und Datenqualität; Fachmodelle durch die BIM-Fachkoordination, Koordinationsmodell durch die BIM-Gesamtkoordination |
+    | Geteilt zu Veröffentlicht | finale Prüfung vor dem Meilenstein durch den Auftragnehmer, abschließend durch das BIM-Management |
+    | Veröffentlicht zu Archiviert | strukturierte Archivierung durch die Projektsteuerung unter Mitwirkung des BIM-Managements |
+
+    CDE-Status sind keine Ordnernamen. Der BAP muss festlegen, wer die Qualitätsentscheidung trifft. Wer den Status setzt, übernimmt Qualitätsverantwortung. Seite 08 behandelt die CDE ausführlich.
+
+??? punkt "Elf Prüffragen bewerten die Prozesse eines BAP."
+    BIM 1, Vorlesung 06, Folie 15, nennt zu jeder Prüffrage die typische Schwäche in der Praxis:
+
+    | Prüffrage | Typische Schwäche |
+    | --- | --- |
+    | Welcher Anwendungsfall wird umgesetzt? | Der Text der AIA wird nur wiederholt. |
+    | Welche Informationsanforderung liegt zugrunde? | Es fehlt der Bezug zum LOIN. |
+    | Welche Rollen sind beteiligt? | Die Rollen bleiben abstrakt, Personen fehlen. |
+    | Welche Eingangsmodelle und Daten werden benötigt? | Die Lieferzeitpunkte sind unklar. |
+    | Welche Schritte laufen ab? | Der Anwendungsfall ist nicht als Prozess beschrieben. |
+    | Welche Software, CDE und Schnittstellen? | Die Status der CDE fehlen. |
+    | Welche Liefergegenstände entstehen? | Die Datenformate sind unklar. |
+    | Wann wird geliefert? | Termine fehlen. |
+    | Wie wird geprüft? | Konkrete Prüfregeln fehlen. |
+    | Wie werden Mängel dokumentiert? | Der Ablauf für BCF und Issues fehlt. |
+    | Wann ist der Prozess abgeschlossen? | Freigabekriterien fehlen. |
+
+    Die Tabelle eignet sich als Bewertungsraster für einen BAP-Auszug. Qualität wird am konkreten Dokument geprüft, nicht abstrakt.
+
+??? punkt "Ein guter BAP macht BIM-Prozesse prüfbar."
+    Kernaussagen von BIM 1, Vorlesung 06, Folie 16:
+
+    - Der BAP ist die Umsetzungsantwort auf die AIA, nicht ihr Ersatz.
+    - Der Schwerpunkt liegt nicht im Inhaltsverzeichnis, sondern in den Prozessen.
+    - BIM-Anwendungsfälle brauchen klare Abläufe, Rollen, Lieferobjekte und Prüfungen.
+    - CDE-Status, BCF-Workflow, LOIN-Anhang und Testläufe sind Bestandteile der Prozesse.
+    - Ein Muster-BAP liefert Struktur, ein Projekt-BAP muss konkrete Entscheidungen enthalten.
+    - Ein guter BAP macht BIM-Prozesse prüfbar.
+
+    Ohne Prozessbezug bleibt der BAP eine Word-Datei mit Tabellen.
+
+## 3 Rollen im BIM-Projekt {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "Rollen beschreiben Aufgaben und Befugnisse, keine Personen."
     Eine Person kann mehrere Rollen ausfüllen. Eine Rolle kann im Laufe des Projekts auf eine andere Person übergehen. Deshalb stehen in der Verantwortlichkeitsmatrix Rollen und keine Namen.
@@ -144,13 +360,16 @@ quellen:
 ??? punkt "Mit BIM-Management und BIM-Koordination ist ein neues Berufsbild entstanden."
     Das Berufsbild bietet Architektinnen, Architekten und Bauingenieuren neue Chancen. Zu den Aufgaben gehören (Deck 020, Folie 6):
 
-    - Definition von Informationsanforderungen (AIA, BAP)
+    - Definition von Informationsanforderungen (AIA, PIA, BAP und weitere)
     - Kontrolle des Modellaufbaus und der Modellkoordination
     - Koordination im Team für das Gebäudemodell, zum Beispiel Freischaltungen und Struktur
     - Datenmanagement
     - Leistungscontrolling
 
     In jedem Projekt stellt sich die Frage, wer diese Aufgaben im Projektteam wahrnimmt. Dafür ist fundiertes, interdisziplinäres Wissen in der Planung nötig.
+
+??? punkt "Die BIM-Koordination erstellt die Modellierungsrichtlinie und schreibt sie fort."
+    Deck 020, Folie 36: Die BIM-Koordination übernimmt in der Organisation die Erstellung und Fortschreibung der Modellierungsrichtlinien. Sie regeln Schichtenaufbau, Parametrik, Property Sets, Modellierungstiefe (LOG) und Datenaustausch (IFC). Die Richtlinie des Büros wird mit einer gegebenenfalls geforderten Modellierungsrichtlinie des Auftraggebers abgeglichen.
 
 ??? punkt "Ohne klar definierte Rollen entstehen Lücken und Doppelarbeit."
     Prüfen zwei Rollen dasselbe Modell, entsteht Doppelarbeit. Prüft keine Rolle, gelangt ein fehlerhaftes Modell in den Umlauf. Die Rollen müssen außerdem mit den Leistungsbildern der Planerverträge übereinstimmen. Eine Rolle, die vertraglich niemand übernommen hat, bleibt unbesetzt.
@@ -159,15 +378,36 @@ quellen:
 
     Die Abbildung zeigt zwei Ebenen der Qualitätsprüfung: das einzelne Fachmodell und das zusammengeführte Modell. Darstellung in Anlehnung an Dirk Hennings.
 
-## 3 Verantwortlichkeitsmatrix nach RACI {data-zeit="55" data-art="Inhalt"}
+## 4 Verantwortlichkeitsmatrix nach RACI {data-zeit="55" data-art="Inhalt"}
 
 ??? punkt "Eine RACI-Matrix ordnet jeder Aufgabe oder Lieferung je Rolle einen von vier Buchstaben zu."
     R (Responsible) führt die Aufgabe aus oder erstellt die Lieferung. A (Accountable) verantwortet das Ergebnis und gibt es frei. C (Consulted) wird vorher beteiligt. I (Informed) wird über das Ergebnis informiert.
+
+??? punkt "Rollenliste, Verantwortlichkeitsmatrix und Lieferplan bauen aufeinander auf."
+    BIM 2, Vorlesung 02, Folie 18, unterscheidet drei Ebenen im BAP:
+
+    | Ebene | Frage | Inhalt | Grundlage |
+    | --- | --- | --- | --- |
+    | Rollenliste | Wer ist wer? | Rolle, Organisation, Person, Vertretung, Kontakt; Zuordnung je Leistungsphase | VDI 2552 Blatt 10, 6.3.4; Muster-BAP Bundesbauten, Tabelle 16 |
+    | Verantwortlichkeitsmatrix | Wer macht was im Informationsmanagement? | Aufgaben mal Rollen: führt aus, verantwortet, wirkt mit, wird informiert | ISO 19650-2, 5.4.2 und Anhang A |
+    | Lieferplan | Wer liefert welchen Container an wen, bis wann? | Container, Ersteller, Empfänger, Termin, Format, LOIN | ISO 19650-2, 5.4.4 (TIDP) und 5.4.5 (MIDP) |
+
+    Ohne Rollenliste gibt es keine Matrix, ohne Matrix keinen belastbaren Lieferplan. RACI ist eine allgemeine Methode des Projektmanagements und keine Erfindung der ISO 19650 (Folie 19).
+
+??? punkt "Für BIM-Prozesse reicht „Das macht der BIM-Manager“ nicht aus."
+    BIM 1, Vorlesung 07, Folie 17: Bei jedem Prozessschritt muss klar sein, wer liefert, wer prüft, wer freigibt und wer bei Mängeln reagiert. Am Beispiel der Fachmodell-Koordination:
+
+    - BIM-Autorin oder BIM-Autor: erstellt das Modell
+    - BIM-Fachkoordination: prüft das Fachmodell
+    - BIM-Gesamtkoordination: prüft das Koordinationsmodell
+    - BIM-Management oder Auftraggeber: überwacht die Freigabe- und Qualitätslogik
 
 ??? punkt "Für eine gültige Matrix gelten drei Regeln."
     1. Jede Zeile hat genau ein A.
     2. Jede Zeile hat mindestens ein R.
     3. In den Spalten stehen Rollen, keine Personen.
+
+    BIM 2, Vorlesung 02, Folie 20, ergänzt weitere Prüffragen an eine belastbare Matrix. Im BAP ist jede Rolle mit Person und Vertretung besetzt. Der Bauherr steht nur dort, wo er tatsächlich entscheidet oder freigibt. Jede Zeile trägt eine Fundstelle in AIA, Projekthandbuch oder Lieferplan. Leere oder doppelt besetzte Zellen werden zu Klärungspunkten. Beispiel: Die AIA nennen den Bauherrn als Freigebenden des Koordinationsstands, der BAP das BIM-Management. In der Zeile stehen dann zwei A. Daraus wird ein Klärungspunkt, über den der Bauherr entscheidet.
 
 ??? punkt "Ein Beispiel für ein Hochbauprojekt zeigt die Trennung von Autorisierung und Abnahme."
     | Aufgabe oder Lieferung | AG | BIM-M AG | GK | ARC | TWP | TGA | Firma |
@@ -188,7 +428,7 @@ quellen:
 ??? punkt "Aus der Matrix lässt sich ein prüfbarer KPI ableiten."
     KPI: Anteil der Lieferungen im Lieferplan, denen die Matrix genau ein A zuordnet. Zielwert 100 %. Der KPI zeigt, ob Lieferplan und Matrix übereinstimmen. Weichen beide voneinander ab, sinkt der Wert.
 
-## 4 Prüfung der Lieferkette {data-zeit="80" data-art="Inhalt"}
+## 5 Prüfung der Lieferkette {data-zeit="80" data-art="Inhalt"}
 
 ??? punkt "Der Auftraggeber prüft vor der Beauftragung, ob das Lieferteam die geforderten Informationen erzeugen kann."
     ISO 19650-2 sieht vor, dass Fähigkeit und Kapazität des Lieferteams bewertet werden (DIN EN ISO 19650-2, Abschnitte 5.3.3 und 5.3.4). Geprüft wird, ob der Informationsprozess eingehalten werden kann. Softwarekenntnis allein genügt nicht.

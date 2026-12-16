@@ -137,6 +137,14 @@ quellen:
     - Der Freigabe- und Prüfstand von Informationen soll jederzeit nachvollziehbar sein.
     - Mengen und Bauteilinformationen sollen verlässlich ausgewertet werden können.
 
+    Deck 060, Folie 15, zeigt die Ableitung an einem durchgehenden Beispiel:
+
+    | Ebene | Ableitung | Beispiel |
+    | --- | --- | --- |
+    | Übergeordnetes Projektziel | vom Auftraggeber festgelegt | „Einbeziehung der Öffentlichkeit“ |
+    | BIM-Ziel | abgeleitet aus dem Projektziel | „Verbessertes Verständnis der Planung in der Öffentlichkeit“ |
+    | Anwendungsfall | abgeleitet aus dem BIM-Ziel: Für welchen Zweck wird das Modell genutzt? | „Modellbasierte Visualisierung und Kommunikation, VR, AR“ |
+
 ??? punkt "Ein BIM-Ziel ist ein nachprüfbarer Sollzustand."
     BIM-Ziele müssen konkret, überprüfbar und messbar formuliert sein. Erst dadurch lässt sich später bewerten, ob der Einsatz der BIM-Methode den gewünschten Nutzen gebracht hat. Ein BIM-Ziel beschreibt daher nicht nur eine allgemeine Absicht, sondern einen nachweisbaren Soll-Zustand (BIM 1, Vorlesung 03, Folie 5, und Deck 140, Folie 7). Beispiele für messbare BIM-Ziele nach diesen Folien:
 
@@ -293,7 +301,7 @@ quellen:
 
     Deck 140, Folie 6, setzt einen anderen Schwerpunkt: Der Umfang beziehungsweise die Anzahl der verwendeten Anwendungsfälle definiert, ob es sich um „Little BIM“ oder „Big BIM“ handelt. Wer nur wenige Anwendungsfälle nutzt, arbeitet danach mit Little BIM (Deck 050, Folie 3, Wiederholungsfrage). Beide Sichtweisen hängen zusammen: Ein Projekt mit wenigen Anwendungsfällen beschränkt sich meist auch auf wenige Disziplinen und Phasen. Für den Einstieg empfiehlt Deck 060, mit wenigen Anwendungsfällen zu beginnen, die einen klaren Nutzen zeigen.
 
-## 2a Vom Anwendungsfall zum Prozess {data-zeit="65" data-art="Inhalt"}
+## 3 Vom Anwendungsfall zum Prozess {data-zeit="65" data-art="Inhalt"}
 
 ??? punkt "Ein Anwendungsfall braucht einen Prozess. Erst der Prozess macht ihn prüfbar."
     BIM 1, Vorlesung 07, Folie 6, wiederholt den roten Faden: Keine Anforderung ohne Ziel, kein Modell ohne Zweck. Die Kette lautet AIA (der Auftraggeber beschreibt den Bedarf), BIM-Ziel (der Nutzen wird messbar), Anwendungsfall (konkrete BIM-Nutzung), Prozess (wer macht was wann), Informationslieferung (Modell, Bericht, Tabelle) und Prüfung oder Freigabe (Akzeptanz oder Rücklauf).
@@ -392,7 +400,7 @@ quellen:
 
     Diese Fehler führen in Projekten zu Mehrarbeit, ungeklärten Zuständigkeiten und Daten, die zwar vorhanden, aber nicht verwendbar sind. Seite 07 behandelt Data Drop, Lieferpläne und RACI, Seite 09 den LOIN.
 
-## 3 BIM-Dimensionen einordnen {data-zeit="70" data-art="Inhalt"}
+## 4 BIM-Dimensionen einordnen {data-zeit="70" data-art="Inhalt"}
 
 ??? punkt "In Marketing und Fachpresse wird BIM in Dimensionen von 3D bis 7D gezählt, teils bis 10D."
     Die Zählung soll den Leistungsumfang von BIM veranschaulichen. 3D steht für die Geometrie, 4D für die Zeit, 5D für die Kosten. Ab 6D weichen die Quellen voneinander ab. 6D steht je nach Quelle für Nachhaltigkeit oder für Betrieb, 7D für Betrieb oder für Nachhaltigkeit <span class="pruefen">Belege aus Herstellermaterial ergänzen</span>.
@@ -418,7 +426,7 @@ quellen:
 
     **Abhilfe.** Der Vertrag übersetzt „5D“ in einen Anwendungsfall, zum Beispiel „Kostenberechnung nach DIN 276 bis zur zweiten Ebene aus dem Modell in Leistungsphase 3“. Die AIA legen Klassifikation, Mengen und Geschosszuordnung als Merkmale fest. Seite 16 setzt diesen Anwendungsfall in NOVA AVA um.
 
-## 4 Use Case Management von buildingSMART {data-zeit="95" data-art="Inhalt"}
+## 5 Use Case Management von buildingSMART {data-zeit="95" data-art="Inhalt"}
 
 ??? punkt "Das Use Case Management (UCM) ist eine Plattform von buildingSMART, auf der Anwendungsfälle strukturiert beschrieben und geteilt werden."
     Die Plattform ist unter ucm.buildingsmart.org erreichbar. Sie deckt den Lebenszyklus von der Planung bis zum Rückbau ab. Den Betrieb verantwortet laut buildingSMART das Chapter für Deutschland, Österreich und die Schweiz, die strategische Ausrichtung ein internationales Gremium.
@@ -485,7 +493,7 @@ quellen:
 ??? punkt "Vorführung: Die Lehrperson sucht im UCM einen Anwendungsfall zur Kollisionsprüfung und öffnet die vier Kernelemente."
     Die Studierenden notieren, welche der vier Elemente der Eintrag enthält. Viele Einträge enthalten Beschreibung und Prozesskarte, aber noch keine IDS. In Übung 05 suchen die Studierenden selbst einen Eintrag.
 
-## 5 Werkzeuge je Anwendungsfall {data-zeit="110" data-art="Inhalt"}
+## 6 Werkzeuge je Anwendungsfall {data-zeit="110" data-art="Inhalt"}
 
 ??? punkt "Das Werkzeug folgt aus dem Anwendungsfall und nicht umgekehrt."
     Ein Büro wählt zuerst die Anwendungsfälle aus, die es anbieten will. Danach prüft es, welche Software, welche Hardware und welche gemeinsame Datenumgebung diese Anwendungsfälle erfordern. VDI/BS-MT 2552 Blatt 8.1 gliedert den Überblick über BIM-Werkzeuge deshalb nach Anwendungsfällen. Wer mit dem Kauf einer Software beginnt, richtet seine Abläufe nach dem Werkzeug aus.

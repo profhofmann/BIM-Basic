@@ -94,11 +94,29 @@ quellen:
     Eine Lieferung lässt sich nur gegen eine Anforderung prüfen. Fehlt die Anforderung, gibt es keinen Mangel. Die Prüfung von Modellen gegen Anforderungen behandeln die Seiten 08 und 12.
 
 ??? punkt "Voraussetzung ist eine BIM-Strategie des Auftraggebers."
-    Der Satz „Wir würden gern auch mal BIM machen“ reicht nicht aus (Deck 060). Der Auftraggeber muss wissen, welche Ziele er verfolgt und welche Anwendungsfälle er einsetzen will. Für den Einstieg empfiehlt sich ein Pilotprojekt mit wenigen Anwendungsfällen.
+    Deck 060, Folie 8: Eine BIM-Strategie des Auftraggebers ist zwingend erforderlich. Besteht nur der Wunsch „Wir würden jetzt gern auch mal BIM machen“, ist zuvor eine BIM-Strategie zu erarbeiten. Dazu gehören:
+
+    - ein unternehmensspezifischer BIM-Implementierungsplan mit Roadmap,
+    - realistische BIM-Ziele und wenige Anwendungsfälle für die Pilotphase,
+    - in Folgeprojekten der Abgleich und die kontinuierliche Erweiterung von BIM-Zielen und Anwendungsfällen,
+    - eine realistische Abstimmung mit dem Auftraggeber zu Planungszeiten, Honorierung und Erfüllung der BIM-Anforderungen,
+    - der Abgleich der Meilensteine und regelmäßige Reviews im BIM-Kernteam,
+    - die Dokumentation der gewonnenen Erkenntnisse und der Wissenstransfer in Folgeprojekte.
+
+    Bei der Festlegung des Umfangs von AIA und BAP konzentriert sich der Auftraggeber zunächst auf Schwerpunkte, nach dem Grundsatz „start with low hanging fruits“ (Folie 14).
+
+    Deck 060, Folie 6, ordnet die AIA der strategischen Leistungsphase 0 zu, also der Bedarfsplanung vor dem Projektbeginn. Dort wird festgelegt, was wann in welcher Detaillierung und in welchem Format geliefert werden soll. Die Bedarfsplanung wird als „methodische Ermittlung der Bedürfnisse von Bauherren und Nutzern, deren zielgerichtete Aufbereitung als Bedarf und dessen Umsetzung in bauliche Anforderungen“ verstanden und auf den gesamten Lebenszyklus ausgedehnt. Sie erfasst alle Rahmenbedingungen vor dem konkreten Projektbeginn.
 
     ![Der BIM-Referenzprozess ordnet AIA und BAP den Phasen des Projekts zu.](bilder/06-referenzprozess-stufenplan.jpg)
 
     Quelle: Stufenplan BIM, schematische Darstellung des BIM-Referenzprozesses, planen-bauen 4.0 GmbH.
+
+??? punkt "Die AIA enthalten die Vorgaben des Auftraggebers an die BIM-Prozesse."
+    Deck 060, Folie 9: In der Projektvorbereitung werden auf Basis des Nutzerbedarfs projektspezifische AIA entwickelt. Sie beschreiben die Vorgaben der Auftraggeberseite an die BIM-Prozesse. Die AIA enthalten zum Beispiel Vorgaben zum Koordinationsprozess, zum Informationsaustausch, zur Software, zu Kompetenz- und Schulungsanforderungen an die Projektbeteiligten, zu Rollen und Verantwortlichkeiten sowie zu Normen, Richtlinien und Standards. Die Projektsteuerung berücksichtigt die Anforderungen aus den AIA bei der Organisation des Projekts im Rahmen der Projektstrukturplanung.
+
+    Achtung: Informationen und Daten werden nicht mehrfach in verschiedenen Dokumenten geführt, zum Beispiel zusätzlich im Projekthandbuch.
+
+    Nach VDI 2552 Blatt 10 (Deck 060, Folie 13) beschreiben die AIA die Anforderungen des Auftraggebers an die Informationslieferungen des Auftragnehmers, mit denen die definierten BIM-Ziele und Anwendungsfälle erreicht werden. Die Informationen müssen zum festgelegten Zeitpunkt in der geforderten Qualität und Quantität zur gemeinschaftlichen Nutzung vorliegen.
 
 ## 2 Die Hierarchie der Informationsanforderungen {data-zeit="20" data-art="Inhalt"}
 
