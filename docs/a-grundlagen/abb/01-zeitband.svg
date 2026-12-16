@@ -21,6 +21,6 @@
 <g class="schritt"><text x="0" y="47" font-size="15">Zeichenstift</text><rect class="f-tusche" x="170" y="30" width="385" height="24"/></g>
 <g class="schritt"><text x="0" y="80" font-size="15">CAD 2D</text><rect class="f-tusche" x="500" y="63" width="396" height="24"/></g>
 <g class="schritt"><text x="0" y="113" font-size="15">CAD 3D</text><rect class="f-tusche" x="588" y="96" width="88" height="24"/></g>
-<g class="schritt"><text x="0" y="146" font-size="15">BIM als Werkzeug</text><rect class="f-tusche" x="643" y="129" width="253" height="24"/></g>
-<g class="schritt"><text class="z-fett" x="0" y="179" font-size="15">BIM als Methode</text><rect class="f-rot" x="687" y="162" width="209" height="24"/></g>
+<g class="schritt"><text x="0" y="146" font-size="15">BIM, 3D-Modell mit Datenbank</text><rect class="f-tusche" x="643" y="129" width="253" height="24"/></g>
+<g class="schritt"><text class="z-fett" x="0" y="179" font-size="15">BIM, durchgängiger Prozess</text><rect class="f-rot" x="687" y="162" width="209" height="24"/></g>
 </svg>

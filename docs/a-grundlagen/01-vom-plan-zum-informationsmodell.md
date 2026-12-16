@@ -4,20 +4,22 @@ teil: A
 teil_titel: Grundlagen
 seite: 1
 ue: 2
-foundation: {termin: 1, praesenz: 25, selbststudium: 40, hinweis: "Einstieg, die fünf BIM-Faktoren und Übung 01 in Präsenz, Quiz im Selbststudium"}
+foundation: {termin: 1, praesenz: 25, selbststudium: 40, hinweis: "Einstieg, vier Bausteine, fünf BIM-Faktoren und Übung 01 in Präsenz, Quiz im Selbststudium"}
 einleitung: >-
   Eine CAD-Linie zeigt eine Wand. Ein Objekt im Bauwerksinformationsmodell ist eine Wand
   und kennt ihr Material, ihre Dicke und ihre Feuerwiderstandsklasse. Diese Einheit zeigt,
-  wie es zu diesem Wechsel kam und was BIM nach VDI 2552 Blatt 2 bedeutet.
+  wie es zu diesem Wechsel kam. Sie erfahren außerdem, welche vier Bausteine alle Definitionen
+  von BIM gemeinsam haben: ein 3D-Bauwerksinformationsmodell, die Methode, die Kollaboration
+  und den gesamten Lebenszyklus.
 zeichnung: abb/01-linie-koerper-objekt.svg
 lernziele:
   - {lo: "1.1", text: "Einflussfaktoren benennen, die zur Entwicklung von BIM geführt haben."}
-  - {lo: "1.2", text: "BIM nach VDI 2552 Blatt 2 definieren."}
+  - {lo: "1.2", text: "BIM definieren und die vier Bausteine der Definition benennen."}
   - {lo: "2.1", text: "begründen, warum die Bauwirtschaft kollaborative Arbeitsweisen benötigt."}
 ablauf:
-  - {start: 0, dauer: 10, titel: Einstieg}
-  - {start: 10, dauer: 40, titel: Inhalt}
-  - {start: 50, dauer: 10, titel: Beispiel}
+  - {start: 0, dauer: 5, titel: Einstieg}
+  - {start: 5, dauer: 50, titel: Inhalt}
+  - {start: 55, dauer: 5, titel: Beispiel}
   - {start: 60, dauer: 15, titel: Übung 01, art: uebung}
   - {start: 75, dauer: 15, titel: Quiz}
 unterlagen:
@@ -47,10 +49,17 @@ quiz:
       - {text: "Als Methodik für Planung, Ausführung und Betrieb von Bauwerken.", richtig: true, rueck: "Die Definition nennt außerdem den kollaborativen Ansatz und das gemeinsam genutzte Modell."}
       - {text: "Als Leistungsphase nach HOAI.", rueck: "Die HOAI kennt keine BIM-Leistungsphase."}
   - lo: "1.2"
-    frage: Ein Planungsbüro modelliert ein Gebäude vollständig in 3D. Die Fachplaner erhalten weiterhin nur PDF-Pläne per E-Mail. Welche Aussage trifft nach VDI 2552 Blatt 2 zu?
+    frage: Welche vier Bausteine haben alle Definitionen von BIM gemeinsam?
     antworten:
-      - {text: "Das Büro wendet BIM an, weil ein Bauwerksinformationsmodell vorliegt.", rueck: "Das Modell allein erfüllt die Definition nicht."}
-      - {text: "Das Büro wendet BIM nicht vollständig an, weil das Modell nicht gemeinschaftlich genutzt wird.", richtig: true, rueck: "Die Definition verlangt die gemeinschaftliche Nutzung des Modells."}
+      - {text: "3D-Bauwerksinformationsmodell, Methode, Kollaboration und gesamter Lebenszyklus", richtig: true, rueck: "Diese vier Bausteine fassen die Definitionen zusammen."}
+      - {text: "3D-Modell, Software, Dateiformat IFC und Kollisionsprüfung", rueck: "Software, Dateiformat und Prüfung sind Werkzeuge und Anwendungen, keine Bausteine der Definition."}
+      - {text: "Planung, Ausführung, Betrieb und Rückbau", rueck: "Das sind die Phasen des Lebenszyklus. Sie bilden zusammen einen Baustein."}
+      - {text: "Menschen, Prozesse, Daten und Technologie", rueck: "Das sind vier der fünf BIM-Faktoren nach VDI/BS-MT 2552 Blatt 8.1."}
+  - lo: "1.2"
+    frage: Ein Planungsbüro modelliert ein Gebäude vollständig in 3D. Die Fachplaner erhalten weiterhin nur PDF-Pläne per E-Mail. Welche Aussage trifft zu?
+    antworten:
+      - {text: "Das Büro wendet BIM an, weil ein Bauwerksinformationsmodell vorliegt.", rueck: "Das Modell ist nur einer von vier Bausteinen."}
+      - {text: "Das Büro wendet BIM nicht vollständig an, weil der Baustein Kollaboration fehlt.", richtig: true, rueck: "Die Beteiligten nutzen das Modell nicht gemeinsam."}
       - {text: "Das Büro wendet BIM an, weil es eine BIM-Software einsetzt.", rueck: "Software ist kein Merkmal der Definition."}
       - {text: "Die Frage lässt sich erst im Betrieb beantworten.", rueck: "Die Definition gilt bereits für die Planung."}
   - lo: "2.1"
@@ -67,6 +76,7 @@ quiz:
       - {text: "Daten", rueck: "Der Faktor Daten betrifft die Informationen im Modell. Die Frage betrifft Abläufe."}
       - {text: "Keiner, Software genügt für die Einführung", rueck: "Blatt 8.1 bezieht die Basiskenntnisse auf alle fünf Faktoren."}
 begriffe:
+  - {begriff: "Bausteine von BIM", text: "Vier Gemeinsamkeiten aller Definitionen: 3D-Bauwerksinformationsmodell, Methode, Kollaboration und gesamter Lebenszyklus."}
   - {begriff: Kollaboration, text: "Höchste Stufe der Zusammenarbeit. Die Beteiligten entwickeln Lösungen von Anfang an gemeinsam und digital gestützt. Sie setzt Kommunikation, Koordination und Kooperation voraus."}
   - {begriff: "BIM-Faktoren", text: "Fünf Bereiche nach VDI/BS-MT 2552 Blatt 8.1, die ein Projekt oder Unternehmen für BIM gestalten muss: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen."}
   - {begriff: CAD, text: "Computer-Aided Design. Rechnergestütztes Zeichnen und Konstruieren."}
@@ -81,7 +91,10 @@ quellen:
   - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01 Building Information Modeling, Qualifikationen, Basiskenntnisse, Abschnitt 5 (fünf BIM-Faktoren)"}
   - {text: "Deck 020 Basiswissen Koordination, Version 02.0 (Folie 7 Definition Kollaboration, Folie 19 Pyramide der Zusammenarbeit)"}
   - {text: "DB Netz AG: Kollaboratives Arbeiten als Qualitätskriterium von BIM", url: "https://www1.deutschebahn.com/db-netz-bim/Standards/Kollaboratives-Arbeiten-als-Qualitaetskriterium-von-BIM-5536964", pruefen: "Erreichbarkeit der Seite zu prüfen"}
-  - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18, Lernziele mit den fünf BIM-Faktoren in abweichender Benennung; Folien 47 und 48, Herleitung Tätigkeit, Modell, Methode)"}
+  - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18 Lernziele mit den fünf BIM-Faktoren in abweichender Benennung; Folien 19 und 20 Historie; Folie 44 Bekanntheitsgrad; Folien 45 bis 48 Definitionen; Folie 49 Gemeinsamkeiten aller Definitionen; Folien 50 und 51 sechs Thesen)"}
+  - {text: "Albrecht, M. (2015): Building Information Modeling (BIM) in der Planung von Bauleistungen. Hamburg: disserta Verlag"}
+  - {text: "Wikipedia: Building Information Modeling", url: "https://de.wikipedia.org/wiki/Building_Information_Modeling", pruefen: "Wortlaut nach Deck 010, Folie 45; aktuelle Fassung kann abweichen"}
+  - {text: "Hofstadler, C. (2025) und Verlag Dashöfer (2025): Umfragen zur BIM-Anwendung in Architekturbüros", pruefen: "bibliografische Angaben zu ergänzen"}
   - {text: "VDI 2552 Blatt 2: Building Information Modeling, Begriffe", pruefen: "Ausgabestand und Wortlaut zu prüfen"}
   - {text: "DIN SPEC 91400: Building Information Modeling, Klassifikation nach STLB-Bau", pruefen: "Titel und Wortlaut zu prüfen"}
   - {text: "McKinsey Global Institute (2017): Reinventing Construction. A Route to Higher Productivity", pruefen: "Zahlen zu prüfen"}
@@ -112,7 +125,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 ??? punkt "Der Unterschied liegt in der Herkunft der Zahl."
     Im PDF hat ein Mensch die Fläche eingetragen. Ändert sich eine Wand, bleibt der Stempel stehen, bis jemand ihn korrigiert. Im Modell berechnet die Software die Fläche aus der Raumgeometrie. Ändert sich eine Wand, ändert sich die Fläche in der Raumliste mit.
 
-## 1 Vom Zeichenstift zum Informationsmodell {data-zeit="10" data-art="Inhalt"}
+## 1 Vom Zeichenstift zum Informationsmodell {data-zeit="5" data-art="Inhalt"}
 
 ??? punkt "Eine Zeichnung stellt das Bauwerk durch Linien und Beschriftungen dar."
     Bauwerke wurden über Jahrhunderte mit Zeichnungen geplant. Zwei parallele Linien bedeuten eine Wand, weil die Beteiligten diese Lesart gelernt haben. Die Bedeutung einer Linie erkennt nur der Mensch, der den Plan liest.
@@ -130,11 +143,11 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
     | Plan | Original | Auszug aus dem Modell |
 
 ??? punkt "Die Arbeitsmittel haben sich über Jahrzehnte überlagert."
-    ![Zeitband von 1960 bis heute: Zeichenstift bis etwa 1995, CAD 2D ab 1990, CAD 3D von 1998 bis 2006, BIM als Werkzeug ab 2003, BIM als Methode ab 2007.](abb/01-zeitband.svg){.abb .breit}
+    ![Zeitband von 1960 bis heute: Zeichenstift bis etwa 1995, CAD 2D ab 1990, CAD 3D von 1998 bis 2006, BIM als 3D-Modell mit Datenbank ab 2003, BIM als durchgängiger Prozess ab 2007.](abb/01-zeitband.svg){.abb .breit}
 
-    Die Zeiträume beschreiben die Verbreitung in Deutschland näherungsweise. Viele Büros arbeiten heute weiterhin mit CAD 2D. BIM begann als Werkzeug einzelner Büros und wurde erst später zur Methode für das gesamte Projekt.
+    Die Zeiträume beschreiben die Verbreitung in Deutschland näherungsweise. Viele Büros arbeiten heute weiterhin mit CAD 2D. Ab etwa 2003 bedeutete BIM vor allem, in 3D zu modellieren, mit einer Datenbank im Hintergrund. Ab etwa 2007 verbreitete sich BIM als durchgängiger Prozess in allen Fachdisziplinen und über den gesamten Lebenszyklus des Bauwerks.
 
-## 2 Einflussfaktoren für die Entwicklung von BIM {data-zeit="20" data-art="Inhalt"}
+## 2 Einflussfaktoren für die Entwicklung von BIM {data-zeit="15" data-art="Inhalt"}
 
 ??? punkt "Die Produktivität der Bauwirtschaft wächst langsamer als die der Gesamtwirtschaft."
     Die Bauwirtschaft trägt rund 6 % zur weltweiten Wirtschaftsleistung bei. Ihre Arbeitsproduktivität ist über Jahrzehnte deutlich langsamer gestiegen als die der Gesamtwirtschaft. Im Vergleich der Wirtschaftszweige gehört der Bau zu den am wenigsten digitalisierten Branchen.
@@ -153,34 +166,68 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
     Der Bund hat 2015 den Stufenplan Digitales Planen und Bauen veröffentlicht. Seite 13 behandelt die aktuellen Masterpläne. Betreiber benötigen die Daten des Bauwerks für die Bewirtschaftung. Seite 03 behandelt diesen Nutzen.
 
 ??? punkt "Die Idee ist älter als ihre Verbreitung."
-    Das Grundkonzept existiert seit den 1970er-Jahren. Der Begriff Building Information Model erscheint 1992 in einem Aufsatz von van Nederveen und Tolman. 2007 kannten 12 % der deutschen Architekten und Ingenieure BIM. In Finnland waren es zur gleichen Zeit 60 %.
+    Das Grundkonzept existiert seit den 1970er-Jahren. Der Begriff Building Information Model erscheint 1992 in einem Aufsatz von van Nederveen und Tolman. 2007 kannten nur 12 % der deutschen Architekten und Ingenieure BIM (Fink 2008). In einer zeitgleichen Studie in Finnland waren es 60 % (VTT 2007). Damals herrschte große Skepsis, ob sich BIM durchsetzen würde.
 
-    <span class="pruefen">Zahlen aus Deck 010, Quellen zu prüfen</span>
+    2018 hatten etwa 90 % schon einmal von BIM gehört. Etwa 60 % kannten BIM, und etwa 20 % setzten BIM in irgendeiner Form im Büro ein. Nach dem BIM-Monitor von BauInfoConsult (Mai 2025) arbeiten ca. 20 % der Betriebe mit BIM. 41,5 % haben bereits ein 3D-Gebäudemodell erstellt, die Qualität dieser Modelle ist unklar. In einer Umfrage aus dem Jahr 2025 gaben etwa 40 % der Architekturbüros an, BIM regelmäßig in Projekten anzuwenden (Hofstadler 2025; Dashöfer 2025). Die Nutzung stagniert seit zwei Jahren. Weniger als 10 % der ausführenden Handwerksbetriebe arbeiten mit BIM.
+
+    <span class="pruefen">Zahlen aus Deck 010, Folie 44, Quellen zu prüfen</span>
 
     ![Balkendiagramm: 2007 kannten 12 Prozent der Architekten und Ingenieure in Deutschland BIM, in Finnland 60 Prozent. 2025 arbeiten rund 20 Prozent der deutschen Betriebe mit BIM, im Handwerk unter 10 Prozent.](abb/01-verbreitung.svg){.abb}
 
-## 3 Was BIM ist {data-zeit="30" data-art="Inhalt"}
+## 3 Was BIM ist {data-zeit="25" data-art="Inhalt"}
 
-??? punkt "BIM steht für Building Information Modeling. Gemeint ist weder die Tätigkeit noch das Modell, sondern eine Methode."
-    Die wörtliche Übersetzung führt in die Irre. Die Tabelle zeigt drei Lesarten der Abkürzung. Nur die dritte trifft, was die Normen und Richtlinien unter BIM verstehen.
+??? punkt "BIM steht für Building Information Modeling. Die wörtliche Übersetzung beschreibt eine Tätigkeit."
+    Je nach Quelle unterscheiden sich die Definitionen von BIM. Die reine Übersetzung spricht von einer Tätigkeit. Auch die englischsprachigen Definitionen meinen aber keine Tätigkeit.
 
-    | Lesart | Übersetzung | Was damit gemeint wäre | Warum sie nicht genügt |
-    | --- | --- | --- | --- |
-    | Tätigkeit | Bauwerks-Informations-Modellierung | das Modellieren am Rechner | Modellieren allein ist Arbeit in einer Software. Zusammenarbeit und Nutzung der Daten fehlen. |
-    | Gegenstand | Bauwerks-Informations-Modell | die Datei mit dem 3D-Modell | Ein Modell ist ein Ergebnis. Es sagt nicht, wer es wann wofür nutzt. |
-    | Methode | Building Information Method | ein Vorgehen für Planung, Bau und Betrieb auf Grundlage eines gemeinsamen Modells | Diese Lesart umfasst Tätigkeit, Modell, Beteiligte und Prozesse. |
+    | Übersetzung | Gemeint ist |
+    | --- | --- |
+    | Bauwerks-Informations-Modellierung | eine Tätigkeit |
+    | Bauwerks-Informations-Modell | ein Objekt oder Gegenstand |
 
-    Die Bezeichnung „Building Information Method“ ist keine offizielle Langform. Sie ist eine Merkhilfe aus der Vorlesung und fasst zusammen, was die Definitionen gemeinsam haben. Das deutsche Wort Bauwerk ist genauer als Gebäude, weil BIM auch für Brücken und Straßen angewendet wird.
+    Oft ist auch von einem Gebäude-Informations-Modell die Rede. Das ist nur richtig, wenn es sich um ein Gebäude handelt und nicht um eine Brücke oder ein anderes Bauwerk. Fachlich richtig ist daher der Begriff Bauwerk.
 
-??? punkt "VDI 2552 Blatt 2 definiert BIM als Methodik."
+    BIM steht für die intelligente Nutzung von Informationen (Daten), um bessere und umweltfreundlichere Gebäude besser koordiniert und schneller zu errichten.
+
+??? punkt "Die DIN SPEC 91400 definiert BIM prozessorientiert als Arbeitsweise."
+    > „Bauwerksinformationsmodellierung ist eine Arbeitsweise, bei der das räumliche Bauteilgefüge in einem digitalen Bauwerksinformationsmodell erfasst wird, wobei die Räume und Bauteile der baulichen und technischen Anlagen durch ihre charakteristischen Eigenschaften und durch ihre Beziehungen untereinander beschrieben werden.“ Anmerkung 1 zum Begriff: „BIM dient der Strukturierung, der Visualisierung, der Ableitung sowie dem Austausch von Gebäude-, Bauteil- und Anlageninformationen.“
+
+    Wikipedia beschreibt BIM ähnlich:
+
+    > „Der Begriff Building Information Modeling (kurz: BIM; deutsch: Bauwerksdatenmodellierung) beschreibt eine Arbeitsmethode für die vernetzte Planung, den Bau und die Bewirtschaftung von Gebäuden und anderen Bauwerken mithilfe von Software. Dabei werden alle relevanten Bauwerksdaten digital modelliert, kombiniert und erfasst. Das Bauwerk ist als virtuelles Modell auch geometrisch visualisiert (Computermodell).“
+
+    <span class="pruefen">Wortlaut nach Deck 010, Folie 45, am Normtext zu prüfen</span>
+
+??? punkt "Albrecht definiert BIM modellorientiert als digitale Abbildung des Bauwerks."
+    > „BIM ist die digitale Abbildung der physikalischen und funktionalen Eigenschaften eines Bauwerks von der Grundlagenermittlung bis zum Rückbau/Abriss. Als solches dient es als Informationsquelle und Datendrehscheibe für die Zusammenarbeit über den gesamten Lebenszyklus des Bauwerks.“ (Albrecht 2015)
+
+    Auch ein KI-Sprachmodell liefert auf Anfrage eine Definition. ChatGPT beschreibt BIM als „computergestützten Prozess“, der Informationen über ein Gebäude oder eine Infrastruktur in einem digitalen Modell speichert und verarbeitet. Das Modell enthält danach geometrische Daten und technische Informationen. BIM wird in Planung, Bau und Betrieb eingesetzt.
+
+??? punkt "VDI 2552 Blatt 2 definiert BIM als Methodik. Besser wäre daher: Building Information Method."
     > „<mark>Methodik</mark> zur Planung, zur Ausführung und zum Betrieb von Bauwerken mit einem <mark>kollaborativen Ansatz</mark> auf Grundlage eines <mark>digitalen Bauwerks-Informations-Modells</mark> zur <mark>gemeinschaftlichen Nutzung</mark>.“
 
-    <span class="pruefen">Wortlaut nach Deck 010, am Normtext zu prüfen</span>
+    <span class="pruefen">Wortlaut nach Deck 010, Folie 48, am Normtext zu prüfen</span>
 
-    Die Definition bestätigt die dritte Lesart. Sie enthält vier Merkmale. BIM ist ein Vorgehen. Die Beteiligten arbeiten zusammen. Grundlage ist ein digitales Modell. Alle Beteiligten nutzen dieses Modell gemeinsam.
+    Die Richtlinie spricht weder von einer Tätigkeit noch von einem Gegenstand. Sie spricht von einer Methodik. Treffender wäre daher die Langform Building Information Method. Diese Langform ist keine offizielle Bezeichnung, sie verdeutlicht aber, was BIM ist.
 
-??? punkt "BIM ist eine Methode. Software ist ihr Werkzeug."
-    Die Richtlinie verwendet das Wort Methodik, gleichbedeutend mit BIM-Methode. Wer BIM einführt, verändert Abläufe und Zuständigkeiten im Projekt. Die Beschaffung einer Software reicht dafür nicht aus.
+??? punkt "Alle Definitionen haben vier Bausteine gemeinsam: Modell, Methode, Kollaboration und Lebenszyklus."
+    ![Der Begriff BIM mit vier Bausteinen darunter: 3D-Bauwerksinformationsmodell, Methode oder Arbeitsweise, Kollaboration oder Zusammenarbeit, Lebenszyklus von der Planung bis zum Rückbau.](abb/01-bausteine.svg "Eigene Darstellung nach Deck 010, Folie 49"){.abb}
+
+    | Baustein | Bedeutung |
+    | --- | --- |
+    | 3D-Bauwerksinformationsmodell | Grundlage ist ein digitales Modell des Bauwerks aus Objekten mit Eigenschaften. |
+    | Methode | BIM ist eine Methode oder Arbeitsweise, keine Software. |
+    | Kollaboration | Die Beteiligten arbeiten nach einem kooperativen Ansatz zusammen und nutzen das Modell gemeinsam. |
+    | Gesamter Lebenszyklus | BIM betrachtet das Bauwerk von der Planung über Bau und Betrieb bis zum Rückbau. |
+
+    Erst alle vier Bausteine zusammen ergeben BIM. Ein Büro, das ein Gebäude in 3D modelliert und Pläne als PDF verschickt, erfüllt nur den ersten Baustein.
+
+??? punkt "Sechs Thesen beschreiben, was die BIM-Methode für Planungsbüros bedeutet."
+    1. Building Information Modeling ist eine Methode und keine Software. Die Einführung, Umsetzung und Förderung von BIM ist daher keine IT-Aufgabe, sondern eine Managementaufgabe.
+    2. Die BIM-Methode lässt sich unabhängig vom Projektvolumen anwenden. Sie ist daher in absehbarer Zeit für die meisten Architekten und Ingenieure relevant, die an der Planung beteiligt sind.
+    3. Die Anwendung der BIM-Methode bei originären Planungsleistungen ist keine Zusatzleistung. Sie ist eine Grundsatzentscheidung für eine bestimmte Planungsmethode mit weitreichenden Folgen.
+    4. Die BIM-Methode enthält neue, zusätzliche Leistungen, zum Beispiel die BIM-Koordination des Planungsteams zur kollisionsfreien Planung. Diese Leistungen weichen von den traditionellen Leistungsbildern ab. Sie schaffen einen erheblichen Mehrwert im Projekt und erhöhen die Einflussnahme derjenigen, die diese Aufgabe übernehmen.
+    5. Die BIM-Methode erzwingt eine neue Bewertung der Aufwandsverteilung zwischen den Fachdisziplinen im Planungsteam und zwischen den Leistungsphasen.
+    6. Die Anwendung der BIM-Methode erfordert neue Vertrags- und Vergütungsregelungen. Die HOAI bildet Planungsleistungen nach der BIM-Methode nicht ab. Seite 07a behandelt die rechtlichen Aspekte.
 
 ??? punkt "VDI/BS-MT 2552 Blatt 8.1 beschreibt BIM als System aus fünf BIM-Faktoren."
     Die Richtlinie legt fest, welche Basiskenntnisse eine Person für die Arbeit mit BIM benötigt. Sie bezieht alle Basiskenntnisse auf fünf BIM-Faktoren: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen. Die Faktoren wirken aufeinander und auf das Umfeld eines Projekts. Ein BIM-Faktor ist damit ein Bereich, den ein Projekt oder ein Unternehmen gestalten muss, damit die Methode funktioniert.
@@ -197,7 +244,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Maßgeblich sind die Faktoren nach Blatt 8.1.
 
-## 4 Zusammenarbeit in Bauprojekten {data-zeit="40" data-art="Inhalt"}
+## 4 Zusammenarbeit in Bauprojekten {data-zeit="45" data-art="Inhalt"}
 
 ??? punkt "Ein Bauprojekt wird von einer Projektorganisation auf Zeit umgesetzt."
     Bauherr, Architektur, Tragwerksplanung, TGA-Planung und ausführende Firmen gehören verschiedenen Unternehmen an. Sie arbeiten nur für die Dauer des Projekts zusammen. Jede Fachplanung baut auf Informationen der anderen auf.
@@ -226,7 +273,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     ![Fünf Projektbeteiligte sind über eine gemeinsame Datengrundlage in der Mitte verbunden. Es entstehen fünf Verbindungen.](abb/01-datengrundlage.svg){.abb}
 
-## Beispiel aus der Baupraxis: Der Lüftungsschacht {data-zeit="50" data-art="Beispiel"}
+## Beispiel aus der Baupraxis: Der Lüftungsschacht {data-zeit="55" data-art="Beispiel"}
 
 ??? punkt "Die TGA-Planung verschiebt in Leistungsphase 5 einen Lüftungsschacht um 60 cm."
     Der Schacht mit 80 cm auf 60 cm rückt näher an einen Unterzug. Die neue Lage schneidet den Unterzug auf 25 cm Tiefe. Die TGA-Planung bemerkt das nicht, weil der Unterzug in ihrem Plan nicht dargestellt ist.
@@ -247,11 +294,11 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     ![Deckenaufsicht mit Unterzug. Der neue Schacht überschneidet den Unterzug, die Überschneidung ist als Kollision markiert.](abb/01-kollision.svg){.abb}
 
-## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="ca. 15 min, Einzelarbeit"}
+## Übung 01: Definitionen von BIM auf die vier Bausteine prüfen {.uebung data-zeit="60" data-art="Übung" data-dauer="ca. 15 min, Einzelarbeit"}
 
 Die Übung prüft Lernziel 1.2. Als Hilfsmittel ist nur das Material zugelassen.
 
-??? punkt "Material: zwei Definitionen von BIM"
+??? punkt "Material: drei Definitionen von BIM"
     Definition A, VDI 2552 Blatt 2:
 
     > „Methodik zur Planung, zur Ausführung und zum Betrieb von Bauwerken mit einem kollaborativen Ansatz auf Grundlage eines digitalen Bauwerks-Informations-Modells zur gemeinschaftlichen Nutzung.“
@@ -260,27 +307,31 @@ Die Übung prüft Lernziel 1.2. Als Hilfsmittel ist nur das Material zugelassen.
 
     > „Bauwerksinformationsmodellierung ist eine Arbeitsweise, bei der das räumliche Bauteilgefüge in einem digitalen Bauwerksinformationsmodell erfasst wird, wobei die Räume und Bauteile der baulichen und technischen Anlagen durch ihre charakteristischen Eigenschaften und durch ihre Beziehungen untereinander beschrieben werden.“ Anmerkung: „BIM dient der Strukturierung, der Visualisierung, der Ableitung sowie dem Austausch von Gebäude-, Bauteil- und Anlageninformationen.“
 
-    <span class="pruefen">Wortlaut beider Definitionen nach Deck 010, am Normtext zu prüfen</span>
+    Definition C, Albrecht 2015:
+
+    > „BIM ist die digitale Abbildung der physikalischen und funktionalen Eigenschaften eines Bauwerks von der Grundlagenermittlung bis zum Rückbau/Abriss. Als solches dient es als Informationsquelle und Datendrehscheibe für die Zusammenarbeit über den gesamten Lebenszyklus des Bauwerks.“
+
+    <span class="pruefen">Wortlaut der Definitionen A und B nach Deck 010, am Normtext zu prüfen</span>
 
 | Teil | Aufgabe | Erwartetes Ergebnis |
 | --- | --- | --- |
-| a | Nennen Sie für jede Definition den Oberbegriff, mit dem sie BIM einordnet. | Je ein Wort aus A und B |
-| b | Nennen Sie drei Merkmale, die beide Definitionen enthalten. Belegen Sie jedes Merkmal mit einer Textstelle aus A und aus B. | Drei Merkmale mit je zwei Textstellen |
-| c | Nennen Sie ein Merkmal, das nur Definition A enthält, und ein Merkmal, das nur Definition B enthält. | Zwei Merkmale mit Textstelle |
+| a | Prüfen Sie für jede Definition, ob sie die vier Bausteine enthält. Belegen Sie jeden enthaltenen Baustein mit einer Textstelle. Kennzeichnen Sie Bausteine, die nur indirekt oder gar nicht vorkommen. | Tabelle mit drei Definitionen und vier Bausteinen |
+| b | Formulieren Sie eine eigene Definition von BIM in einem Satz, die alle vier Bausteine enthält. | Ein Satz |
 
 ??? punkt loesung "Musterlösung"
-    **Teil a.** Definition A ordnet BIM als „Methodik“ ein. Definition B ordnet BIM als „Arbeitsweise“ ein.
+    **Teil a.** Gleichwertige Textstellen sind zulässig.
 
-    **Teil b.** Gleichwertige Formulierungen sind zulässig, wenn die Textstelle stimmt.
+    | Baustein | A, VDI 2552 Blatt 2 | B, DIN SPEC 91400 | C, Albrecht 2015 |
+    | --- | --- | --- | --- |
+    | 3D-Bauwerksinformationsmodell | enthalten: „digitalen Bauwerks-Informations-Modells“ | enthalten: „räumliche Bauteilgefüge in einem digitalen Bauwerksinformationsmodell“ | enthalten: „digitale Abbildung der physikalischen und funktionalen Eigenschaften eines Bauwerks“ |
+    | Methode | enthalten: „Methodik“ | enthalten: „Arbeitsweise“ | fehlt |
+    | Kollaboration | enthalten: „kollaborativen Ansatz“, „gemeinschaftlichen Nutzung“ | indirekt: „Austausch von Gebäude-, Bauteil- und Anlageninformationen“ | enthalten: „Datendrehscheibe für die Zusammenarbeit“ |
+    | Gesamter Lebenszyklus | enthalten: „Planung“, „Ausführung“, „Betrieb“ | fehlt | enthalten: „von der Grundlagenermittlung bis zum Rückbau/Abriss“ |
 
-    | Merkmal | Textstelle A | Textstelle B |
-    | --- | --- | --- |
-    | BIM ist ein Vorgehen, keine Software. | „Methodik“ | „Arbeitsweise“ |
-    | Grundlage ist ein digitales Bauwerksinformationsmodell. | „auf Grundlage eines digitalen Bauwerks-Informations-Modells“ | „in einem digitalen Bauwerksinformationsmodell erfasst“ |
-    | Mehrere Beteiligte nutzen die Informationen. | „zur gemeinschaftlichen Nutzung“ | „dem Austausch von Gebäude-, Bauteil- und Anlageninformationen“ |
+    Nur Definition A enthält alle vier Bausteine. Die prozessorientierte Definition B lässt den Lebenszyklus offen. Die modellorientierte Definition C beschreibt BIM als Abbildung und nicht als Methode. Erst die Zusammenschau der Definitionen ergibt die vier Bausteine.
 
-    **Teil c.** Nur Definition A nennt den Lebenszyklus mit Planung, Ausführung und Betrieb. Ebenfalls richtig ist der „kollaborative Ansatz“. Nur Definition B beschreibt den Inhalt des Modells: Räume und Bauteile mit ihren Eigenschaften und Beziehungen. Ebenfalls richtig ist die Visualisierung als Zweck.
+    **Teil b.** Ein möglicher Satz lautet: „BIM ist eine Methode, bei der alle Beteiligten über den gesamten Lebenszyklus eines Bauwerks gemeinsam mit einem digitalen 3D-Bauwerksinformationsmodell arbeiten.“ Andere Formulierungen sind richtig, wenn sie alle vier Bausteine enthalten.
 
-    **Bewertung.** Teil a ergibt 2 Punkte, je 1 Punkt für jeden Oberbegriff. Teil b ergibt 6 Punkte, je Merkmal 1 Punkt für das Merkmal und 1 Punkt für beide Textstellen. Teil c ergibt 2 Punkte. Die Übung ist ab 6 von 10 Punkten bestanden.
+    **Bewertung.** Teil a ergibt 12 Punkte, je 1 Punkt für jedes richtig eingeordnete Feld mit passender Textstelle. Teil b ergibt 4 Punkte, je 1 Punkt für jeden enthaltenen Baustein. Die Übung ist ab 10 von 16 Punkten bestanden.
 
-    **Häufiger Fehler in Teil b.** Studierende nennen „3D-Modell“ als gemeinsames Merkmal. Keine der beiden Definitionen fordert ausdrücklich eine dreidimensionale Geometrie. Definition B spricht vom „räumlichen Bauteilgefüge“, Definition A nur vom digitalen Modell.
+    **Häufige Fehler.** Studierende werten „Arbeitsweise“ in Definition B nicht als Methode. Methode und Arbeitsweise sind hier gleichbedeutend. Außerdem werten Studierende den „Austausch“ in Definition B als vollwertige Kollaboration. Austausch entspricht aber der Stufe Kommunikation aus Abschnitt 4. Er ist deshalb nur ein indirekter Hinweis auf Zusammenarbeit.

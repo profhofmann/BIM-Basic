@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="14" viewBox="0 0 560 230">
+<rect x="200" y="10" width="160" height="44" rx="6" class="z-dick f-rot-hell"/><text x="280" y="38" text-anchor="middle" font-size="18" class="z-fett">BIM</text>
+<g class="schritt"><line x1="280" y1="54" x2="72" y2="120" class="z-linie"/><rect x="10" y="120" width="124" height="74" rx="6" class="z-linie f-1"/><text x="72" y="150" text-anchor="middle" class="z-fett">3D-Bauwerks-</text><text x="72" y="172" text-anchor="middle" font-size="12" class="z-klein">informationsmodell</text></g>
+<g class="schritt"><line x1="280" y1="54" x2="210" y2="120" class="z-linie"/><rect x="148" y="120" width="124" height="74" rx="6" class="z-linie f-1"/><text x="210" y="150" text-anchor="middle" class="z-fett">Methode</text><text x="210" y="172" text-anchor="middle" font-size="12" class="z-klein">Arbeitsweise</text></g>
+<g class="schritt"><line x1="280" y1="54" x2="348" y2="120" class="z-linie"/><rect x="286" y="120" width="124" height="74" rx="6" class="z-linie f-1"/><text x="348" y="150" text-anchor="middle" class="z-fett">Kollaboration</text><text x="348" y="172" text-anchor="middle" font-size="12" class="z-klein">Zusammenarbeit</text></g>
+<g class="schritt"><line x1="280" y1="54" x2="486" y2="120" class="z-linie"/><rect x="424" y="120" width="124" height="74" rx="6" class="z-linie f-1"/><text x="486" y="150" text-anchor="middle" class="z-fett">Lebenszyklus</text><text x="486" y="172" text-anchor="middle" font-size="12" class="z-klein">Planen bis Rückbau</text></g>
+<text x="280" y="220" text-anchor="middle" font-size="12" class="z-klein">Gemeinsamkeiten aller Definitionen</text>
+</svg>
