@@ -4,7 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 3
 ue: 2
-foundation: {termin: 1, praesenz: 30, selbststudium: 40, hinweis: "Vorführung Solibri 10 min, Übung 03 gekürzt"}
+foundation: {termin: 1, praesenz: 30, selbststudium: 40, hinweis: "Vorführung Solibri ca. 10 min, Übung 03 gekürzt"}
 einleitung: >-
   Ein Konflikt zwischen Lüftungskanal und Unterzug fällt auf der Baustelle auf, obwohl beide Informationen in der Planung vorlagen.
   Diese Einheit zeigt die Folgen eines unzureichenden Informationsmanagements und den Nutzen von BIM für Planungsbüros,
@@ -159,7 +159,7 @@ Die Lehrperson öffnet in Solibri das Architekturmodell, das Tragwerksmodell und
 ??? punkt "Der Betreiber erhält nur die Informationen, die der Auftraggeber vorab angefordert hat."
     Fordert der Bauherr keine Betriebsinformationen, liefert das Projektteam sie nicht. Ein Landratsamt, das für 1.200 Räume die Reinigungsflächen ausschreiben will, braucht Fläche und Bodenbelag je Raum. Seite 06 behandelt diese Anforderungen.
 
-## Übung 03: Informationsverlust erkennen und Nutzen zuordnen {.uebung data-zeit="55" data-art="Übung" data-dauer="25 min, Einzelarbeit"}
+## Übung 03: Informationsverlust erkennen und Nutzen zuordnen {.uebung data-zeit="55" data-art="Übung" data-dauer="ca. 25 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 2.2, 2.4 und 2.5.
 
@@ -173,12 +173,12 @@ Die Übung prüft die Lernziele 2.2, 2.4 und 2.5.
     | 5 | 26.02. | Tragwerksplanung | Bauleitung, Rohbau | Schalplan 1. OG Index c freigegeben. |
     | 6 | 14.04. | Lüftungsbau | Bauleitung | Kanal passt nicht unter Unterzug Achse C–D. Montage gestoppt. |
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Bestimmen Sie die Nachricht, nach der eine Information nicht an alle Betroffenen gelangt ist. | 5 min | Eine Nachrichtennummer |
-| b | Begründen Sie Ihre Antwort aus Teil a. Benennen Sie die Partei, der die Information gefehlt hat. | 5 min | Zwei bis drei Sätze mit Partei |
-| c | Beschreiben Sie, wie eine Kollisionsprüfung der Fachmodelle den Konflikt erkannt hätte. Nennen Sie den spätesten sinnvollen Zeitpunkt der Prüfung. | 8 min | Zwei Sätze mit Datum oder Ereignis |
-| d | Nennen Sie zwei Informationen zur Lüftungsanlage, die der Betreiber nach der Übergabe benötigt. Geben Sie zu jeder Information den Zweck an. | 7 min | Zwei Informationen mit Zweck |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Bestimmen Sie die Nachricht, nach der eine Information nicht an alle Betroffenen gelangt ist. | Eine Nachrichtennummer |
+| b | Begründen Sie Ihre Antwort aus Teil a. Benennen Sie die Partei, der die Information gefehlt hat. | Zwei bis drei Sätze mit Partei |
+| c | Beschreiben Sie, wie eine Kollisionsprüfung der Fachmodelle den Konflikt erkannt hätte. Nennen Sie den spätesten sinnvollen Zeitpunkt der Prüfung. | Zwei Sätze mit Datum oder Ereignis |
+| d | Nennen Sie zwei Informationen zur Lüftungsanlage, die der Betreiber nach der Übergabe benötigt. Geben Sie zu jeder Information den Zweck an. | Zwei Informationen mit Zweck |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Nachricht 4 vom 19.02.

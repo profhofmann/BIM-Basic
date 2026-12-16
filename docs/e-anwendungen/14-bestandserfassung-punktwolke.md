@@ -207,7 +207,7 @@ quellen:
 ??? punkt "Gaussian Splatting erzeugt fotorealistische Darstellungen aus Fotos oder Video."
     Das Verfahren berechnet aus Bildern eine Szene, die sich frei betrachten lässt. Für Dokumentation und Kommunikation des Bestands ist es hilfreich. Als Messgrundlage ist es nach heutigem Stand nicht etabliert <span class="pruefen">zu prüfen</span>.
 
-## Übung 14: Raum scannen und auswerten {.uebung data-zeit="45" data-art="Übung" data-dauer="35 min, Zweiergruppen"}
+## Übung 14: Raum scannen und auswerten {.uebung data-zeit="45" data-art="Übung" data-dauer="ca. 35 min, Zweiergruppen"}
 
 ??? punkt "Material: Scangerät, Punktwolke und Revit"
     - Smartphone oder Tablet mit LiDAR-Sensor und einer Scan-App, die E57 oder PTS exportiert (Beispiel: Polycam, 3D Scanner App; Exportfunktionen <span class="pruefen">zu prüfen</span>)
@@ -216,13 +216,13 @@ quellen:
     - Revit (Hochschullizenz)
     - Vorlage `assets/uebung-14-messprotokoll.xlsx`
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Formulieren Sie für den Seminarraum den Zweck einer Bestandserfassung: Der Raum soll eine neue abgehängte Decke erhalten. Leiten Sie daraus die erforderliche Genauigkeit ab. | 5 min | Ein Satz zum Zweck, ein Genauigkeitswert in cm mit Begründung |
-| b | Scannen Sie den Raum mit dem LiDAR-Gerät und exportieren Sie die Punktwolke im Format E57. Ohne Gerät verwenden Sie die bereitgestellte Datei. | 10 min | E57-Datei |
-| c | Fügen Sie die Punktwolke in ein leeres Revit-Projekt ein. Erstellen Sie einen Schnitt in Raummitte. Ermitteln Sie die lichte Raumhöhe an zwei Stellen. | 10 min | Zwei Höhenwerte in m, Screenshot des Schnitts |
-| d | Messen Sie die lichte Höhe an denselben zwei Stellen von Hand. Berechnen Sie die Abweichungen in cm. | 5 min | Messprotokoll mit vier Werten und zwei Abweichungen |
-| e | Beurteilen Sie anhand der Abweichungen, ob die Punktwolke für den Zweck aus Teil a ausreicht. | 5 min | Eine begründete Aussage in zwei bis drei Sätzen |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Formulieren Sie für den Seminarraum den Zweck einer Bestandserfassung: Der Raum soll eine neue abgehängte Decke erhalten. Leiten Sie daraus die erforderliche Genauigkeit ab. | Ein Satz zum Zweck, ein Genauigkeitswert in cm mit Begründung |
+| b | Scannen Sie den Raum mit dem LiDAR-Gerät und exportieren Sie die Punktwolke im Format E57. Ohne Gerät verwenden Sie die bereitgestellte Datei. | E57-Datei |
+| c | Fügen Sie die Punktwolke in ein leeres Revit-Projekt ein. Erstellen Sie einen Schnitt in Raummitte. Ermitteln Sie die lichte Raumhöhe an zwei Stellen. | Zwei Höhenwerte in m, Screenshot des Schnitts |
+| d | Messen Sie die lichte Höhe an denselben zwei Stellen von Hand. Berechnen Sie die Abweichungen in cm. | Messprotokoll mit vier Werten und zwei Abweichungen |
+| e | Beurteilen Sie anhand der Abweichungen, ob die Punktwolke für den Zweck aus Teil a ausreicht. | Eine begründete Aussage in zwei bis drei Sätzen |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Zweck: Die Punktwolke liefert die lichte Höhe und die Deckenuntersicht des Seminarraums als Grundlage für die Planung einer abgehängten Decke mit Abhängehöhe. Erforderliche Genauigkeit: etwa 2 cm. Begründung: Die Abhänger werden auf der Baustelle eingestellt und gleichen Abweichungen dieser Größenordnung aus. Werte zwischen 1 und 3 cm sind mit schlüssiger Begründung richtig.

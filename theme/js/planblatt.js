@@ -65,10 +65,8 @@
     if (ziel && ziel.scrollIntoView && !(ziel instanceof SVGElement)) ziel.scrollIntoView({ block: 'nearest' });
     else folie.scrollTop = 0;
     if (stand) {
-      var zeit = folie.getAttribute('data-zeit');
       stand.textContent = 'Folie ' + (f + 1) + ' von ' + folien.length +
-        (s.length ? ' · Schritt ' + (k + 1) + ' von ' + s.length : '') +
-        (zeit ? ' · ' + zeit + '′' : '');
+        (s.length ? ' · Schritt ' + (k + 1) + ' von ' + s.length : '');
     }
   }
   function weiter() {

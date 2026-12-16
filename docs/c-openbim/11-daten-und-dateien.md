@@ -4,7 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 11
 ue: 4
-foundation: {termin: 3, praesenz: 70, selbststudium: 45, hinweis: "Inhalt vorab lesen, Übung 11 auf 45 min gekürzt"}
+foundation: {termin: 3, praesenz: 70, selbststudium: 45, hinweis: "Inhalt vorab lesen, Übung 11 auf ca. 45 min gekürzt"}
 einleitung: >-
   „Schicken Sie uns das IFC“ ist in vielen Projekten die einzige Vorgabe zum Datenaustausch.
   Diese Einheit zeigt, was eine IFC-Datei enthält und welche Angaben eine vollständige Vorgabe braucht.
@@ -163,20 +163,20 @@ quellen:
     | GAEB | Leistungspositionen, Mengen, Preise | Ausschreibung, Vergabe, Abrechnung | in der AVA |
     | PDF | Pläne und Dokumente | verbindliche Dokumentation | nein |
 
-## Übung 11: Ein IFC-Modell untersuchen {.uebung data-zeit="110" data-art="Übung" data-dauer="60 min, Einzelarbeit"}
+## Übung 11: Ein IFC-Modell untersuchen {.uebung data-zeit="110" data-art="Übung" data-dauer="ca. 60 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 4.3 und 4.4.
 
 ??? punkt "Material: IFC-Datei, Viewer und Revit"
     Sie verwenden die IFC-Datei aus Übung 10. Sie öffnen die Datei in Solibri Anywhere oder im Dalux-Viewer. Für Teil a öffnen Sie die Datei zusätzlich in einem Texteditor. Für Teil d benötigen Sie Revit mit dem Beispielprojekt.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Ermitteln Sie aus der Kopfzeile der Datei die IFC-Version und die MVD. | 5 min | Version und MVD |
-| b | Ermitteln Sie im Viewer die Anzahl der Geschosse und deren Namen. | 10 min | Anzahl und Liste der Geschossnamen |
-| c | Wählen Sie eine Außentür. Notieren Sie Klasse, GlobalId und die Werte von FireRating und IsExternal aus Pset_DoorCommon. | 15 min | Vier Angaben zu einer Tür |
-| d | Ordnen Sie in Revit ein Geländer über IfcExportAs der Klasse IfcRailing zu. Exportieren Sie erneut und prüfen Sie die Klasse im Viewer. | 20 min | Klasse vor und nach der Änderung |
-| e | Begründen Sie, welches Format aus der Abgrenzungstabelle der Betreiber für die Wartungsplanung erhalten sollte. | 10 min | Ein Format mit Begründung in zwei Sätzen |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Ermitteln Sie aus der Kopfzeile der Datei die IFC-Version und die MVD. | Version und MVD |
+| b | Ermitteln Sie im Viewer die Anzahl der Geschosse und deren Namen. | Anzahl und Liste der Geschossnamen |
+| c | Wählen Sie eine Außentür. Notieren Sie Klasse, GlobalId und die Werte von FireRating und IsExternal aus Pset_DoorCommon. | Vier Angaben zu einer Tür |
+| d | Ordnen Sie in Revit ein Geländer über IfcExportAs der Klasse IfcRailing zu. Exportieren Sie erneut und prüfen Sie die Klasse im Viewer. | Klasse vor und nach der Änderung |
+| e | Begründen Sie, welches Format aus der Abgrenzungstabelle der Betreiber für die Wartungsplanung erhalten sollte. | Ein Format mit Begründung in zwei Sätzen |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Die Kopfzeile enthält die Angabe FILE_SCHEMA. Bei einem Export nach IFC 4 Reference View lautet sie FILE_SCHEMA(('IFC4')). Die MVD steht in der Angabe FILE_DESCRIPTION, zum Beispiel ViewDefinition [ReferenceView_V1.2]. <span class="pruefen">Schreibweise im aktuellen Revit-Export zu prüfen</span>

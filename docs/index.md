@@ -47,8 +47,8 @@ Eine UE dauert 45 Minuten. In der Foundation lesen Sie die Inhaltsteile einer Se
 
 | Termin | Inhalt in Präsenz | Vor dem Termin |
 | --- | --- | --- |
-| 1 | Kursauftakt und Start der Projektaufgabe (25 min), Seiten 01 bis 06, Quiz (15 min) | Seiten 01 und 04 lesen, Zugang zu Dalux und Plannerly einrichten |
-| 2 | Rückblick und Fragen zu Abgabe A1 (20 min), Seiten 07 bis 09, Sprechstunde zur Projektaufgabe (20 min) | Abgabe A1, Seiten 07 und 08 lesen |
-| 3 | Rückblick (15 min), Seiten 10 bis 13, Probeprüfung mit Seite 17, Ausblick auf Abgabe A3 (15 min) | Abgabe A2, Seiten 10, 11 und 13 lesen, Solibri installieren |
+| 1 | Kursauftakt und Start der Projektaufgabe (ca. 25 min), Seiten 01 bis 06, Quiz (ca. 15 min) | Seiten 01 und 04 lesen, Zugang zu Dalux und Plannerly einrichten |
+| 2 | Rückblick und Fragen zu Abgabe A1 (ca. 20 min), Seiten 07 bis 09, Sprechstunde zur Projektaufgabe (ca. 20 min) | Abgabe A1, Seiten 07 und 08 lesen |
+| 3 | Rückblick (ca. 15 min), Seiten 10 bis 13, Probeprüfung mit Seite 17, Ausblick auf Abgabe A3 (ca. 15 min) | Abgabe A2, Seiten 10, 11 und 13 lesen, Solibri installieren |
 
-Jeder Termin umfasst 270 Minuten ohne Pausen. Die Minuten je Seite stehen im Plankopf der Seite.
+Jeder Termin umfasst 6 UE ohne Pausen. Die ungefähre Zeit je Seite steht im Plankopf der Seite.

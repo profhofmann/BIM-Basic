@@ -4,7 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 2
 ue: 2
-foundation: {termin: 1, praesenz: 35, selbststudium: 35, hinweis: "Übung 02 auf 25 min gekürzt"}
+foundation: {termin: 1, praesenz: 35, selbststudium: 35, hinweis: "Übung 02 auf ca. 25 min gekürzt"}
 einleitung: >-
   Ein Bauwerksmodell ist nur ein Teil dessen, was ISO 19650 als Informationsmodell bezeichnet. Dazu gehören auch Pläne,
   Protokolle, Listen und E-Mails. Diese Einheit führt die Begriffe Informationsmodell, Informationscontainer,
@@ -152,7 +152,7 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 
     **Abhilfe.** Der Auftraggeber fordert die Wartungsintervalle als Merkmal jeder Brandschutzklappe. Die Übergabe wird gegen diese Anforderung geprüft.
 
-## Übung 02: Informationen dem PIM und dem AIM zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="30 min, Partnerarbeit, Teil d am Rechner in Dalux"}
+## Übung 02: Informationen dem PIM und dem AIM zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="ca. 30 min, Partnerarbeit, Teil d am Rechner in Dalux"}
 
 Die Übung prüft die Lernziele 1.4 und 1.6.
 
@@ -172,12 +172,12 @@ Die Übung prüft die Lernziele 1.4 und 1.6.
 
     Für Teil d stellt die Lehrperson ein Übungsprojekt in Dalux mit aktivierten Statuswerten bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang bearbeiten Sie Teil d an einem Bildschirmfoto der Dateiansicht.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Ordnen Sie jeden Informationscontainer einer Gruppe zu: nur PIM, PIM mit Übernahme in das AIM, erst im Betrieb im AIM. | 10 min | Tabelle mit zehn Zuordnungen |
-| b | Begründen Sie die Zuordnung der Container 4, 5 und 9 in je einem Satz. | 5 min | Drei Begründungssätze |
-| c | Kennzeichnen Sie jeden Informationscontainer als strukturiert oder unstrukturiert. | 5 min | Zehn Kennzeichnungen |
-| d | Öffnen Sie in Dalux die Datei des Architekturmodells. Notieren Sie Name, Revision, Status und Verfasser aus den Metadaten. | 10 min | Vier Metadatenwerte |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Ordnen Sie jeden Informationscontainer einer Gruppe zu: nur PIM, PIM mit Übernahme in das AIM, erst im Betrieb im AIM. | Tabelle mit zehn Zuordnungen |
+| b | Begründen Sie die Zuordnung der Container 4, 5 und 9 in je einem Satz. | Drei Begründungssätze |
+| c | Kennzeichnen Sie jeden Informationscontainer als strukturiert oder unstrukturiert. | Zehn Kennzeichnungen |
+| d | Öffnen Sie in Dalux die Datei des Architekturmodells. Notieren Sie Name, Revision, Status und Verfasser aus den Metadaten. | Vier Metadatenwerte |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.**

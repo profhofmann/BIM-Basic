@@ -23,12 +23,12 @@ Ihre Gruppe schließt das Projekt in beiden Rollen ab. Als Auftragnehmer erstell
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Ermitteln Sie in Solibri die Mengen für Außenwände, Innenwände, Decken und Stützen aus Architektur- und Tragwerksmodell. Kennzeichnen Sie jede Menge, die im Modell fehlt. | 60 min | Mengentabelle mit Herkunft je Menge |
-| b | Erstellen Sie in NOVA AVA eine Kostenschätzung nach DIN 276 für die Kostengruppen 330, 340 und 350 bis zur zweiten Ebene. | 120 min | Kostenschätzung als PDF |
-| c | Beurteilen Sie die Kostenschätzung mit dem Kennwert je m² BGF im Vergleich zum Referenzwert. Nennen Sie die Kosten der Kostengruppe 300, die das Modell nicht liefert. | 60 min | Begründete Plausibilitätsaussage und Liste der fehlenden Kosten |
-| d | Lassen Sie das Architekturmodell nach Ihrer RACI-Matrix autorisieren. Setzen Sie es anschließend auf den Status Veröffentlicht. | 30 min | Informationscontainer mit Status Veröffentlicht und Freigabevermerk der autorisierenden Rolle |
-| e | Prüfen Sie als Auftraggeber das Übergabemodell der Partnergruppe gegen jede Anforderung Ihrer AIA. Entscheiden Sie über die Abnahme. | 150 min | Abnahmeprotokoll mit Ergebnis je Anforderung und Entscheidung: abgenommen, abgenommen mit Auflagen oder abgelehnt |
-| f | Messen Sie die KPI aus Meilenstein 1 mit dem festgelegten Messverfahren. Bewerten Sie für jedes BIM-Ziel, ob es erreicht ist. | 90 min | KPI-Bericht mit Messwert, Zielwert und Bewertung je KPI |
+| a | Ermitteln Sie in Solibri die Mengen für Außenwände, Innenwände, Decken und Stützen aus Architektur- und Tragwerksmodell. Kennzeichnen Sie jede Menge, die im Modell fehlt. | ca. 60 min | Mengentabelle mit Herkunft je Menge |
+| b | Erstellen Sie in NOVA AVA eine Kostenschätzung nach DIN 276 für die Kostengruppen 330, 340 und 350 bis zur zweiten Ebene. | ca. 120 min | Kostenschätzung als PDF |
+| c | Beurteilen Sie die Kostenschätzung mit dem Kennwert je m² BGF im Vergleich zum Referenzwert. Nennen Sie die Kosten der Kostengruppe 300, die das Modell nicht liefert. | ca. 60 min | Begründete Plausibilitätsaussage und Liste der fehlenden Kosten |
+| d | Lassen Sie das Architekturmodell nach Ihrer RACI-Matrix autorisieren. Setzen Sie es anschließend auf den Status Veröffentlicht. | ca. 30 min | Informationscontainer mit Status Veröffentlicht und Freigabevermerk der autorisierenden Rolle |
+| e | Prüfen Sie als Auftraggeber das Übergabemodell der Partnergruppe gegen jede Anforderung Ihrer AIA. Entscheiden Sie über die Abnahme. | ca. 150 min | Abnahmeprotokoll mit Ergebnis je Anforderung und Entscheidung: abgenommen, abgenommen mit Auflagen oder abgelehnt |
+| f | Messen Sie die KPI aus Meilenstein 1 mit dem festgelegten Messverfahren. Bewerten Sie für jedes BIM-Ziel, ob es erreicht ist. | ca. 90 min | KPI-Bericht mit Messwert, Zielwert und Bewertung je KPI |
 
 ## Hinweise
 
@@ -39,7 +39,7 @@ Ihre Gruppe schließt das Projekt in beiden Rollen ab. Als Auftragnehmer erstell
 
 ## Abschlusspräsentation
 
-Jede Gruppe präsentiert in Block 8 für 15 Minuten. Danach folgen 10 Minuten Fragen. Die Präsentation behandelt drei Fragen:
+Jede Gruppe präsentiert in Block 8 für ca. 15 Minuten. Danach folgen ca. 10 Minuten Fragen. Die Präsentation behandelt drei Fragen:
 
 1. Welche Anforderungen Ihrer AIA hat die Partnergruppe erfüllt, und welche nicht?
 2. Welche Störung hat den größten Aufwand verursacht, und welche Regel im BAP hätte sie verhindert?

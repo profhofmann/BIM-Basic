@@ -196,7 +196,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     ![Deckenaufsicht mit Unterzug. Der neue Schacht überschneidet den Unterzug, die Überschneidung ist als Kollision markiert.](abb/01-kollision.svg){.abb}
 
-## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="15 min, Einzelarbeit"}
+## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="ca. 15 min, Einzelarbeit"}
 
 Die Übung prüft Lernziel 1.2. Als Hilfsmittel ist nur das Material zugelassen.
 
@@ -211,11 +211,11 @@ Die Übung prüft Lernziel 1.2. Als Hilfsmittel ist nur das Material zugelassen.
 
     <span class="pruefen">Wortlaut beider Definitionen nach Deck 010, am Normtext zu prüfen</span>
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Nennen Sie für jede Definition den Oberbegriff, mit dem sie BIM einordnet. | 2 min | Je ein Wort aus A und B |
-| b | Nennen Sie drei Merkmale, die beide Definitionen enthalten. Belegen Sie jedes Merkmal mit einer Textstelle aus A und aus B. | 8 min | Drei Merkmale mit je zwei Textstellen |
-| c | Nennen Sie ein Merkmal, das nur Definition A enthält, und ein Merkmal, das nur Definition B enthält. | 5 min | Zwei Merkmale mit Textstelle |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Nennen Sie für jede Definition den Oberbegriff, mit dem sie BIM einordnet. | Je ein Wort aus A und B |
+| b | Nennen Sie drei Merkmale, die beide Definitionen enthalten. Belegen Sie jedes Merkmal mit einer Textstelle aus A und aus B. | Drei Merkmale mit je zwei Textstellen |
+| c | Nennen Sie ein Merkmal, das nur Definition A enthält, und ein Merkmal, das nur Definition B enthält. | Zwei Merkmale mit Textstelle |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Definition A ordnet BIM als „Methodik“ ein. Definition B ordnet BIM als „Arbeitsweise“ ein.

@@ -64,6 +64,8 @@ quellen:
 - `seite` macht die Datei zur Themenseite. Seiten ohne `seite` erscheinen als einfache Textseite.
 - Der Text eines Lernziels ergänzt den Satz „Nach dieser Einheit können Sie …“. Das Feld `lo` nennt das Lernziel der buildingSMART Foundation und darf fehlen.
 - Die Summe der Dauern im Ablauf entspricht `ue` mal 45 Minuten.
+- Zeitangaben stehen nur im 5-Minuten-Raster und mit „ca.“. Die Website zeigt keine Startminuten. Teilaufgaben einer Übung erhalten keine eigene Zeit, nur die Übung als Ganzes in `data-dauer`.
+- `foundation` nennt Termin, Präsenz- und Selbststudienzeit in der Foundation im 5-Minuten-Raster oder `freiwillig: true`.
 - Jede Quizfrage hat genau eine Antwort mit `richtig: true`. Jede Antwort hat eine Rückmeldung in `rueck`.
 - `zeichnung`, `unterlagen`, `begriffe` und `quellen` dürfen fehlen.
 
@@ -123,16 +125,16 @@ Screenshots aus Revit, Solibri, Dalux, Plannerly oder NOVA AVA werden als normal
 ## Übung und Musterlösung
 
 ```markdown
-## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="15 min, Einzelarbeit"}
+## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="ca. 15 min, Einzelarbeit"}
 
 Die Übung prüft Lernziel 1.2.
 
 ??? punkt "Material: zwei Definitionen von BIM"
     Text des Materials.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Nennen Sie … | 2 min | Je ein Wort aus A und B |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Nennen Sie … | Je ein Wort aus A und B |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Lösung zu Teil a.

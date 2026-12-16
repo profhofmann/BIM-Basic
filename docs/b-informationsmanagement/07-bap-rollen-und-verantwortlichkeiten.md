@@ -205,7 +205,7 @@ quellen:
 ??? punkt "Ein Abgleich Zeile für Zeile deckt die Brüche auf."
     Die BIM-Gesamtkoordination prüft jede Anforderung der AIA. Für jede Anforderung sucht sie die Stelle im BAP, die sie erfüllt. Fehlt die Stelle, wird ein Klärungspunkt mit Verantwortlichem und Frist angelegt. Übung 07 übt diesen Abgleich.
 
-## Übung 07: AIA und BAP abgleichen, RACI-Matrix prüfen {.uebung data-zeit="110" data-art="Übung" data-dauer="55 min, Gruppenarbeit zu dritt, Teil d am Rechner in Plannerly"}
+## Übung 07: AIA und BAP abgleichen, RACI-Matrix prüfen {.uebung data-zeit="110" data-art="Übung" data-dauer="ca. 55 min, Gruppenarbeit zu dritt, Teil d am Rechner in Plannerly"}
 
 Die Übung prüft die Lernziele 3.2 und 3.5.
 
@@ -241,12 +241,12 @@ Die Übung prüft die Lernziele 3.2 und 3.5.
     | 7 | Übergabemodell autorisieren | I | I | | C | C | C |
     | 8 | Übergabemodell abnehmen | A | R | I | | | |
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Prüfen Sie für jede Anforderung AIA-1 bis AIA-4, ob der BAP sie erfüllt. Benennen Sie jeden Bruch mit der Art aus der Tabelle im Vortrag. | 15 min | Vier Bewertungen, Brüche mit Art |
-| b | Formulieren Sie für zwei Brüche je einen Klärungspunkt mit Verantwortlichem und Frist. | 10 min | Zwei Klärungspunkte |
-| c | Prüfen Sie die RACI-Matrix auf die drei Regeln. Ergänzen Sie die fehlenden Einträge. | 15 min | Korrigierte Matrix mit acht Zeilen |
-| d | Berechnen Sie den KPI „Anteil der Zeilen mit genau einem A“ für die Matrix vor und nach Ihrer Korrektur. Übertragen Sie die korrigierte Matrix in Plannerly. | 15 min | Zwei Prozentwerte und Bildschirmfoto aus Plannerly |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Prüfen Sie für jede Anforderung AIA-1 bis AIA-4, ob der BAP sie erfüllt. Benennen Sie jeden Bruch mit der Art aus der Tabelle im Vortrag. | Vier Bewertungen, Brüche mit Art |
+| b | Formulieren Sie für zwei Brüche je einen Klärungspunkt mit Verantwortlichem und Frist. | Zwei Klärungspunkte |
+| c | Prüfen Sie die RACI-Matrix auf die drei Regeln. Ergänzen Sie die fehlenden Einträge. | Korrigierte Matrix mit acht Zeilen |
+| d | Berechnen Sie den KPI „Anteil der Zeilen mit genau einem A“ für die Matrix vor und nach Ihrer Korrektur. Übertragen Sie die korrigierte Matrix in Plannerly. | Zwei Prozentwerte und Bildschirmfoto aus Plannerly |
 
 Für Teil d stellt die Lehrperson ein Plannerly-Projekt mit den sieben Rollen bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang genügen die beiden Prozentwerte und die Matrix als Tabelle.
 

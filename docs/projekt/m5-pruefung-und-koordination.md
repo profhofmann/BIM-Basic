@@ -25,12 +25,12 @@ Die IDS-Datei enthält sechs Grundanforderungen des Lehrprojekts: Prüfwürfel v
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Prüfen Sie die Lage aller drei Fachmodelle, bevor Sie eine Kollisionsprüfung starten. Vergleichen Sie dazu die Prüfwürfel in Solibri. | 45 min | Lagetabelle mit Befund je Fachmodell |
-| b | Prüfen Sie Ihr Architekturmodell in Solibri gegen die IDS-Datei und in Plannerly gegen die Scope-Tabelle der AIA. | 90 min | Prüfbericht mit Erfüllungsquote je Anforderung |
-| c | Führen Sie in Solibri die Kollisionsprüfung zwischen Architektur, Tragwerk und TGA durch. Ordnen Sie jeden Treffer einer der Klassen kritisch, Durchbruch oder tolerierbar zu. | 90 min | Kollisionsliste mit Klasse je Treffer |
-| d | Legen Sie zu jedem kritischen Treffer und zu jedem Lagefehler ein Thema an. Jedes Thema nennt Ansicht, Bauteil, verantwortliche Rolle und Frist. Übergeben Sie die Themen im Format BCF an Dalux. | 90 min | Themen in Dalux mit vollständigen Angaben |
-| e | Beheben Sie die Befunde, die Ihr eigenes Modell betreffen. Liefern Sie das Architekturmodell als Revision P02. | 120 min | Architekturmodell P02 in Dalux, zugehörige Themen geschlossen |
-| f | Dokumentieren Sie jede Störung dieses Meilensteins im Störfallprotokoll. | 45 min | Störfallprotokoll mit einem Eintrag je Störung |
+| a | Prüfen Sie die Lage aller drei Fachmodelle, bevor Sie eine Kollisionsprüfung starten. Vergleichen Sie dazu die Prüfwürfel in Solibri. | ca. 45 min | Lagetabelle mit Befund je Fachmodell |
+| b | Prüfen Sie Ihr Architekturmodell in Solibri gegen die IDS-Datei und in Plannerly gegen die Scope-Tabelle der AIA. | ca. 90 min | Prüfbericht mit Erfüllungsquote je Anforderung |
+| c | Führen Sie in Solibri die Kollisionsprüfung zwischen Architektur, Tragwerk und TGA durch. Ordnen Sie jeden Treffer einer der Klassen kritisch, Durchbruch oder tolerierbar zu. | ca. 90 min | Kollisionsliste mit Klasse je Treffer |
+| d | Legen Sie zu jedem kritischen Treffer und zu jedem Lagefehler ein Thema an. Jedes Thema nennt Ansicht, Bauteil, verantwortliche Rolle und Frist. Übergeben Sie die Themen im Format BCF an Dalux. | ca. 90 min | Themen in Dalux mit vollständigen Angaben |
+| e | Beheben Sie die Befunde, die Ihr eigenes Modell betreffen. Liefern Sie das Architekturmodell als Revision P02. | ca. 120 min | Architekturmodell P02 in Dalux, zugehörige Themen geschlossen |
+| f | Dokumentieren Sie jede Störung dieses Meilensteins im Störfallprotokoll. | ca. 45 min | Störfallprotokoll mit einem Eintrag je Störung |
 
 ## Hinweise
 

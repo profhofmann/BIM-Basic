@@ -154,19 +154,19 @@ quellen:
 ??? punkt "Die Detaillierung des Modells begrenzt die Aussage der Visualisierung."
     Ein Modell in Leistungsphase 2 enthält keine Fensterprofile und keine Geländerdetails. Ein Rendering mit Nahaufnahme zeigt diese Lücken. Wählen Sie Kamerastandpunkt und Abstand passend zur Informationstiefe des Modells (Seite 09).
 
-## Übung 15: Darstellung für Adressaten ableiten {.uebung data-zeit="45" data-art="Übung" data-dauer="35 min, Einzelarbeit"}
+## Übung 15: Darstellung für Adressaten ableiten {.uebung data-zeit="45" data-art="Übung" data-dauer="ca. 35 min, Einzelarbeit"}
 
 ??? punkt "Material: Übungsmodell Kita, Revit und Viewer"
     - Übungsmodell Kita `assets/uebung-15-kita.rvt` und als IFC `assets/uebung-15-kita.ifc`
     - Revit (Hochschullizenz)
     - Dalux Viewer oder Solibri Anywhere für die IFC-Datei <span class="pruefen">zu prüfen</span>, je nach Hochschullizenz
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Wählen Sie für drei Adressaten je eine Darstellungsmethode: Gemeinderat (Abstimmung über die Gestaltung), Träger der Kita (Prüfung der Gruppenräume), TGA-Planung (Lage der Lüftungszentrale). Begründen Sie jede Wahl in einem Satz. | 10 min | Drei Zuordnungen mit je einem Begründungssatz |
-| b | Erstellen Sie in Revit für den Gemeinderat eine Kameraansicht aus Fußgängerperspektive von der Straße. Exportieren Sie die Ansicht als Bild. | 10 min | Eine Bilddatei mit Kamerahöhe 1,60 m bis 1,80 m |
-| c | Öffnen Sie die IFC-Datei im Viewer. Erstellen Sie für die TGA-Planung einen Schnitt durch die Lüftungszentrale. Notieren Sie Raumhöhe und Bauteil-ID der Decke über der Zentrale. | 10 min | Screenshot des Schnitts, ein Höhenwert, eine ID |
-| d | Nennen Sie zwei Mängel im Modell, die in der Kameraansicht aus Teil b sichtbar werden. | 5 min | Zwei Mängel mit Bauteilbezug |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Wählen Sie für drei Adressaten je eine Darstellungsmethode: Gemeinderat (Abstimmung über die Gestaltung), Träger der Kita (Prüfung der Gruppenräume), TGA-Planung (Lage der Lüftungszentrale). Begründen Sie jede Wahl in einem Satz. | Drei Zuordnungen mit je einem Begründungssatz |
+| b | Erstellen Sie in Revit für den Gemeinderat eine Kameraansicht aus Fußgängerperspektive von der Straße. Exportieren Sie die Ansicht als Bild. | Eine Bilddatei mit Kamerahöhe 1,60 m bis 1,80 m |
+| c | Öffnen Sie die IFC-Datei im Viewer. Erstellen Sie für die TGA-Planung einen Schnitt durch die Lüftungszentrale. Notieren Sie Raumhöhe und Bauteil-ID der Decke über der Zentrale. | Screenshot des Schnitts, ein Höhenwert, eine ID |
+| d | Nennen Sie zwei Mängel im Modell, die in der Kameraansicht aus Teil b sichtbar werden. | Zwei Mängel mit Bauteilbezug |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Beispiel für eine richtige Zuordnung:

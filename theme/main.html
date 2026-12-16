@@ -41,7 +41,7 @@
         <div><dt>Seite</dt><dd>{{ '%02d'|format(m.seite) }} von {{ config.extra.seiten_gesamt }}</dd></div>
         <div><dt>Umfang BIM 1</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
         <div><dt>Lernziele bSI</dt><dd>{% set los = (m.lernziele or [])|selectattr('lo')|map(attribute='lo')|unique|list %}{% if los %}LO {{ los|join(', ')|e }}{% else %}ohne{% endif %}</dd></div>
-        {% if m.foundation %}{% set f = m.foundation %}<div class="breit"><dt>Foundation</dt><dd>{% if f.freiwillig %}freiwillig, {{ f.selbststudium }} min Selbststudium{% else %}Termin {{ f.termin }}, {{ f.praesenz }} min Präsenz, {{ f.selbststudium }} min Selbststudium{% endif %}{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</dd></div>{% endif %}
+        {% if m.foundation %}{% set f = m.foundation %}<div class="breit"><dt>Foundation</dt><dd>{% if f.freiwillig %}freiwillig, ca. {{ f.selbststudium }} min Selbststudium{% else %}Termin {{ f.termin }}, ca. {{ f.praesenz }} min Präsenz, ca. {{ f.selbststudium }} min Selbststudium{% endif %}{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</dd></div>{% endif %}
       </dl>
       {% if m.lernziele %}
       <div class="feld">
@@ -53,12 +53,12 @@
       {% endif %}
       {% if m.ablauf %}
       <div class="feld">
-        <h2>Ablauf, Maßstab 1 : {{ ablauf_gesamt }} min</h2>
+        <h2>Ablauf, ca. {{ ablauf_gesamt }} min</h2>
         <div class="massstab" aria-hidden="true">
           {% for a in m.ablauf %}<span class="{{ 'uebung' if a.art == 'uebung' else ('voll' if loop.index is odd else 'hohl') }}" style="flex: {{ a.dauer }}"></span>{% endfor %}
         </div>
         <ol class="ablauf">
-          {% for a in m.ablauf %}<li{% if a.art == 'uebung' %} class="uebung"{% endif %}><span class="t">{{ a.start }}′</span> {{ a.titel|e }}</li>{% endfor %}
+          {% for a in m.ablauf %}<li{% if a.art == 'uebung' %} class="uebung"{% endif %}>{{ a.titel|e }}{% if a.dauer %} <span class="t">ca. {{ a.dauer }} min</span>{% endif %}</li>{% endfor %}
         </ol>
       </div>
       {% endif %}
@@ -74,7 +74,7 @@
 
   {% if m.quiz %}
   <section class="abschnitt folie quiz" aria-labelledby="quiz" data-zeit="{{ m.quiz_zeit if m.quiz_zeit is defined else '' }}" data-art="Quiz">
-    <div class="rand">{% if m.quiz_zeit is defined %}<span class="zeitmarke">{{ m.quiz_zeit }}′</span>{% endif %}<span class="randtext">Quiz</span></div>
+    <div class="rand"><span class="randtext">Quiz</span></div>
     <div class="abschnitt-inhalt">
       <h2 id="quiz">Kontrollfragen</h2>
       <p>Jede Frage hat genau eine richtige Antwort. Wählen Sie eine Antwort aus. Die Seite zeigt danach die Rückmeldung an.</p>

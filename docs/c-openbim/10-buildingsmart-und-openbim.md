@@ -125,7 +125,7 @@ quellen:
 
     **Abhilfe.** Die AIA verlangt IFC mit Version und MVD als Austauschformat. Native Dateien fordert sie höchstens zusätzlich zur Archivierung.
 
-## Übung 10: Austauschweg prüfen und Konstellationen zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="30 min, Einzelarbeit"}
+## Übung 10: Austauschweg prüfen und Konstellationen zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="ca. 30 min, Einzelarbeit"}
 
 Die Übung prüft Lernziel 4.2. Für Teil a nutzen Sie Revit, für Teil b Solibri Anywhere oder den Dalux-Viewer.
 
@@ -137,12 +137,12 @@ Die Übung prüft Lernziel 4.2. Für Teil a nutzen Sie Revit, für Teil b Solibr
     3. Eine Kommune verlangt die Abgabe als IFC. Die Architektur nutzt Archicad, das Tragwerk Revit, die TGA eine Fachsoftware. Die Kollisionsprüfung erfolgt in Solibri.
     4. Ein Tragwerksplaner erstellt aus seinem Revit-Modell eine IFC-Datei nur für die eigene Mengenermittlung in einem zweiten Programm.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Exportieren Sie das Beispielprojekt aus Revit als IFC 4 Reference View. | 10 min | Eine IFC-Datei |
-| b | Öffnen Sie die IFC-Datei in Solibri Anywhere oder im Dalux-Viewer. Beschreiben Sie ein Bauteil, dessen Darstellung oder Merkmale sich gegenüber Revit unterscheiden. | 10 min | Ein Bauteil mit beschriebenem Unterschied |
-| c | Ordnen Sie die vier Konstellationen der Matrix zu. | 8 min | Vier Zuordnungen |
-| d | Nennen Sie für Konstellation 3 den Vorteil für die Kommune als Bauherrin. | 2 min | Ein Satz |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Exportieren Sie das Beispielprojekt aus Revit als IFC 4 Reference View. | Eine IFC-Datei |
+| b | Öffnen Sie die IFC-Datei in Solibri Anywhere oder im Dalux-Viewer. Beschreiben Sie ein Bauteil, dessen Darstellung oder Merkmale sich gegenüber Revit unterscheiden. | Ein Bauteil mit beschriebenem Unterschied |
+| c | Ordnen Sie die vier Konstellationen der Matrix zu. | Vier Zuordnungen |
+| d | Nennen Sie für Konstellation 3 den Vorteil für die Kommune als Bauherrin. | Ein Satz |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** In Revit wählen Sie Datei, Exportieren, IFC. In der Exporteinstellung wählen Sie IFC 4 Reference View. Ergebnis ist eine Datei mit der Endung .ifc.

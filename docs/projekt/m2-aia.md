@@ -23,11 +23,11 @@ Ihre Gruppe arbeitet weiter als BIM-Management des Auftraggebers. Sie leiten aus
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Legen Sie in Plannerly im Modul Scope die Informationsanforderungen an das Architekturmodell fest. Jede Zeile nennt Bauteil, Meilenstein, Merkmal, Datentyp, Prüfbedingung und verantwortliche Rolle. | 180 min | Scope-Tabelle mit mindestens 12 Zeilen, jede Zeile einem Anwendungsfall zugeordnet |
-| b | Legen Sie die Anforderungen an den Datenaustausch fest: Format mit Version und Modellansicht (MVD), Projektbasispunkt mit Koordinatensystem, Prüfwürfel, Dateibenennung und Liefertermine je Meilenstein. | 90 min | Kapitel Datenaustausch mit fünf Festlegungen |
-| c | Legen Sie fest, welche Statuswerte die CDE führt und welche Rolle einen Informationscontainer zur Veröffentlichung freigibt. | 45 min | Statusmodell mit vier Statuswerten und einer freigebenden Rolle |
-| d | Legen Sie für jede Anforderung aus Teil a und b fest, wie Sie die Lieferung prüfen und wann Sie sie abnehmen. | 90 min | Prüftabelle mit Prüfverfahren und Abnahmekriterium je Anforderung |
-| e | Stellen Sie Teil 1 aus Meilenstein 1 und die Teile a bis d zu einem Dokument zusammen. Geben Sie das Dokument und den CSV-Export in Dalux ab. | 45 min | AIA als PDF und Scope-Tabelle als CSV im Ordner 07_ABGABE mit Status Geteilt |
+| a | Legen Sie in Plannerly im Modul Scope die Informationsanforderungen an das Architekturmodell fest. Jede Zeile nennt Bauteil, Meilenstein, Merkmal, Datentyp, Prüfbedingung und verantwortliche Rolle. | ca. 180 min | Scope-Tabelle mit mindestens 12 Zeilen, jede Zeile einem Anwendungsfall zugeordnet |
+| b | Legen Sie die Anforderungen an den Datenaustausch fest: Format mit Version und Modellansicht (MVD), Projektbasispunkt mit Koordinatensystem, Prüfwürfel, Dateibenennung und Liefertermine je Meilenstein. | ca. 90 min | Kapitel Datenaustausch mit fünf Festlegungen |
+| c | Legen Sie fest, welche Statuswerte die CDE führt und welche Rolle einen Informationscontainer zur Veröffentlichung freigibt. | ca. 45 min | Statusmodell mit vier Statuswerten und einer freigebenden Rolle |
+| d | Legen Sie für jede Anforderung aus Teil a und b fest, wie Sie die Lieferung prüfen und wann Sie sie abnehmen. | ca. 90 min | Prüftabelle mit Prüfverfahren und Abnahmekriterium je Anforderung |
+| e | Stellen Sie Teil 1 aus Meilenstein 1 und die Teile a bis d zu einem Dokument zusammen. Geben Sie das Dokument und den CSV-Export in Dalux ab. | ca. 45 min | AIA als PDF und Scope-Tabelle als CSV im Ordner 07_ABGABE mit Status Geteilt |
 
 ## Weitergabe an die Partnergruppe
 

@@ -152,7 +152,7 @@ quellen:
 ??? punkt "Eine prüfbare Anforderung nennt Bauteil, Merkmal, Wertebereich und Zeitpunkt."
     „Ab Leistungsphase 5 trägt jede Tür (IfcDoor) das Merkmal FireRating mit einem der Werte T30, T90 oder leer.“ Diesen Satz kann eine Software prüfen, zum Beispiel Solibri mit einer IDS oder Plannerly im Modul Verify. Seite 12 behandelt die Prüfung mit IDS.
 
-## Übung 06: Anforderungen ableiten und prüfbar formulieren {.uebung data-zeit="50" data-art="Übung" data-dauer="30 min, Partnerarbeit, Teil d am Rechner in Plannerly"}
+## Übung 06: Anforderungen ableiten und prüfbar formulieren {.uebung data-zeit="50" data-art="Übung" data-dauer="ca. 30 min, Partnerarbeit, Teil d am Rechner in Plannerly"}
 
 Die Übung prüft Lernziel 3.1.
 
@@ -170,12 +170,12 @@ Die Übung prüft Lernziel 3.1.
 
     Die Anwendungsfälle des Projekts sind Kollisionsprüfung, Kostenberechnung aus dem Modell und Übergabe an das CAFM-System.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Ordnen Sie den Anforderungen A1, A2, A4 und A5 je einen Anwendungsfall zu. | 5 min | Vier Zuordnungen |
-| b | Ordnen Sie A2 und A5 der Art PIR oder AIR zu. Begründen Sie jede Zuordnung in einem Satz. | 5 min | Zwei Zuordnungen mit Begründung |
-| c | Beurteilen Sie A3 und A6. Formulieren Sie A3 so um, dass die Anforderung prüfbar ist. | 8 min | Zwei Beurteilungen und ein Satz für A3 |
-| d | Legen Sie in Plannerly im Modul Scope die Anforderung A5 für das Bauteil Lüftungsgerät zum Meilenstein Übergabe an. Hinterlegen Sie für das Wartungsintervall eine Prüfbedingung. | 12 min | Bildschirmfoto der Scope-Zeile mit drei Merkmalen und Prüfbedingung |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Ordnen Sie den Anforderungen A1, A2, A4 und A5 je einen Anwendungsfall zu. | Vier Zuordnungen |
+| b | Ordnen Sie A2 und A5 der Art PIR oder AIR zu. Begründen Sie jede Zuordnung in einem Satz. | Zwei Zuordnungen mit Begründung |
+| c | Beurteilen Sie A3 und A6. Formulieren Sie A3 so um, dass die Anforderung prüfbar ist. | Zwei Beurteilungen und ein Satz für A3 |
+| d | Legen Sie in Plannerly im Modul Scope die Anforderung A5 für das Bauteil Lüftungsgerät zum Meilenstein Übergabe an. Hinterlegen Sie für das Wartungsintervall eine Prüfbedingung. | Bildschirmfoto der Scope-Zeile mit drei Merkmalen und Prüfbedingung |
 
 Annahme für Teil d: Jede Person arbeitet mit einem kostenfreien Plannerly-Konto. Die Lehrperson stellt eine Projektvorlage bereit ([Übungsmaterial](../material/index.md)). Ohne Zugang bearbeiten Sie Teil d als Tabelle mit den Spalten Bauteil, Meilenstein, Merkmal, Prüfbedingung, Verantwortlich.
 

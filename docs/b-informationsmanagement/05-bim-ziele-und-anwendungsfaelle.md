@@ -198,7 +198,7 @@ quellen:
 ??? punkt "Vorführung: Die Lehrperson sucht im UCM einen Anwendungsfall zur Kollisionsprüfung und öffnet die vier Kernelemente."
     Die Studierenden notieren, welche der vier Elemente der Eintrag enthält. Viele Einträge enthalten Beschreibung und Prozesskarte, aber noch keine IDS. In Übung 05 suchen die Studierenden selbst einen Eintrag.
 
-## Übung 05: Ziele, KPI und Anwendungsfälle ableiten {.uebung data-zeit="120" data-art="Übung" data-dauer="45 min, Partnerarbeit, Rechner mit Internetzugang"}
+## Übung 05: Ziele, KPI und Anwendungsfälle ableiten {.uebung data-zeit="120" data-art="Übung" data-dauer="ca. 45 min, Partnerarbeit, Rechner mit Internetzugang"}
 
 Die Übung prüft Lernziel 4.5 und die Ableitung von Zielen und Anwendungsfällen.
 
@@ -211,13 +211,13 @@ Die Übung prüft Lernziel 4.5 und die Ableitung von Zielen und Anwendungsfälle
 
     Der Landkreis hat bisher kein Projekt mit BIM abgewickelt. Die Planung umfasst die Leistungsphasen 1 bis 8.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Formulieren Sie zu zwei der drei Organisationsziele je ein BIM-Ziel mit einem KPI. Der KPI nennt Messwert, Zielwert, Messzeitpunkt und Datenquelle. | 15 min | Zwei BIM-Ziele mit je einem vollständigen KPI |
-| b | Leiten Sie aus jedem BIM-Ziel einen Anwendungsfall ab. | 5 min | Zwei Anwendungsfälle |
-| c | Beschreiben Sie einen der beiden Anwendungsfälle mit Zweck, Zeitpunkt, Beteiligten und benötigten Informationen. | 10 min | Steckbrief mit vier ausgefüllten Merkmalen |
-| d | Ordnen Sie jedem Anwendungsfall die Dimension zu, unter der er im Marketing geführt wird. | 3 min | Zwei Dimensionen |
-| e | Suchen Sie im UCM von buildingSMART einen Eintrag, der zu einem Ihrer Anwendungsfälle passt. Prüfen Sie, welche der vier Kernelemente der Eintrag enthält. | 12 min | Titel des Eintrags und Liste der vorhandenen Kernelemente |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Formulieren Sie zu zwei der drei Organisationsziele je ein BIM-Ziel mit einem KPI. Der KPI nennt Messwert, Zielwert, Messzeitpunkt und Datenquelle. | Zwei BIM-Ziele mit je einem vollständigen KPI |
+| b | Leiten Sie aus jedem BIM-Ziel einen Anwendungsfall ab. | Zwei Anwendungsfälle |
+| c | Beschreiben Sie einen der beiden Anwendungsfälle mit Zweck, Zeitpunkt, Beteiligten und benötigten Informationen. | Steckbrief mit vier ausgefüllten Merkmalen |
+| d | Ordnen Sie jedem Anwendungsfall die Dimension zu, unter der er im Marketing geführt wird. | Zwei Dimensionen |
+| e | Suchen Sie im UCM von buildingSMART einen Eintrag, der zu einem Ihrer Anwendungsfälle passt. Prüfen Sie, welche der vier Kernelemente der Eintrag enthält. | Titel des Eintrags und Liste der vorhandenen Kernelemente |
 
 ??? punkt loesung "Musterlösung"
     Die Musterlösung zeigt eine mögliche Lösung je Teilaufgabe. Gleichwertige Lösungen sind zulässig, wenn sie die Bewertungskriterien erfüllen.

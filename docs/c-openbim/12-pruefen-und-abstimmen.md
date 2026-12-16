@@ -4,7 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 12
 ue: 3
-foundation: {termin: 3, praesenz: 60, selbststudium: 35, hinweis: "Übung 12 in Solibri auf 45 min gekürzt"}
+foundation: {termin: 3, praesenz: 60, selbststudium: 35, hinweis: "Übung 12 in Solibri auf ca. 45 min gekürzt"}
 einleitung: >-
   Ein Modell ist erst brauchbar, wenn es die vereinbarten Informationen enthält und mit den Fachmodellen abgestimmt ist.
   Diese Einheit zeigt, wie Sie Anforderungen maschinenlesbar beschreiben und ein Modell dagegen prüfen.
@@ -159,7 +159,7 @@ quellen:
 
     **Abhilfe.** Der BAP legt fest, dass Befunde als BCF-Thema mit Zuständigkeit über die CDE ausgetauscht werden. In Dalux oder Solibri sieht jeder Beteiligte den Stand aller Themen.
 
-## Übung 12: Prüfen und Befund übergeben {.uebung data-zeit="70" data-art="Übung" data-dauer="55 min, Einzelarbeit"}
+## Übung 12: Prüfen und Befund übergeben {.uebung data-zeit="70" data-art="Übung" data-dauer="ca. 55 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 4.4 und 4.6. Sie verwenden die IFC-Datei aus Übung 11 und die IDS-Datei aus den Unterlagen dieser Seite.
 
@@ -201,13 +201,13 @@ Die Übung prüft die Lernziele 4.4 und 4.6. Sie verwenden die IFC-Datei aus Üb
          </ids:property>
         </ids:requirements>
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Formulieren Sie die Anforderung aus der IDS-Datei als einen Satz für die AIA. | 10 min | Ein Satz mit Bauteilklasse, Merkmal und Wertebereich |
-| b | Prüfen Sie das Modell in Solibri Office gegen die IDS-Datei. | 15 min | Anzahl geprüfter Wände und Anzahl der Befunde |
-| c | Erstellen Sie zu einem Befund ein BCF-Thema mit Titel, Zuständigkeit und Ansicht. Exportieren Sie es als .bcfzip. | 15 min | Eine BCF-Datei mit einem Thema |
-| d | Öffnen Sie die BCF-Datei in einem zweiten Programm. Prüfen Sie, ob Ansicht und Bauteilauswahl erhalten sind. | 10 min | Aussage „erhalten“ oder „nicht erhalten“ mit Bildschirmfoto |
-| e | Schlagen Sie ThermalTransmittance im bSDD nach. Notieren Sie Einheit und Datentyp. | 5 min | Einheit und Datentyp |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Formulieren Sie die Anforderung aus der IDS-Datei als einen Satz für die AIA. | Ein Satz mit Bauteilklasse, Merkmal und Wertebereich |
+| b | Prüfen Sie das Modell in Solibri Office gegen die IDS-Datei. | Anzahl geprüfter Wände und Anzahl der Befunde |
+| c | Erstellen Sie zu einem Befund ein BCF-Thema mit Titel, Zuständigkeit und Ansicht. Exportieren Sie es als .bcfzip. | Eine BCF-Datei mit einem Thema |
+| d | Öffnen Sie die BCF-Datei in einem zweiten Programm. Prüfen Sie, ob Ansicht und Bauteilauswahl erhalten sind. | Aussage „erhalten“ oder „nicht erhalten“ mit Bildschirmfoto |
+| e | Schlagen Sie ThermalTransmittance im bSDD nach. Notieren Sie Einheit und Datentyp. | Einheit und Datentyp |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** „Alle Außenwände (IfcWall mit IsExternal = wahr) tragen das Merkmal ThermalTransmittance in der Gruppe Pset_WallCommon mit einem Wert von höchstens 0,28 W/(m²K).“ Ein vollständiger Satz in der AIA nennt zusätzlich den Meilenstein, zum Beispiel „ab Ende Leistungsphase 3“.

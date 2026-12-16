@@ -33,11 +33,11 @@ E-Mail des Schulträgers an das BIM-Management:
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Formulieren Sie zu jedem Organisationsziel ein BIM-Ziel mit einem KPI. Der KPI nennt Messgröße, Zielwert, Messzeitpunkt und Messverfahren. | 90 min | Tabelle mit drei BIM-Zielen und drei vollständigen KPI |
-| b | Leiten Sie aus jedem BIM-Ziel einen Anwendungsfall ab. Begründen Sie jede Ableitung in einem Satz. | 45 min | Drei Anwendungsfälle mit Begründung |
-| c | Beschreiben Sie jeden Anwendungsfall in Plannerly als Steckbrief mit Zweck, Leistungsphase, Beteiligten, Eingangsinformationen und Ergebnis. | 120 min | Drei Steckbriefe |
-| d | Beantworten Sie die E-Mail des Schulträgers. Führen Sie darin die Begriffe 5D und 6D auf Anwendungsfälle zurück. | 45 min | Antwort-E-Mail mit höchstens 150 Wörtern |
-| e | Exportieren Sie die Ergebnisse aus Plannerly als PDF. Geben Sie die Datei in Dalux im Ordner 07_ABGABE mit dem Status Geteilt ab. | 30 min | Abgegebene Datei mit korrektem Namen und Status |
+| a | Formulieren Sie zu jedem Organisationsziel ein BIM-Ziel mit einem KPI. Der KPI nennt Messgröße, Zielwert, Messzeitpunkt und Messverfahren. | ca. 90 min | Tabelle mit drei BIM-Zielen und drei vollständigen KPI |
+| b | Leiten Sie aus jedem BIM-Ziel einen Anwendungsfall ab. Begründen Sie jede Ableitung in einem Satz. | ca. 45 min | Drei Anwendungsfälle mit Begründung |
+| c | Beschreiben Sie jeden Anwendungsfall in Plannerly als Steckbrief mit Zweck, Leistungsphase, Beteiligten, Eingangsinformationen und Ergebnis. | ca. 120 min | Drei Steckbriefe |
+| d | Beantworten Sie die E-Mail des Schulträgers. Führen Sie darin die Begriffe 5D und 6D auf Anwendungsfälle zurück. | ca. 45 min | Antwort-E-Mail mit höchstens 150 Wörtern |
+| e | Exportieren Sie die Ergebnisse aus Plannerly als PDF. Geben Sie die Datei in Dalux im Ordner 07_ABGABE mit dem Status Geteilt ab. | ca. 30 min | Abgegebene Datei mit korrektem Namen und Status |
 
 Die Projektaufgabe setzt in den Meilensteinen 4 bis 6 die Anwendungsfälle Koordination mit Kollisionsprüfung, Kostenermittlung aus dem Modell und Übergabe von Betriebsdaten um. Weichen Ihre Anwendungsfälle davon ab, ergänzen Sie in Teil c die fehlenden Anwendungsfälle als weitere Steckbriefe.
 

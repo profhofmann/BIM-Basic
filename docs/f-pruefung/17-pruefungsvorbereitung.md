@@ -4,7 +4,7 @@ teil: F
 teil_titel: Prüfung
 seite: 17
 ue: 2
-foundation: {termin: 3, praesenz: 60, selbststudium: 180, hinweis: "Probeprüfung 40 min und Besprechung 20 min"}
+foundation: {termin: 3, praesenz: 60, selbststudium: 180, hinweis: "Probeprüfung ca. 40 min und Besprechung ca. 20 min"}
 einleitung: >-
   Diese Einheit bereitet Sie auf die Foundation-Prüfung von buildingSMART vor.
   Sie lernen Ablauf und Fragenformat kennen, bearbeiten eine Probeprüfung zu
@@ -301,17 +301,17 @@ quellen:
 ??? punkt "Lesen Sie jede Frage zweimal und achten Sie auf Verneinungen."
     Viele Fragen enthalten Formulierungen wie „Welche Aussage trifft nicht zu?“. Streichen Sie zuerst die Antworten, die sicher falsch sind. Bleiben zwei Antworten übrig, wählen Sie die Antwort, die dem Wortlaut der Norm am nächsten kommt. Begriffe wie PIM, AIM, AIA und BAP verwenden die Prüfungsfragen in der Bedeutung des LOF.
 
-## Übung 17: Probeprüfung {.uebung data-zeit="15" data-art="Übung" data-dauer="50 min, Einzelarbeit, ohne Unterlagen"}
+## Übung 17: Probeprüfung {.uebung data-zeit="15" data-art="Übung" data-dauer="ca. 50 min, Einzelarbeit, ohne Unterlagen"}
 
 ??? punkt "Material: Probeprüfung und Auswertungsbogen"
     - Probeprüfung mit 20 Fragen im Quiz dieser Seite: vier Fragen zu den Modulen 1 bis 3, fünf Fragen zu Modul 4, drei Fragen zu Modul 5
     - Auswertungsbogen `assets/uebung-17-auswertung.xlsx`
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Beantworten Sie die 20 Fragen der Probeprüfung ohne Unterlagen. Notieren Sie vor der Rückmeldung zu jeder Frage, wie sicher Sie sind (sicher, unsicher). | 40 min | 20 Antworten mit Sicherheitsangabe |
-| b | Ermitteln Sie Ihre Punktzahl je Modul. Tragen Sie die Werte in den Auswertungsbogen ein. | 5 min | Fünf Punktzahlen und eine Gesamtpunktzahl |
-| c | Nennen Sie für jedes Modul mit weniger als 70 % richtigen Antworten die Seiten des Kurses, die Sie wiederholen. | 5 min | Liste der Module mit zugehörigen Seiten |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Beantworten Sie die 20 Fragen der Probeprüfung ohne Unterlagen. Notieren Sie vor der Rückmeldung zu jeder Frage, wie sicher Sie sind (sicher, unsicher). | 20 Antworten mit Sicherheitsangabe |
+| b | Ermitteln Sie Ihre Punktzahl je Modul. Tragen Sie die Werte in den Auswertungsbogen ein. | Fünf Punktzahlen und eine Gesamtpunktzahl |
+| c | Nennen Sie für jedes Modul mit weniger als 70 % richtigen Antworten die Seiten des Kurses, die Sie wiederholen. | Liste der Module mit zugehörigen Seiten |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Lösungsschlüssel. Die richtige Antwort ist in jeder Frage die erste Antwort im Front Matter. Die Website mischt die Reihenfolge bei der Anzeige <span class="pruefen">zu prüfen</span>, Funktion der Vorlage.

@@ -181,7 +181,7 @@ quellen:
 ??? punkt "Der Masterplan BIM des Bundes verwendet eigene Stufen, die nicht mit den Stufen der ISO 19650-1 übereinstimmen."
     Der Stufenplan von 2015 und der Masterplan BIM für Bundesbauten beschreiben, ab wann und in welchem Umfang der Bund BIM fordert. Diese Stufen beziehen sich auf die Einführung bei öffentlichen Auftraggebern. Seite 13 behandelt den Masterplan <span class="pruefen">zu prüfen: aktuelle Stufenbezeichnung im Masterplan</span>.
 
-## Übung 04: Fragen den Regelwerken zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="25 min, Partnerarbeit"}
+## Übung 04: Fragen den Regelwerken zuordnen {.uebung data-zeit="50" data-art="Übung" data-dauer="ca. 25 min, Partnerarbeit"}
 
 Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
 
@@ -197,12 +197,12 @@ Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
     | 5 | Welche Kapitel muss unser BIM-Abwicklungsplan enthalten? |
     | 6 | Wie wird beschrieben, welche Merkmale eine Tür in Leistungsphase 5 tragen muss? |
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Ordnen Sie jeder Frage das Regelwerk und den Teil oder das Blatt zu, das die Frage beantwortet. | 12 min | Sechs Zuordnungen mit Teil oder Blatt |
-| b | Begründen Sie die Zuordnung zu Frage 3 und Frage 4 in je einem Satz. | 5 min | Zwei Begründungssätze |
-| c | Ordnen Sie die Arbeitsweise des Büros einer Reifegradstufe nach ISO 19650-1 zu. Das Büro modelliert in Revit und verschickt Pläne als PDF per E-Mail. | 5 min | Eine Stufe mit Begründung |
-| d | Formulieren Sie den Verweis auf ISO 19650 so, dass er im Vertrag eindeutig ist. | 3 min | Ein Satz mit Teil und Ausgabestand |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Ordnen Sie jeder Frage das Regelwerk und den Teil oder das Blatt zu, das die Frage beantwortet. | Sechs Zuordnungen mit Teil oder Blatt |
+| b | Begründen Sie die Zuordnung zu Frage 3 und Frage 4 in je einem Satz. | Zwei Begründungssätze |
+| c | Ordnen Sie die Arbeitsweise des Büros einer Reifegradstufe nach ISO 19650-1 zu. Das Büro modelliert in Revit und verschickt Pläne als PDF per E-Mail. | Eine Stufe mit Begründung |
+| d | Formulieren Sie den Verweis auf ISO 19650 so, dass er im Vertrag eindeutig ist. | Ein Satz mit Teil und Ausgabestand |
 
 ??? punkt loesung "Musterlösung"
     **Teil a**

@@ -184,7 +184,7 @@ quellen:
 ??? punkt "Der Fehler entsteht, wenn der BAP den Nullpunkt offenlässt."
     Steht im BAP „Nullpunkt wird mit dem Auftraggeber abgestimmt“, exportiert jede Fachplanung nach eigener Annahme. Der Lagefehler ist damit eine Folge des Bruchs zwischen AIA und BAP von Seite 07.
 
-## Übung 08: Statusablauf in Dalux anwenden {.uebung data-zeit="80" data-art="Übung" data-dauer="45 min, Partnerarbeit am Rechner in Dalux"}
+## Übung 08: Statusablauf in Dalux anwenden {.uebung data-zeit="80" data-art="Übung" data-dauer="ca. 45 min, Partnerarbeit am Rechner in Dalux"}
 
 Die Übung prüft die Lernziele 3.3, 3.4 und 5.5.
 
@@ -204,13 +204,13 @@ Die Übung prüft die Lernziele 3.3, 3.4 und 5.5.
 
     Ohne Zugang zu Dalux bearbeiten Sie die Teile a bis c auf Papier und Teil d anhand eines bereitgestellten Bildschirmfotos.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Richten Sie in Dalux die Statuswerte In Bearbeitung, Geteilt, Veröffentlicht und Archiviert ein. Legen Sie eine Benutzergruppe Tragwerksplanung mit Leserecht auf geteilte Dateien an. | 10 min | Bildschirmfoto Status-Setup und Gruppe |
-| b | Ordnen Sie jeder der sechs Dateien den zutreffenden Status zu. Begründen Sie jede Zuordnung in einem Satz. | 10 min | Statustabelle mit sechs Zeilen |
-| c | Setzen Sie für Datei 1 den Status Geteilt und geben Sie die Datei über „Mehr“ für geteilte Dateien frei. | 5 min | Datei 1 im Bereich Shared files |
-| d | Öffnen Sie die Dateien 1 und 3 gemeinsam im Dalux-Viewer. Beschreiben Sie den Befund und formulieren Sie ihn als Meldung an die TGA-Planung mit Soll, Ist und Frist. | 12 min | Befund in einem Satz und eine Meldung |
-| e | Legen Sie für Datei 6 ein Zugriffsrecht fest. Begründen Sie die Festlegung mit ISO 19650-5. | 8 min | Rechtefestlegung mit Begründung |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Richten Sie in Dalux die Statuswerte In Bearbeitung, Geteilt, Veröffentlicht und Archiviert ein. Legen Sie eine Benutzergruppe Tragwerksplanung mit Leserecht auf geteilte Dateien an. | Bildschirmfoto Status-Setup und Gruppe |
+| b | Ordnen Sie jeder der sechs Dateien den zutreffenden Status zu. Begründen Sie jede Zuordnung in einem Satz. | Statustabelle mit sechs Zeilen |
+| c | Setzen Sie für Datei 1 den Status Geteilt und geben Sie die Datei über „Mehr“ für geteilte Dateien frei. | Datei 1 im Bereich Shared files |
+| d | Öffnen Sie die Dateien 1 und 3 gemeinsam im Dalux-Viewer. Beschreiben Sie den Befund und formulieren Sie ihn als Meldung an die TGA-Planung mit Soll, Ist und Frist. | Befund in einem Satz und eine Meldung |
+| e | Legen Sie für Datei 6 ein Zugriffsrecht fest. Begründen Sie die Festlegung mit ISO 19650-5. | Rechtefestlegung mit Begründung |
 
 ??? punkt loesung "Musterlösung"
     **Teil a**

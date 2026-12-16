@@ -251,15 +251,15 @@ quellen:
     - BGF des Übungsmodells: 640 m² (<span class="pruefen">zu prüfen</span>, aus Übungsmodell zu übernehmen)
     - Referenzwert KG 300: wird von der Lehrperson vorgegeben
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Prüfen Sie das Übungsmodell in Solibri mit dem bereitgestellten Regelsatz. Dokumentieren Sie die gefundenen Mängel mit Bauteil-ID und Auswirkung auf die Kostenermittlung. | 30 min | Mängelliste mit mindestens drei Einträgen |
-| b | Ermitteln Sie in Solibri die Anzahl der Bauteile je IFC-Klasse für IfcWall, IfcSlab, IfcRoof, IfcWindow und IfcDoor. | 15 min | Tabelle mit fünf Zahlen |
-| c | Importieren Sie das Übungsmodell in NOVA AVA. Vergleichen Sie die Anzahl der importierten Bauteile je Klasse mit Teil b. | 25 min | Importprotokoll als Tabelle mit Soll, Ist und Differenz |
-| d | Ordnen Sie den Bauteilen der Kostengruppen 330 bis 360 Kostenelemente aus dem Katalog zu. Berücksichtigen Sie die Mängel aus Teil a. | 60 min | Zuordnung in NOVA AVA, alle Bauteile der KG 330 bis 360 zugeordnet |
-| e | Erzeugen Sie eine Kostenschätzung bis zur zweiten Ebene der DIN 276. Ergänzen Sie KG 390 als Pauschale von 8 % der KG 330 bis 360. Exportieren Sie das Ergebnis als PDF. | 25 min | Kostenschätzung als PDF |
-| f | Berechnen Sie den Kostenkennwert der KG 300 in €/m² BGF. Beurteilen Sie das Ergebnis im Vergleich zum Referenzwert. | 15 min | Ein Kennwert und eine begründete Plausibilitätsaussage in drei bis vier Sätzen |
-| g | Nennen Sie zwei Kostenanteile, die Sie nicht aus dem Modell ableiten konnten, und geben Sie an, wie Sie sie berücksichtigt haben. | 10 min | Zwei Kostenanteile mit Vorgehen |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Prüfen Sie das Übungsmodell in Solibri mit dem bereitgestellten Regelsatz. Dokumentieren Sie die gefundenen Mängel mit Bauteil-ID und Auswirkung auf die Kostenermittlung. | Mängelliste mit mindestens drei Einträgen |
+| b | Ermitteln Sie in Solibri die Anzahl der Bauteile je IFC-Klasse für IfcWall, IfcSlab, IfcRoof, IfcWindow und IfcDoor. | Tabelle mit fünf Zahlen |
+| c | Importieren Sie das Übungsmodell in NOVA AVA. Vergleichen Sie die Anzahl der importierten Bauteile je Klasse mit Teil b. | Importprotokoll als Tabelle mit Soll, Ist und Differenz |
+| d | Ordnen Sie den Bauteilen der Kostengruppen 330 bis 360 Kostenelemente aus dem Katalog zu. Berücksichtigen Sie die Mängel aus Teil a. | Zuordnung in NOVA AVA, alle Bauteile der KG 330 bis 360 zugeordnet |
+| e | Erzeugen Sie eine Kostenschätzung bis zur zweiten Ebene der DIN 276. Ergänzen Sie KG 390 als Pauschale von 8 % der KG 330 bis 360. Exportieren Sie das Ergebnis als PDF. | Kostenschätzung als PDF |
+| f | Berechnen Sie den Kostenkennwert der KG 300 in €/m² BGF. Beurteilen Sie das Ergebnis im Vergleich zum Referenzwert. | Ein Kennwert und eine begründete Plausibilitätsaussage in drei bis vier Sätzen |
+| g | Nennen Sie zwei Kostenanteile, die Sie nicht aus dem Modell ableiten konnten, und geben Sie an, wie Sie sie berücksichtigt haben. | Zwei Kostenanteile mit Vorgehen |
 
 ??? punkt loesung "Musterlösung"
     Die Musterlösung beruht auf dem Übungsmodell. Alle Zahlenwerte sind nach dem Testlauf mit dem endgültigen Modell zu bestätigen <span class="pruefen">zu prüfen</span>.

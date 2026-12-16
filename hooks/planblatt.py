@@ -58,7 +58,8 @@ def _punkte(inhalt):
 
 
 def _zeit(wert):
-    return f"{wert}′" if wert != "" else ""
+    # Keine Startminuten auf der Seite (Vorgabe: keine minutengenauen Zeitangaben).
+    return ""
 
 
 def _abschnitte(inhalt):
@@ -76,7 +77,7 @@ def _abschnitte(inhalt):
         zeit = attribute.get("data-zeit", "")
         art = attribute.get("data-art", "")
         dauer = attribute.get("data-dauer", "")
-        rand = f'<span class="zeitmarke">{_zeit(zeit)}</span>' if zeit != "" else ""
+        rand = ""
         if art:
             rand += f'<span class="randtext">{art}</span>'
         if dauer:

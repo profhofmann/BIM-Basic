@@ -4,7 +4,7 @@ teil: B
 teil_titel: "Ziele, Anwendungsfälle und Informationsmanagement"
 seite: 9
 ue: 3
-foundation: {termin: 2, praesenz: 65, selbststudium: 35, hinweis: "Übung 09 auf 45 min gekürzt"}
+foundation: {termin: 2, praesenz: 65, selbststudium: 35, hinweis: "Übung 09 auf ca. 45 min gekürzt"}
 einleitung: >-
   Ein Bauteil braucht im Vorentwurf andere Informationen als in der Ausführungsplanung.
   Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Zweck, Meilenstein und Beteiligtem festlegen.
@@ -141,7 +141,7 @@ quellen:
 
     **Abhilfe.** Der BAP ergänzt jede LOD-Angabe der AIA um eine LOIN-Tabelle je Anwendungsfall. Ein Testimport in NOVA AVA vor dem Meilenstein zeigt fehlende Merkmale rechtzeitig.
 
-## Übung 09: LoG bestimmen und LOIN festlegen {.uebung data-zeit="75" data-art="Übung" data-dauer="50 min, Einzelarbeit"}
+## Übung 09: LoG bestimmen und LOIN festlegen {.uebung data-zeit="75" data-art="Übung" data-dauer="ca. 50 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly oder eine Tabellenkalkulation.
 
@@ -157,12 +157,12 @@ Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly od
 
     <span class="pruefen">Die Übung aus Deck 050 nutzt Abbildungen. Abbildungen aus Deck 050 können die Beschreibungen ergänzen.</span>
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Bestimmen Sie für die acht Bauteilbeschreibungen den LoG-Reifegrad nach BIMForum. | 15 min | Acht Zuordnungen mit Stufe |
-| b | Begründen Sie bei Bauteil 7, warum die Stufe nicht höher liegt. | 5 min | Ein Satz mit dem fehlenden Inhalt |
-| c | Legen Sie in Plannerly für die Bauteilklasse Innentür eine LOIN-Anforderung für den Zweck Brandschutznachweis zum Meilenstein „Ende Leistungsphase 4“ an. | 25 min | Ein Eintrag mit Zweck, Meilenstein, Beteiligten, Geometrie und drei Merkmalen |
-| d | Nennen Sie ein Merkmal aus Teil c, das eine LOD-Angabe nicht festlegt. | 5 min | Ein Merkmal mit Begründung |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Bestimmen Sie für die acht Bauteilbeschreibungen den LoG-Reifegrad nach BIMForum. | Acht Zuordnungen mit Stufe |
+| b | Begründen Sie bei Bauteil 7, warum die Stufe nicht höher liegt. | Ein Satz mit dem fehlenden Inhalt |
+| c | Legen Sie in Plannerly für die Bauteilklasse Innentür eine LOIN-Anforderung für den Zweck Brandschutznachweis zum Meilenstein „Ende Leistungsphase 4“ an. | Ein Eintrag mit Zweck, Meilenstein, Beteiligten, Geometrie und drei Merkmalen |
+| d | Nennen Sie ein Merkmal aus Teil c, das eine LOD-Angabe nicht festlegt. | Ein Merkmal mit Begründung |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Die Zuordnung ist eine Einschätzung. Eine Abweichung um eine Stufe ist vertretbar, wenn die Begründung stimmt.

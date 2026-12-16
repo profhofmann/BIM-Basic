@@ -26,13 +26,13 @@ Der Schritt von der AIA zum BAP ist in Projekten eine häufige Fehlerquelle. Sei
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Prüfen Sie die erhaltene AIA Anforderung für Anforderung. Erfassen Sie jede Unklarheit als Rückfrage mit Art des Bruchs, Lösungsvorschlag und Frist. | 120 min | Rückfragenliste mit mindestens fünf Rückfragen |
-| b | Erstellen Sie in Plannerly den BAP mit einer Abgleichtabelle. Die Tabelle ordnet jeder Anforderung der AIA die Festlegung im BAP zu. | 180 min | Abgleichtabelle ohne Anforderung ohne Antwort |
-| c | Ergänzen Sie die RACI-Matrix um die Lieferungen der Meilensteine 4 bis 6. Prüfen Sie jede Zeile auf genau ein A. | 60 min | RACI-Matrix und KPI „Anteil der Zeilen mit genau einem A“ |
-| d | Erstellen Sie den Lieferplan in Plannerly im Modul File Manager. Jede Lieferung nennt Dateiname, verantwortliche Rolle, Termin und Zielstatus. | 60 min | Lieferplan mit allen Lieferungen bis Meilenstein 6 |
-| e | Legen Sie die Modellierungsrichtlinie für Revit fest: Projektbasispunkt und gemeinsame Koordinaten, Prüfwürfel, Geschosse, Einheiten, Merkmale mit Eigenschaftssatz und Einstellungen des IFC-Exports. | 90 min | Modellierungsrichtlinie als Kapitel des BAP |
-| f | Richten Sie Ihr Dalux-Projekt nach dem BAP ein: Ordner, Statuswerte, Benutzergruppen und Zugriffsrechte. | 60 min | Rechtematrix und Bildschirmfoto der Ordnerstruktur im BAP |
-| g | Beantworten Sie als Auftraggeber die Rückfragen der Partnergruppe zu Ihrer AIA. Treffen Sie zu jeder Rückfrage eine Entscheidung. | 60 min | Antwortliste mit einer Entscheidung je Rückfrage |
+| a | Prüfen Sie die erhaltene AIA Anforderung für Anforderung. Erfassen Sie jede Unklarheit als Rückfrage mit Art des Bruchs, Lösungsvorschlag und Frist. | ca. 120 min | Rückfragenliste mit mindestens fünf Rückfragen |
+| b | Erstellen Sie in Plannerly den BAP mit einer Abgleichtabelle. Die Tabelle ordnet jeder Anforderung der AIA die Festlegung im BAP zu. | ca. 180 min | Abgleichtabelle ohne Anforderung ohne Antwort |
+| c | Ergänzen Sie die RACI-Matrix um die Lieferungen der Meilensteine 4 bis 6. Prüfen Sie jede Zeile auf genau ein A. | ca. 60 min | RACI-Matrix und KPI „Anteil der Zeilen mit genau einem A“ |
+| d | Erstellen Sie den Lieferplan in Plannerly im Modul File Manager. Jede Lieferung nennt Dateiname, verantwortliche Rolle, Termin und Zielstatus. | ca. 60 min | Lieferplan mit allen Lieferungen bis Meilenstein 6 |
+| e | Legen Sie die Modellierungsrichtlinie für Revit fest: Projektbasispunkt und gemeinsame Koordinaten, Prüfwürfel, Geschosse, Einheiten, Merkmale mit Eigenschaftssatz und Einstellungen des IFC-Exports. | ca. 90 min | Modellierungsrichtlinie als Kapitel des BAP |
+| f | Richten Sie Ihr Dalux-Projekt nach dem BAP ein: Ordner, Statuswerte, Benutzergruppen und Zugriffsrechte. | ca. 60 min | Rechtematrix und Bildschirmfoto der Ordnerstruktur im BAP |
+| g | Beantworten Sie als Auftraggeber die Rückfragen der Partnergruppe zu Ihrer AIA. Treffen Sie zu jeder Rückfrage eine Entscheidung. | ca. 60 min | Antwortliste mit einer Entscheidung je Rückfrage |
 
 Die Rückfragen und Antworten laufen über die Lehrperson als Vergabestelle. Sie legen die Rückfragenliste im Ordner 07_ABGABE ab. Die Lehrperson legt sie in den Ordner 00_Eingang der Auftraggebergruppe.
 

@@ -36,12 +36,12 @@ Fenster, Treppen und Ausbau sind nicht Teil der Aufgabe.
 
 | Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
 | --- | --- | --- | --- |
-| a | Richten Sie das Revit-Projekt nach der Modellierungsrichtlinie ein: Achsen, Ebenen, Projektbasispunkt auf Achse A/1 und gemeinsame Koordinaten mit den Werten des Projektbasispunkts. | 120 min | Bildschirmfoto mit den Koordinaten des Projektbasispunkts und des Prüfwürfels |
-| b | Modellieren Sie die Bauteile nach der Tabelle „Umfang des Modells“. | 360 min | Revit-Modell mit allen Bauteilen und 16 Räumen |
-| c | Belegen Sie die Merkmale, die Ihr BAP für den Meilenstein LPH 5 festlegt. | 120 min | Merkmale an allen betroffenen Bauteilen |
-| d | Exportieren Sie das Modell als IFC-Datei mit den Einstellungen aus Ihrem BAP. Speichern Sie die Exporteinstellung als benannte Einstellung. | 60 min | IFC-Datei mit Namen nach BAP und gespeicherte Exporteinstellung |
-| e | Prüfen Sie die IFC-Datei selbst, bevor Sie sie teilen. Prüfen Sie Version und MVD in der Kopfzeile, die Geschosse, die Lage des Prüfwürfels gegenüber dem Tragwerksmodell und drei Merkmale als Stichprobe. | 60 min | Eigenprüfprotokoll mit vier Prüfpunkten und Ergebnis je Prüfpunkt |
-| f | Laden Sie die IFC-Datei in Dalux hoch. Setzen Sie Revision und Status nach Ihrem BAP. | 30 min | Informationscontainer in Dalux mit Revision P01 und Status Geteilt |
+| a | Richten Sie das Revit-Projekt nach der Modellierungsrichtlinie ein: Achsen, Ebenen, Projektbasispunkt auf Achse A/1 und gemeinsame Koordinaten mit den Werten des Projektbasispunkts. | ca. 120 min | Bildschirmfoto mit den Koordinaten des Projektbasispunkts und des Prüfwürfels |
+| b | Modellieren Sie die Bauteile nach der Tabelle „Umfang des Modells“. | ca. 360 min | Revit-Modell mit allen Bauteilen und 16 Räumen |
+| c | Belegen Sie die Merkmale, die Ihr BAP für den Meilenstein LPH 5 festlegt. | ca. 120 min | Merkmale an allen betroffenen Bauteilen |
+| d | Exportieren Sie das Modell als IFC-Datei mit den Einstellungen aus Ihrem BAP. Speichern Sie die Exporteinstellung als benannte Einstellung. | ca. 60 min | IFC-Datei mit Namen nach BAP und gespeicherte Exporteinstellung |
+| e | Prüfen Sie die IFC-Datei selbst, bevor Sie sie teilen. Prüfen Sie Version und MVD in der Kopfzeile, die Geschosse, die Lage des Prüfwürfels gegenüber dem Tragwerksmodell und drei Merkmale als Stichprobe. | ca. 60 min | Eigenprüfprotokoll mit vier Prüfpunkten und Ergebnis je Prüfpunkt |
+| f | Laden Sie die IFC-Datei in Dalux hoch. Setzen Sie Revision und Status nach Ihrem BAP. | ca. 30 min | Informationscontainer in Dalux mit Revision P01 und Status Geteilt |
 
 ## Hinweise zu Revit
 

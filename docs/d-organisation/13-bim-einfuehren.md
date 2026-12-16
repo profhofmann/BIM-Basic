@@ -215,7 +215,7 @@ quellen:
     | 4.2 | IFC 4 Reference View je Meilenstein | Exportvorlage „Buero_IFC4_RV“, Testaustausch in KW 12 | BIM-Koordination | offen |
     | 5.1 | Kollisionsprüfung vor jedem Meilenstein | Prüfung mit Solibri, Bericht als BCF in die CDE | BIM-Koordination | erfüllt |
 
-## Übung 13: Einführungsplan und AIA-Abgleich {.uebung data-zeit="85" data-art="Übung" data-dauer="40 min, Gruppen zu zweit"}
+## Übung 13: Einführungsplan und AIA-Abgleich {.uebung data-zeit="85" data-art="Übung" data-dauer="ca. 40 min, Gruppen zu zweit"}
 
 Die Übung prüft die Lernziele 5.3, 5.4 und 3.2. Für Teil c nutzen Sie Plannerly oder eine Tabellenkalkulation.
 
@@ -230,12 +230,12 @@ Die Übung prüft die Lernziele 5.3, 5.4 und 3.2. Für Teil c nutzen Sie Planner
     4. Der Austausch erfolgt ausschließlich über die CDE des Auftraggebers.
     5. Alle Türen tragen das Merkmal FireRating ab Ende Leistungsphase 4.
 
-| Teil | Aufgabe | Zeit | Erwartetes Ergebnis |
-| --- | --- | --- | --- |
-| a | Erstellen Sie für das Büro einen Einführungsplan mit vier Maßnahmen. Ordnen Sie jeder Maßnahme einen prüfbaren Meilenstein und eine verantwortliche Rolle zu. | 15 min | Tabelle mit vier Zeilen |
-| b | Kennzeichnen Sie für jede der fünf AIA-Anforderungen, ob das Büro sie heute erfüllt. | 10 min | Fünf Einträge „erfüllt“ oder „Lücke“ |
-| c | Legen Sie für zwei Lücken aus Teil b eine Abgleichstabelle für den BAP an. | 10 min | Zwei Zeilen mit Antwort, Rolle und Status |
-| d | Nennen Sie den Nachweis, mit dem das Büro Anforderung 2 in der Bewerbung belegt. | 5 min | Ein Nachweis |
+| Teil | Aufgabe | Erwartetes Ergebnis |
+| --- | --- | --- |
+| a | Erstellen Sie für das Büro einen Einführungsplan mit vier Maßnahmen. Ordnen Sie jeder Maßnahme einen prüfbaren Meilenstein und eine verantwortliche Rolle zu. | Tabelle mit vier Zeilen |
+| b | Kennzeichnen Sie für jede der fünf AIA-Anforderungen, ob das Büro sie heute erfüllt. | Fünf Einträge „erfüllt“ oder „Lücke“ |
+| c | Legen Sie für zwei Lücken aus Teil b eine Abgleichstabelle für den BAP an. | Zwei Zeilen mit Antwort, Rolle und Status |
+| d | Nennen Sie den Nachweis, mit dem das Büro Anforderung 2 in der Bewerbung belegt. | Ein Nachweis |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Eine mögliche Lösung:
