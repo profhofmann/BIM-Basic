@@ -373,3 +373,4 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 
 /* Fließtext trennt auch auf breiten Bildschirmen, damit lange Fachwörter keine Lücken am Zeilenende reißen */
 .blatt p,.blatt li,.blatt td,.blatt dd,.blatt blockquote,.einleitung{hyphens:auto;-webkit-hyphens:auto}
+.blatt td:first-child{hyphens:manual;-webkit-hyphens:manual}
