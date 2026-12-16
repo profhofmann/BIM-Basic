@@ -125,7 +125,28 @@ quellen:
 
     Das Beispiel stammt aus Deck 060.
 
+??? punkt "Die Ziele des Auftraggebers sind die Basis der AIA."
+    BIM 1, Vorlesung 01, Folie 10, beschreibt die Logik der AIA in vier Schritten: Der Auftraggeber verfolgt Ziele. Aus den Zielen entstehen Informationsbedarfe. Die Informationsbedarfe müssen formuliert und strukturiert werden. Daraus entstehen Anforderungen, zum Beispiel AIA und AIR, mit Anwendungsfällen, Prozessen und LOIN.
+
+    Projektziele, die der Auftraggeber formuliert, sind die Basis für viele Prozesse, die sich davon ableiten lassen. BIM 1, Vorlesung 01, Folie 11, nennt Beispiele:
+
+    - Planungsentscheidungen sollen fachübergreifend frühzeitig abgestimmt werden.
+    - Kollisionen und Widersprüche zwischen Fachplanungen sollen früh erkannt werden.
+    - Informationen sollen in der Ausführung ohne Medienbrüche weiterverwendet werden.
+    - Relevante Informationen für den späteren Betrieb sollen bereits im Projekt strukturiert vorbereitet werden.
+    - Der Freigabe- und Prüfstand von Informationen soll jederzeit nachvollziehbar sein.
+    - Mengen und Bauteilinformationen sollen verlässlich ausgewertet werden können.
+
 ??? punkt "Ein BIM-Ziel ist ein nachprüfbarer Sollzustand."
+    BIM-Ziele müssen konkret, überprüfbar und messbar formuliert sein. Erst dadurch lässt sich später bewerten, ob der Einsatz der BIM-Methode den gewünschten Nutzen gebracht hat. Ein BIM-Ziel beschreibt daher nicht nur eine allgemeine Absicht, sondern einen nachweisbaren Soll-Zustand (BIM 1, Vorlesung 03, Folie 5, und Deck 140, Folie 7). Beispiele für messbare BIM-Ziele nach diesen Folien:
+
+    - Kollisionen zwischen Architektur, Tragwerk und TGA sollen vor Beginn der Ausführung systematisch erkannt und dokumentiert werden.
+    - Mengen für definierte Bauteile sollen modellbasiert und nachvollziehbar ermittelt werden.
+    - Planungsstände sollen zu festgelegten Terminen koordiniert und qualitätsgesichert bereitgestellt werden.
+    - Betreiberrelevante Informationen sollen zur Übergabe vollständig, strukturiert und eindeutig zugeordnet vorliegen.
+
+    Merke: BIM-Ziele beschreiben den nachweisbaren Nutzen, der durch die BIM-Methode im Projekt erreicht werden soll. Damit aus diesen Zielen konkrete Anforderungen an Prozesse, Modelle und Informationen entstehen, müssen sie in BIM-Anwendungsfälle übersetzt werden. Erst diese Anwendungsfälle legen fest, wie das Ziel erreicht werden soll und welche Informationen dafür erforderlich sind.
+
     Ein BIM-Ziel beschreibt den Nutzen, den das Projekt erreichen will. Ein Anwendungsfall beschreibt, wie das Projekt diesen Nutzen erreicht. „Kollisionen vor der Ausführung erkennen“ ist ein Ziel. „Kollisionsprüfung der Fachmodelle“ ist der zugehörige Anwendungsfall.
 
 ??? punkt "Ein KPI macht ein Ziel messbar und nennt Messwert, Zielwert, Messzeitpunkt und Datenquelle."
@@ -134,7 +155,12 @@ quellen:
     | Kollisionen vor der Ausführung lösen | Bis zum Ende der Ausführungsplanung sind 100 % der kritischen Kollisionen zwischen ARC, TWP und TGA erfasst und zugewiesen. Mindestens 90 % sind vor der Freigabe geschlossen. Messung je Koordinationsstand, Datenquelle Koordinationsmodell und BCF-Themen in der CDE. |
     | Mengen aus dem Modell | 100 % der ausschreibungsrelevanten Mengen der Bauteilliste in den AIA stammen aus dem Modell. Die Abweichung zur prüffähigen Sollmenge beträgt höchstens 3 %. Messung vor der Ausschreibung. |
 
-    Beide KPI stammen aus Deck 140. Die Zielwerte sind Beispiele und werden im Projekt vereinbart.
+    | Termintreue der Informationslieferung | Mindestens 95 % der vertraglich vereinbarten Informationslieferungen werden zu den im Master-Informationsbereitstellungsplan festgelegten Terminen vollständig und im geforderten Freigabestatus bereitgestellt. Verspätete Lieferungen dürfen je Liefertermin höchstens 5 % aller fälligen Container betreffen. Messgröße: termingerecht gelieferte Informationscontainer im Verhältnis zu allen fälligen Containern. Messung je Data Drop und je Meilenstein, Datenquelle MIDP und TIDP sowie die Statuslogik der CDE. |
+    | Übergabe an den Betrieb | Zur Übergabe liegen für 100 % der in den AIR definierten betriebsrelevanten Assets die geforderten Identifikations-, Standort- und Wartungsinformationen vollständig, eindeutig zugeordnet und im vereinbarten Datenformat vor. Der Anteil der bei der Übernahmeprüfung beanstandeten Datensätze beträgt höchstens 2 %. Messung bei Übergabe und Annahmeprüfung, Datenquelle AIM oder Übergabemodell und die Prüfroutine des Betreibers. |
+
+    Die vier KPI stammen aus BIM 1, Vorlesung 03, Folien 6 und 7, die ersten beiden auch aus Deck 140, Folie 8. Die Zielwerte sind Beispiele und werden im Projekt vereinbart. Die Termintreue passt zu ISO 19650-2, die Meilensteine der Informationsbereitstellung, Informationspläne und die Bereitstellung von Informationsmodellen als Teil des Informationsmanagementprozesses beschreibt. Die Übergabe an den Betrieb passt zu ISO 19650-3, die AIR, AIM, Pflegeprozesse des AIM und die Annahme von Informationsmodellen für die Betriebsphase verankert.
+
+    Ein BIM-Ziel ist erst dann belastbar, wenn Messgröße, Zielwert, Messzeitpunkt und Datenbasis eindeutig benannt sind (Notiz zu BIM 1, Vorlesung 03, Folie 7). Das BIMcert-Handbuch nennt für die Projektinitiierung ausdrücklich das Abstimmen von Leistungsindikatoren.
 
 ??? punkt "Ein KPI ohne Datenquelle lässt sich nicht messen."
     Der KPI „90 % der Kollisionen geschlossen“ setzt voraus, dass Kollisionen als BCF-Themen mit Status erfasst werden. Werden Kollisionen per E-Mail gemeldet, fehlt die Datenquelle. Die Wahl des KPI bestimmt damit auch, wie das Projekt kommuniziert.
@@ -142,7 +168,18 @@ quellen:
 ## 2 Anwendungsfälle und ihre Kataloge {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "VDI 2552 Blatt 2 beschreibt eine BIM-Anwendung als spezifischen Prozess, der mit der BIM-Methode BIM-Ziele erreicht."
-    Eine solche BIM-Anwendung heißt in AIA und BAP meist Anwendungsfall. Anwendungsfälle werden vertraglich vereinbart und in den AIA festgehalten. Für jeden Anwendungsfall legen AIA und BAP Ziel, Verantwortlichkeiten und Übergabezeitpunkte fest <span class="pruefen">Wortlaut VDI 2552 Blatt 2 zu prüfen</span>.
+    Deck 140, Folie 5: Gemäß der Definition der VDI-Richtlinie 2552 Blatt 2 (2021) besteht eine BIM-Anwendung aus der Durchführung eines spezifischen Prozesses bzw. eines Arbeitsschrittes unter Verwendung der BIM-Methode zur Erreichung der zuvor definierten BIM-Ziele. Der Umfang der Anwendungsfälle ist zuvor unter den Planungsbeteiligten abzustimmen und vertraglich zu vereinbaren. Festgehalten werden die Anwendungsfälle in den AIA.
+
+    Eine solche BIM-Anwendung heißt in AIA und BAP meist Anwendungsfall. Für jeden Anwendungsfall sind in den AIA und in einem spezifischen BAP die Ziele, Verantwortlichkeiten, Datenübergabezeitpunkte sowie weitere Spezifikationen zu fixieren (Deck 140, Folie 6). <span class="pruefen">Wortlaut VDI 2552 Blatt 2 am Richtlinientext zu prüfen</span>
+
+??? punkt "Anwendungsfälle sind die Brücke zwischen Zieldefinition und Datenanforderung."
+    Deck 140, Folie 9, ordnet die Anwendungsfälle in die Kette des Informationsmanagements ein: AIA, BIM-Ziele, BIM-Anwendungsfälle, Prozess, Informationsaustauschanforderungen, technische Spezifikation (MVD). Die Folie zieht drei Schlüsse:
+
+    - Anwendungsfälle sind die Brücke zwischen Zieldefinition und Datenanforderung.
+    - Ohne Anwendungsfälle bleiben Auftraggeber-Informationsanforderungen (AIA) zu abstrakt.
+    - Ohne AIA bleiben Anwendungsfälle oft unverbindlich.
+
+    Eine MVD (Model View Definition) ist eine technische Teilmenge von IFC für einen bestimmten Austauschzweck. Seite 11 behandelt MVD und IFC.
 
 ??? punkt "Anwendungsfälle sind aus der Projektpraxis entstanden und wurden zunächst uneinheitlich beschrieben."
     Projekte haben ähnliche Anwendungsfälle wie Koordination, Mengenermittlung oder Übergabe an den Betrieb unter verschiedenen Namen und mit verschiedenem Inhalt beschrieben. Daraus entstanden Probleme bei Begriffen, bei der Abgrenzung von Leistungen, bei den Informationsanforderungen und bei der Vergleichbarkeit. Aus diesem Bedarf entstanden Kataloge, die Anwendungsfälle einheitlich benennen und beschreiben (BIM 1, Vorlesung 03, Folie 9).
@@ -215,6 +252,18 @@ quellen:
     | Benötigte Informationen | Fachmodelle ARC, TWP, TGA als IFC mit gemeinsamem Nullpunkt |
     | Ergebnis | Prüfbericht und BCF-Themen mit Verantwortlichen |
 
+??? punkt "Ein Anwendungsfall wie die Kollisionsprüfung hat Ziel, Beteiligte, Voraussetzungen und Ergebnis."
+    BIM 1, Vorlesung 03, Folie 14, und Deck 140, Folie 16, zeigen eine beispielhafte Struktur für die Kollisionsprüfung als regelmäßige Konsolidierung von Fachmodellen.
+
+    | Element | Inhalt nach der Folie |
+    | --- | --- |
+    | Ziel | Konflikte frühzeitig erkennen, Qualität erhöhen, Kosten- und Terminrisiken senken |
+    | Beteiligte Fachmodelle | Architektur, Tragwerk, TGA |
+    | Erforderlich | definierte Zuständigkeiten, Prüfzeitpunkte, abgestimmte Modellgrundlagen, Ressourcen wie CDE und BCF |
+    | Ergebnis | Koordination, Qualitätsberichte, dokumentierte Konfliktbearbeitung |
+
+    Ein BIM-Anwendungsfall ist mehr als ein Schlagwort. Er ist eine zielbezogene, strukturierte Beschreibung der BIM-Nutzung und umfasst Prozess, Rollen, Informationsaustausch, Zeitpunkte, Ressourcen und Ergebnisse. Internationale Grundlage ist ISO 29481 (IDM), deutsche Konkretisierung ist VDI 2552. Die Harmonisierung erfolgt heute vor allem durch das UCM von buildingSMART (BIM 1, Vorlesung 03, Folie 16).
+
 ??? punkt "Typische Anwendungsfälle lassen sich den Leistungsphasen zuordnen."
     | Leistungsphase | Anwendungsfälle |
     | --- | --- |
@@ -240,7 +289,99 @@ quellen:
     Beide Anwendungsfälle sind etabliert und lassen sich mit den Werkzeugen der Übungen vollständig durchführen. Die Zuordnung zu den Nummern ist eine eigene Ableitung. Die harmonisierte Liste beschreibt in 060 die Abnahme der Planungsleistung. 170 Abnahme- und Mängelmanagement betrifft dagegen die Abnahme der Bauleistung.
 
 ??? punkt "Die Zahl der Anwendungsfälle und der Kreis der Beteiligten bestimmen den Umfang der BIM-Anwendung."
-    Little BIM bezeichnet BIM innerhalb einer Disziplin, zum Beispiel ein Architekturbüro, das aus dem eigenen Modell Pläne ableitet. Big BIM bezeichnet BIM über Disziplinen und Phasen hinweg, zum Beispiel eine gemeinsame Kollisionsprüfung aller Fachplanungen. Für den Einstieg empfiehlt Deck 060, mit wenigen Anwendungsfällen zu beginnen, die einen klaren Nutzen zeigen.
+    Little BIM bezeichnet BIM innerhalb einer Disziplin, zum Beispiel ein Architekturbüro, das aus dem eigenen Modell Pläne ableitet. Big BIM bezeichnet BIM über Disziplinen und Phasen hinweg, zum Beispiel eine gemeinsame Kollisionsprüfung aller Fachplanungen. So definiert es Deck 020, Folie 27: Bei little BIM werden BIM-Softwareprodukte als Insellösung zum Lösen einer spezifischen Aufgabe eingesetzt. BIG BIM ist die durchgängige Nutzung von digitalen Gebäudemodellen über verschiedene Disziplinen und Lebenszyklusphasen.
+
+    Deck 140, Folie 6, setzt einen anderen Schwerpunkt: Der Umfang beziehungsweise die Anzahl der verwendeten Anwendungsfälle definiert, ob es sich um „Little BIM“ oder „Big BIM“ handelt. Wer nur wenige Anwendungsfälle nutzt, arbeitet danach mit Little BIM (Deck 050, Folie 3, Wiederholungsfrage). Beide Sichtweisen hängen zusammen: Ein Projekt mit wenigen Anwendungsfällen beschränkt sich meist auch auf wenige Disziplinen und Phasen. Für den Einstieg empfiehlt Deck 060, mit wenigen Anwendungsfällen zu beginnen, die einen klaren Nutzen zeigen.
+
+## 2a Vom Anwendungsfall zum Prozess {data-zeit="65" data-art="Inhalt"}
+
+??? punkt "Ein Anwendungsfall braucht einen Prozess. Erst der Prozess macht ihn prüfbar."
+    BIM 1, Vorlesung 07, Folie 6, wiederholt den roten Faden: Keine Anforderung ohne Ziel, kein Modell ohne Zweck. Die Kette lautet AIA (der Auftraggeber beschreibt den Bedarf), BIM-Ziel (der Nutzen wird messbar), Anwendungsfall (konkrete BIM-Nutzung), Prozess (wer macht was wann), Informationslieferung (Modell, Bericht, Tabelle) und Prüfung oder Freigabe (Akzeptanz oder Rücklauf).
+
+    Ein Anwendungsfall beschreibt, wofür BIM genutzt wird. Erst der Prozess beschreibt, wie der Nutzen entsteht (BIM 1, Vorlesung 07, Folie 23). Kollisionsprüfung, Mengenermittlung oder Betriebsübergabe werden erst prüfbar, wenn Ablauf, Input, Output und Verantwortlichkeiten definiert sind (BIM 1, Vorlesung 07, Folie 4). Der Schritt vom Anwendungsfall zum Prozess hat vier Teile: Anwendungsfall lesen, Prozess sichtbar machen, Informationslieferungen festlegen und Prüfbarkeit herstellen (BIM 1, Vorlesung 07, Folie 5).
+
+??? punkt "BIM-Prozess = Rollen + Schritte + Übergaben + Entscheidungen + Ergebnis + Prüfkriterium."
+    BIM 1, Vorlesung 07, Folie 7, nennt die Bestandteile eines Prozesses.
+
+    | Bestandteil | Frage |
+    | --- | --- |
+    | Rollen | Wer ist beteiligt? BIM-Autor, Fachkoordination, Gesamtkoordination, BIM-Management, Auftraggeber oder Betreiber. |
+    | Aktivitäten | Welche Arbeitsschritte werden durchgeführt? Modell erstellen, prüfen, hochladen, koordinieren, Issue erzeugen, nachbessern. |
+    | Übergaben | Wann wechselt Verantwortung? Ein Data Drop ist nicht nur eine Dateiablage, sondern ein definierter Übergabepunkt. |
+    | Entscheidungen | Wann wird akzeptiert, abgelehnt oder nachgearbeitet? Ohne Entscheidungspunkt bleibt Qualität subjektiv. |
+    | Ergebnis | Am Ende muss ein verwertbares Ergebnis stehen: freigegebenes Modell, BCF-Bericht, Kostentabelle oder Übergabedatensatz. |
+
+??? punkt "Ein Prozessdiagramm zeigt, wer wann was tut, und nicht, wie es im Werkzeug umgesetzt wird."
+    BIM 1, Vorlesung 07, Folie 8:
+
+    | Was es zeigt | Was es nicht zeigt | Wofür man es nutzt |
+    | --- | --- | --- |
+    | Aktivitäten und ihre Reihenfolge | konkrete Dauer einzelner Aktivitäten | Verantwortlichkeiten transparent machen |
+    | Rollen und Verantwortlichkeiten | Software- oder Modellieranweisungen | Schwachstellen und Lücken im Ablauf finden |
+    | Entscheidungen und ihre Konsequenzen | Inhalte der Information selbst | wiederholbare Abläufe dokumentieren |
+    | Ein- und Ausgaben (Input und Output) | geometrische oder semantische Modellinhalte | Prüf- und Freigabepunkte sichtbar machen |
+    | Auslöser am Anfang und Ergebnis am Ende | Personen mit Namen statt Rollen | AIA und BAP prozessual fundieren |
+
+    Ein einfaches Flussdiagramm zeigt den Ablauf, aber nicht die Verantwortung. Ein Swimlane-Diagramm ordnet jeder Rolle eine Bahn (Lane) zu und zeigt Ablauf und Verantwortung. Jeder Lane-Wechsel ist eine Übergabe. Jede Übergabe braucht ein Format, einen Termin und eine Bestätigung (BIM 1, Vorlesung 07, Folie 9).
+
+??? punkt "Für BIM-Prozesse genügen sechs Grundsymbole der BPMN."
+    BPMN (Business Process Model and Notation) ist die Notation, mit der Swimlane-Diagramme gezeichnet werden. BIM 1, Vorlesung 07, Folie 10, verwendet eine reduzierte Notation:
+
+    | Symbol | Bedeutung | Beispiel |
+    | --- | --- | --- |
+    | Startereignis | Beginn eines Prozesses | Meilenstein erreicht, Wechsel der Leistungsphase |
+    | Aktivität | Tätigkeit, die ausgeführt wird | Fachmodell exportieren, Kollision prüfen |
+    | Gateway (Entscheidung) | Verzweigung im Ablauf | Kollisionsfrei? Ja oder Nein |
+    | Endereignis | Abschluss eines Prozesses | Modell freigegeben, Lieferung archiviert |
+    | Sequenzfluss | Reihenfolge der Aktivitäten | verbindet Schritte innerhalb eines Pools |
+    | Datenobjekt | Information, die fließt oder entsteht | Fachmodell, BCF-Bericht, LOIN-Tabelle |
+
+    Die vollständige Spezifikation enthält weitere Symbole, die für Beschreibungen von Anwendungsfällen meist nicht benötigt werden.
+
+??? punkt "Beispiel Fachkoordination: acht Schritte über vier Rollen."
+    BIM 1, Vorlesung 07, Folien 11 und 12, zerlegt den Anwendungsfall Fachkoordination in acht Schritte und ordnet sie Rollen zu.
+
+    | Schritt | Tätigkeit | Rolle |
+    | --- | --- | --- |
+    | 1 | Fachmodell erstellen | BIM-Autor |
+    | 2 | Fachmodell intern prüfen | BIM-Fachkoordinator |
+    | 3 | Upload in die CDE mit Status „geteilt“ | BIM-Fachkoordinator |
+    | 4 | Koordinationsmodell bilden | BIM-Gesamtkoordinator |
+    | 5 | Kollisionen prüfen | BIM-Gesamtkoordinator |
+    | 6 | BCF-Issues zuweisen | BIM-Gesamtkoordinator |
+    | 7 | Überarbeiten | BIM-Autor |
+    | 8 | Nachprüfung und Freigabe | BIM-Management |
+
+    Die fachliche Herausforderung liegt nicht im Button „Clash Detection“. Entscheidend ist die Klärung von Modellständen, Verantwortlichkeiten, Toleranzen, Issue-Status und Freigabekriterien. An jedem Wechsel der Rolle muss geregelt sein: Format, Termin, Bestätigung. Erst die Struktur mit Rollen macht den BIM-Prozess prüfbar.
+
+    <span class="pruefen">Zuordnung der Schritte 3 und 8 zu den Rollen nach der Grafik der Folie 12 zu prüfen</span>
+
+??? punkt "Beispiel Mengenermittlung: Die Information muss vor der Auswertung geregelt sein."
+    BIM 1, Vorlesung 07, Folie 13:
+
+    | Element | Festlegung |
+    | --- | --- |
+    | Zweck | Mengen sollen modellbasiert und nachvollziehbar für Kostenstrukturierung oder Ausschreibung verwendet werden. |
+    | Objektbereich | Es wird festgelegt, welche Bauteile überhaupt relevant sind, zum Beispiel Wände, Decken, Stützen, Türen oder technische Anlagen. |
+    | Attribute und Klassifikation | Erforderlich sind zum Beispiel Bauteiltyp, Geschossbezug, Material, Mengenparameter und Kostengruppe nach DIN 276. |
+    | Prüfung | Vor der Auswertung wird geprüft, ob Pflichtattribute vorhanden, gültig und einheitlich benannt sind. |
+    | Akzeptanzkriterium | Beispiel: Mindestens 90 % der mengenrelevanten Modellelemente enthalten eine gültige Kostengruppe nach DIN 276. |
+
+    Die Mengenermittlung ist kein reines Softwarethema. Sie funktioniert nur, wenn vorher geklärt ist, welche Information für welchen Zweck als belastbar gilt.
+
+??? punkt "Sechs typische Fehler lassen Anwendungsfall-Prozesse scheitern."
+    BIM 1, Vorlesung 07, Folie 18:
+
+    | Fehler | Beschreibung |
+    | --- | --- |
+    | Anwendungsfall bleibt Überschrift | „Kollisionsprüfung“ wird genannt, aber Ablauf und Verantwortung fehlen. |
+    | Zu früher Fokus auf Werkzeuge | Die Bedienung von Software ersetzt keine Klärung von Zweck, Input und Prüfkriterium. |
+    | Keine Rollenabgrenzung | BIM-Management, Gesamtkoordination und Fachkoordination werden vermischt. |
+    | LOIN ohne Rückbindung | Attribute werden gefordert, ohne Bezug zu Anwendungsfall und Zeitpunkt. |
+    | Data Drop ohne Entscheidung | Es wird hochgeladen, aber niemand prüft und niemand gibt frei. |
+    | Keine Nacharbeitsschleife | Mängel werden gefunden, aber Korrektur und Nachprüfung sind nicht geregelt. |
+
+    Diese Fehler führen in Projekten zu Mehrarbeit, ungeklärten Zuständigkeiten und Daten, die zwar vorhanden, aber nicht verwendbar sind. Seite 07 behandelt Data Drop, Lieferpläne und RACI, Seite 09 den LOIN.
 
 ## 3 BIM-Dimensionen einordnen {data-zeit="70" data-art="Inhalt"}
 
