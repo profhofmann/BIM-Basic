@@ -139,6 +139,9 @@ quellen:
     | Axonometrie oder Schnittperspektive | zeigt Raumzusammenhang und Konstruktion | abstrakt |
     | Fotorealistisches Rendering | starke Wirkung auf Laien | erzeugt Erwartungen an Details, die noch nicht geplant sind |
     | Echtzeit-Rendering, VR | freie Bewegung im Modell | hoher Anspruch an Modellqualität |
+    | Augmented Reality (AR) | blendet das Modell in das reale Bild ein, zum Beispiel über Tablet oder Datenbrille | genaue Verortung im realen Raum nötig |
+    | Mixed Reality (MR) | Datenbrille mit Durchsicht verbindet Modell und Umgebung, das Modell lässt sich im Raum bedienen | spezielle Hardware wie eine MR-Brille |
+    | Walk-Through, Animation | geführter Rundgang als Film | feste Kameraführung, keine freie Bewegung |
     | Modell im Viewer auf dem Tablet | vor Ort und in Besprechungen verfügbar | geringe Darstellungsqualität |
 
     Deck 080, Folie 7, ordnet die Erzeugung einer Visualisierung drei Wegen zu. Eine Zeichnung oder Skizze entsteht auf Papier und wird bei Bedarf in einem Bildbearbeitungsprogramm wie Photoshop weiterbearbeitet. Ein physisches Modell entsteht im 3D-Druck oder wird gebaut. Ein 3D-Modell im Rechner entsteht aus dem BIM-Modell, und eine Rendersoftware erzeugt daraus Bilder und Filme. Alle Wege lassen sich miteinander kombinieren.

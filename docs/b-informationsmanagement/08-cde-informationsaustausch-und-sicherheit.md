@@ -105,6 +105,8 @@ quellen:
 ??? punkt "Dateiablage ist nicht gleich Datenraum."
     Deck 130, Folien 24 und 25: Beim Datenaustausch mit CDE werden die Daten zentral auf einem Server gehalten, und jede Software kann darauf zugreifen. Jede Disziplin arbeitet mit dem eigenen Werkzeug am selben Datenbestand. Die Lösung ist eine zentralisierte Datenhaltung.
 
+    Deck 130, Folie 23, stellt unter dem Titel „Datenräume“ einen Zeitungsbeitrag vor: „Datenräume: Der Schlüssel zur industriellen KI“ aus der Frankfurter Allgemeinen Zeitung. <span class="pruefen">Erscheinungsdatum und Autoren des Beitrags am Original prüfen</span>
+
     Initiativen für offene und öffentliche CDE sind openCDE von buildingSMART, ARKO der Bayerischen Architektenkammer und die planen-bauen 4.0 GmbH. Als Zukunft nennt die Folie KI-Anwendungen, die über RAG (Retrieval-Augmented Generation) und MCP-Server (Model Context Protocol) auf die Daten zugreifen (Seite 13). <span class="pruefen">Folie schreibt „RAC“, vermutlich RAG gemeint</span>
 
 ??? punkt "Ein Informationscontainer ist in der Praxis im Prinzip eine Datei."
@@ -283,6 +285,13 @@ quellen:
 
 ??? punkt "Ein Prüfkörper im Projektbasispunkt macht Lagefehler sofort sichtbar."
     Jede Fachplanung setzt einen Würfel von 1 m Kantenlänge an den vereinbarten Punkt. Liegen alle Würfel deckungsgleich, liegen die Modelle richtig. Die genaue Lage des Würfels legen AIA und BAP fest. Seite 11 behandelt Georeferenz und IFC-Export ausführlich.
+
+??? punkt "Projektnullpunkt und Nordausrichtung werden mit dem Auftraggeber abgestimmt."
+    Deck 020, Folie 38: Der Projektnullpunkt ist in Abstimmung mit dem Auftraggeber als Ursprung des Projektkoordinatensystems mit der Koordinate x = 0, y = 0, z = 0 vorzusehen. Die Folie empfiehlt einen Testwürfel. Alle zu liefernden Modelle enthalten den vorgegebenen Projektnullpunkt als Würfel mit 1,00 m Kantenlänge. Der Mittelpunkt des Würfels entspricht dem Projektnullpunkt. Die Modelle enthalten außerdem die vorgegebene Nordrichtung. Dem Würfel werden zur Georeferenzierung die Koordinaten als Objektinformation zugewiesen.
+
+    Für Revit erklärt die Folie zwei Punkte. Der Vermessungspunkt entspricht der Position des Vermessungsgeräts. Solange die Büroklammer am Symbol sichtbar ist, ist der Punkt angeheftet und lässt sich nicht verschieben. Der Projekt-Basispunkt definiert den Basispunkt des Projekts. Er liegt idealerweise an einer Ecke des Gebäudes. Dort wird auch der Winkel gegen geografisch Nord festgelegt.
+
+    Ergänzung: Die Übungsmodelle des Kurses legen den Würfel mit einer Ecke in den Nullpunkt. Beide Varianten funktionieren. Entscheidend ist, dass AIA und BAP genau eine Variante festlegen.
 
 ??? punkt "Der Fehler entsteht, wenn der BAP den Nullpunkt offenlässt."
     Steht im BAP „Nullpunkt wird mit dem Auftraggeber abgestimmt“, exportiert jede Fachplanung nach eigener Annahme. Der Lagefehler ist damit eine Folge des Bruchs zwischen AIA und BAP von Seite 07.

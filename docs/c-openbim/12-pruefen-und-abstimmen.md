@@ -399,6 +399,18 @@ quellen:
 
     Beteiligt sind BIM-Autorinnen und -Autoren, Fachkoordination, Gesamtkoordination, BIM-Management und gegebenenfalls Auftraggeber oder Prüfer.
 
+??? punkt "Die Eingangsprüfung folgt einem festen Ablauf mit dokumentiertem Ergebnis."
+    BIM 2, Vorlesung 04, Folie 32, beschreibt die Prüfung jeder Lieferung durch die BIM-Koordination in sechs Schritten:
+
+    | Schritt | Inhalt | Werkzeug |
+    | --- | --- | --- |
+    | 1 Eingang dokumentieren | Datum, Absender, Kanal, Dateiname und Version. Die Datei wird in die CDE überführt, der Status gesetzt. | Korrespondenzablage, CDE |
+    | 2 Formale Prüfung | Benennung nach BAP, Schema IFC4, MVD Reference View, Geschosse, Lagebezug zum Projektbasispunkt, plausible Dateigröße | Dalux, IfcOpenShell, Solibri |
+    | 3 Inhaltliche Prüfung | Anforderungen der AIA nach der Mapping-Tabelle: Klasse, Property Set, Datentyp, Wertebereich, als Stichprobe oder vollständig | Merkmalsliste, IDS |
+    | 4 Versionsvergleich | Sind die gemeldeten Punkte der Vorversion behoben? Was ist neu, was fehlt jetzt? | Versionsvergleich, BCF-Status |
+    | 5 Befund formulieren | je Abweichung ein BCF-Thema mit Objekt, GUID, Anforderung mit Fundstelle, Ist-Zustand, erwarteter Korrektur und Frist | BCF an die Objektplanung |
+    | 6 Status und Rückmeldung | Ergebnis: angenommen, angenommen mit Auflagen oder zurückgewiesen; Status in der CDE, Eintrag im Lieferprotokoll | Lieferplan, Jour fixe |
+
 ??? punkt "Die Koordinationsbesprechung arbeitet mit vorgeprüften Issues."
     BIM 1, Vorlesung 08, Folie 22. Zur Vorbereitung gehören der aktuelle Koordinationsstand und vorgeprüfte Issues. In der Besprechung werden die Konflikte gesichtet und priorisiert, Verantwortliche und Fristen werden festgelegt. Die Nachverfolgung läuft über Status und KPI, zum Beispiel offene und geschlossene Issues und die Durchlaufzeit. Die Folie nennt die Besprechung auch ICE-Session. Ergänzung: ICE steht für Integrated Concurrent Engineering. Praxistipp der Folie: Halten Sie in regelmäßigen Abständen Workshops ab.
 

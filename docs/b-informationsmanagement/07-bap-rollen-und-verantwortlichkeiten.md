@@ -102,6 +102,8 @@ quellen:
 
     ![Interne Dokumente des Auftraggebers wie BIM-Strategie und BIM-Ziele führen zu den AIA und der Modellierungsrichtlinie. Daraus entstehen der vorläufige BAP und der BAP.](bilder/07-dokumentenkette-aia-bap.png)
 
+    Deck 060, Folie 7, ordnet die Dokumente so: Intern beim Auftraggeber steht die BIM-Strategie als Textdokument mit den BIM-Zielen, den Organisations-Informationsanforderungen (OIA) und den Liegenschafts-Informationsanforderungen (LIA). Nach außen gehen die AIA als Text- und Tabellendokument mit den alphanumerischen Anforderungen (LOI) und die Modellierungsrichtlinie als Textdokument mit den geometrischen Anforderungen (LOG). Darauf antwortet der vorläufige BAP, aus dem der BAP entsteht. Ergänzung: OIA und LIA entsprechen den OIR und AIR nach DIN EN ISO 19650 (Seite 06). <span class="pruefen">Ausschreibung der Kürzel OIA und LIA an VDI 2552 Blatt 10 prüfen</span>
+
 ??? punkt "Die AIA beschreiben das Was, der BAP beschreibt das Wie."
     BIM 1, Vorlesung 06, Folie 5, stellt beide Dokumente nach VDI 2552 Blatt 10 gegenüber:
 

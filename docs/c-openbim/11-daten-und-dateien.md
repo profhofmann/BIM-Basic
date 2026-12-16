@@ -140,6 +140,44 @@ quellen:
 ??? punkt "Die GlobalId macht jedes Objekt über Exporte hinweg wiedererkennbar."
     Jedes IFC-Objekt hat eine eindeutige Kennung mit 22 Zeichen. BCF-Themen und Prüfberichte verweisen über diese Kennung auf Bauteile. Vergibt die Autorensoftware bei jedem Export neue Kennungen, gehen diese Verweise verloren.
 
+??? punkt "Ein IFC-Objekt besteht aus sechs Bausteinen, die auch die IDS prüft."
+    BIM 2, Vorlesung 04, Folie 25, beschreibt die Bausteine für IFC4 (ISO 16739-1) in der Modellansicht Reference View:
+
+    | Baustein | Beispiel | IDS-Facette |
+    | --- | --- | --- |
+    | Entität und PredefinedType | IFC-Klasse wie IfcDoor, IfcSpace, IfcBuildingElementProxy, Untertyp aus einer festen Liste wie DOOR, GATE oder PROVISIONFORVOID | Entity |
+    | Attribute | fest im Schema: GlobalId, Name, Description, Tag, LongName bei IfcSpace, OverallHeight | Attribute |
+    | Merkmale | in Property Sets, zum Beispiel Pset_DoorCommon.FireRating, oder in eigenen Property Sets | Property |
+    | Klassifikation | Verweis auf ein System, zum Beispiel DIN 276, Kostengruppe 344 | Classification |
+    | Material und Beziehungen | Materialzuordnung, Lage im Geschoss, Füllung einer Öffnung | Material, PartOf |
+
+    Standard-Property-Sets mit dem Präfix Pset_ sind im Schema festgelegt und von jeder Software lesbar. Eigene Property Sets sind erlaubt, müssen aber im BAP vereinbart sein. Sonst sucht die Prüfung am falschen Ort. Auch der Datentyp gehört zur Anforderung: Eine Breite als IfcPositiveLengthMeasure ist eine Länge, als IfcReal ist sie nur eine Zahl. Steht der PredefinedType auf USERDEFINED, steht der eigentliche Typ im Attribut ObjectType (Notiz zur Folie).
+
+??? punkt "Dieselbe Information kann an drei Orten stehen. Nur ein Ort ist vereinbart."
+    BIM 2, Vorlesung 04, Folie 26, zeigt das am Feuerwiderstand einer Tür:
+
+    | Ort | Beispiel | Folge |
+    | --- | --- | --- |
+    | im Namen | Name = „Brandschutztür T30 Halle/Flur“ | für Menschen lesbar, aber nicht auswertbar: keine Prüfung, kein Filter |
+    | im Standard-Property-Set | Pset_DoorCommon.FireRating = „EI2 30-C5“ | von jeder Software gelesen, von Solibri, Dalux und IDS ohne Konfiguration gefunden |
+    | im eigenen Property Set | eigenes Pset, Merkmal Feuerwiderstand = „EI2 30-C5“ | fachlich vorhanden, formal am falschen Ort; die IDS-Regel auf Pset_DoorCommon schlägt fehl |
+
+    Wie ein Merkmal in das Property Set kommt, entscheidet das Export-Mapping der Autorensoftware. In Archicad ist das die Eigenschaften-Zuordnung beim IFC-Export, in Revit sind es gemeinsam genutzte Parameter und die IFC-Exportkonfiguration. Für die Koordination folgt daraus: Der vereinbarte Ort steht im BAP als Mapping-Tabelle und wird bei jeder Lieferung geprüft.
+
+??? punkt "Die Mapping-Tabelle ordnet jeder Anforderung einen Ort im IFC-Modell zu."
+    BIM 2, Vorlesung 04, Folien 27 und 28, zeigen Mapping-Tabellen als Vorschlag für den BAP. Jede Zeile nennt die Anforderung aus der AIA, die IFC-Klasse mit PredefinedType, den Ort im IFC-Modell, den Datentyp, den Wertebereich oder das Muster und den Meilenstein, ab dem die Information gilt. Auszug für Türen und Räume:
+
+    | Anforderung | IFC-Klasse | Ort im IFC | Datentyp | Wertebereich |
+    | --- | --- | --- | --- | --- |
+    | Feuerwiderstand | IfcDoor | Pset_DoorCommon.FireRating | IfcLabel | nach DIN EN 13501-2, zum Beispiel EI2 30-C5, keine Schreibweise T30 nach DIN 4102 |
+    | Rauchschutz | IfcDoor | Pset_DoorCommon.SmokeStop | IfcBoolean | TRUE oder FALSE |
+    | Barrierefreiheit | IfcDoor | Pset_DoorCommon.HandicapAccessible | IfcBoolean | TRUE oder FALSE |
+    | Raumnummer | IfcSpace | Attribut Name, zusätzlich Pset_SpaceCommon.Reference | IfcLabel | festes Muster |
+    | Raumbezeichnung | IfcSpace | Attribut LongName | IfcLabel | frei, nicht leer |
+    | Kostengruppe DIN 276 | alle Bauteile der KG 300 und 400 | IfcClassificationReference, System „DIN 276“ | Identification | dreistellig, zum Beispiel 344 |
+
+    Für Durchbruchsanfragen im TGA-Modell nennt Folie 28 einen Platzhalter je Anfrage als IfcBuildingElementProxy mit PredefinedType PROVISIONFORVOID. Form und Abmessungen stehen im Standard-Property-Set Pset_ProvisionForVoid (Shape, Width, Height oder Diameter, Depth, System). Nummer, Status (angefragt, geprüft, freigegeben, abgelehnt) sowie Anfrage- und Freigabedatum haben keinen Standardort und stehen in einem vereinbarten eigenen Property Set. Das durchdrungene Bauteil ist im IFC-Modell nicht verknüpft. Eine Prüfung ermittelt es über die Geometrie.
+
 ??? punkt "IFC ist klar strukturiert, aber nicht trivial."
     Deck 130, Folie 16, zeigt eine Zeile aus einer IFC-Datei:
 

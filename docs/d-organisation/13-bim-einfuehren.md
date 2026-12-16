@@ -177,6 +177,8 @@ quellen:
 ??? punkt "BIM entfaltet sein Potenzial erst gewerkeübergreifend."
     Deck 100a, Folie 6: Die Planungen der Fachgewerke, insbesondere Haustechnik und Tragwerk, sind für den Einsatz einer modellgestützten AVA erforderlich. Fachplaner zeigen aber oft wenig Bereitschaft, sich von alten Strukturen zu lösen. Nur gewerkeübergreifend spielt BIM seine Potenziale aus. Die Folie nennt zwei Ansätze: Architektinnen und Architekten überzeugen den Bauherrn von den Vorteilen der Methode, und die Fachplaner werden gezielt nach ihren BIM-Anwendungen ausgeschrieben und ausgewählt. Die Notiz zur Folie berichtet aus der Praxis eines Büros: Das Architekturbüro hat das Tragwerk übernommen und Trassen und Leitungen selbst modelliert, um darauf Schlitz- und Durchbruchspläne zu erstellen. Die Projekte waren trotzdem wirtschaftlich.
 
+    Deck 130, Folie 26, nennt Entscheidungen, die Architektur und Tragwerksplanung gemeinsam treffen sollten: Spannweiten, Raster, Erschließungskerne, Lastabtragung, Materialität und Flexibilität der Grundrisse. Eine simulationsgestützte Beratung hilft dabei schon in frühen Leistungsphasen. Es braucht frühe Leitplanken. Die Folie empfiehlt dafür Workshops.
+
 ??? punkt "Ungeklärte Detaillierung verunsichert Büros und Anwender."
     Deck 100a, Folie 7, nennt typische offene Fragen zum Modellierungsgrad und zur Informationstiefe:
 
@@ -323,6 +325,8 @@ quellen:
 ??? punkt "Künstliche Intelligenz erkennt Muster in großen Datenmengen und trifft Vorhersagen."
     Deck 120, Folien 11 bis 13: Eine KI wird mit großen Datenmengen trainiert. Sie analysiert diese Daten, erkennt und lernt Muster und trifft daraus Vorhersagen. Maschinelles Lernen braucht weniger Input, erfordert aber menschliche Leistung bei der Aufbereitung. Deep Learning braucht viel Input, aber keine menschliche Vorarbeit, weil das System Muster selbstständig erkennt. Ein neuronales Netz besteht aus Neuronen und Gewichtungen. Neuronen sind mathematische Funktionen, die Input empfangen, verarbeiten und in Output verwandeln. Gewichtungen (Weights) legen die Relevanz der Neuronen fest und werden im Training iterativ angepasst.
 
+    Deck 120, Folie 7, verweist zur Einführung auf einen Videovortrag von Jan Krause über künstliche Intelligenz. <span class="pruefen">Link der Folie 7 auf Erreichbarkeit prüfen</span>
+
 ??? punkt "Alle heute eingesetzten KI-Systeme sind schwache KI."
     Deck 120, Folien 14 bis 16:
 
@@ -338,6 +342,76 @@ quellen:
 
 ??? punkt "Multimodale KI verarbeitet Text, Bilder, Audio und Video."
     Deck 120, Folien 17 bis 20: Multimodale KI kann praktisch jede Eingabe verarbeiten. Offene Sprachmodelle lassen sich lokal betreiben und bieten dadurch besseren Datenschutz. Die Folie nennt als Beispiele Llama (Meta), Gemma (Google) und Qwen (Alibaba), für Bilder Flux und für Video Luma und Sora (OpenAI). KI-Funktionen werden zunehmend in Endgeräte integriert. Kamera und KI unterstützen sich gegenseitig, und Geräte hören dauerhaft zu. Die Folie stellt dazu die Frage nach dem Datenschutz.
+
+??? punkt "KI-Arten unterscheiden sich danach, ob sie erkennen oder erzeugen."
+    BIM 1, Vorlesung 04b, Folie 8, unterscheidet sechs Arten von KI:
+
+    | Art | Was sie tut | Beispiele |
+    | --- | --- | --- |
+    | Empfehlungs-KI | schlägt passende Inhalte vor | Netflix, Spotify, Amazon |
+    | Agentische KI | plant und handelt selbstständig | KI-Agenten |
+    | Reaktive KI | arbeitet regelbasiert | Schach-Engines |
+    | Klassifizierende KI | erkennt, sortiert, ordnet zu | Spam-Filter, Bilderkennung, zum Beispiel Karzinomdiagnose in der Medizin oder Baumängelerkennung |
+    | Prädiktive KI | sagt zukünftige Werte voraus | Wetter, Absatzprognosen, vorausschauende Wartung (Predictive Maintenance) |
+    | Generative KI | erzeugt neue Inhalte | Sprachmodelle, Bild-KI, Sprachausgabe (TTS) |
+
+    Folie 9 gliedert die generative KI nach dem, was sie erzeugt:
+
+    | Bereich | Erzeugt vor allem | Typische Modelle und Ansätze |
+    | --- | --- | --- |
+    | LLM | Text, Sprache, Code | Transformer |
+    | Bild-KI | Bilder, Grafiken | Diffusion, GANs |
+    | Video-KI | Bewegtbild | Diffusion, Transformer |
+    | Audio-KI | Musik, Ton, Stimme | Audio-Diffusion, neuronale Sprachausgabe |
+    | Voice AI | gesprochene Sprache | Sprachmodelle für gesprochene Sprache |
+    | 3D-KI | Geometrie, Meshes, Szenen | NeRF, Diffusion, Gaussian Splatting |
+    | Code-KI | Programme, Skripte | meist auf LLM aufgebaut |
+    | Generative Design | Varianten, Optimierungen | regelbasiert, evolutionär, maschinelles Lernen |
+    | Multimodale KI | mehrere Medienformen | kombinierte Foundation Models |
+    | Daten-KI | strukturierte Daten | maschinelles Lernen, LLM, Extraktionsmodelle |
+
+    Bei ChatGPT, Claude und Gemini spricht man in der Regel von multimodalen Modellen.
+
+??? punkt "Bekannte Sprachmodelle stammen von wenigen Herstellern."
+    BIM 1, Vorlesung 04b, Folie 10:
+
+    | LLM | Hersteller | Bekannt für |
+    | --- | --- | --- |
+    | ChatGPT | OpenAI | erster Anbieter am Markt |
+    | Gemini | Google DeepMind | führend in der Forschung, sehr leistungsstark |
+    | Claude | Anthropic | ethische KI (Constitutional AI, „Verfassungs-KI“) |
+    | Llama | Meta | offenes Modell mit veröffentlichten Gewichten |
+    | Le Chat | Mistral AI | europäische Variante |
+    | Grok | X | weniger moderiert |
+    | Apertus | ETH Zürich und EPFL | Schweizer Variante mit Transparenz |
+    | DeepSeek | DeepSeek | chinesisches Modell, sehr energieeffizient |
+
+    Perplexity ist nach der Folie selbst kein LLM. Es bündelt mehrere KI-Modelle in einer Oberfläche. <span class="pruefen">Marktübersicht ist zeitabhängig; vor jedem Durchlauf aktualisieren</span>
+
+??? punkt "Ein KI-Agent verbindet Sprachmodell, Werkzeuge und Ziel."
+    BIM 1, Vorlesung 04b, Folien 13 bis 16: KI-Agenten kombinieren ein Sprachmodell mit Werkzeugen wie Office, Web, Code, CAD-Schnittstellen und Datenbanken. Sie werden auf bestimmte Aufgaben trainiert. Sie zerlegen eine Aufgabe selbst in Schritte, führen die Schritte aus und prüfen das Ergebnis. Statt einzelner Antworten übernehmen Agenten ganze Arbeitsabläufe: Recherche, Berechnung, Auswertung und Dokumentation. Mehrere Agenten arbeiten dabei arbeitsteilig zusammen. Die Folie fasst das so zusammen: LLM + Werkzeuge + Ziel = Agent. Routineaufgaben werden automatisiert. Der Mensch bleibt für Entscheidungen, Plausibilitätsprüfung und Verantwortung zuständig.
+
+    Beispiele der Folien sind Agenten direkt in einer Anwendung, etwa ein Sprachmodell als Erweiterung in PowerPoint, das auf den Auftrag „Ich brauche eine Übersicht über die Eulerfälle“ zunächst Rückfragen stellt. Agentensysteme verbinden mehrere Agenten zu einem Prozess. Anders als in der klassischen Programmierung mit fester Folge aus Eingabe und Ausgabe bestimmen sie den Prozessverlauf selbst. Folie 16 nennt das Open-Source-Projekt OpenClaw als Beispiel für KI-Agenten im Alltag.
+
+??? punkt "Physikinformierte neuronale Netze verbinden Daten mit physikalischen Gesetzen."
+    BIM 1, Vorlesung 04b, Folie 17: Bei Physics-Informed Neural Networks (PINNs) wird physikalisches Wissen, zum Beispiel die Differentialgleichungen der Elastizitätstheorie, direkt in die Verlustfunktion des neuronalen Netzes eingebettet. Die Verlustfunktion ist eine mathematische Formel, die misst, wie gut oder schlecht ein Modell antwortet. Die KI lernt damit nicht nur aus Beispielen. Sie prüft, ob die physikalischen Gesetze eingehalten sind. Anwendungsfelder sind Strukturmechanik und Statik, Strömungssimulation (CFD) und Materialverhalten. Der Nutzen liegt in höherer Genauigkeit bei weniger Trainingsdaten und in physikalisch plausiblen Ergebnissen.
+
+??? punkt "Ein Sprachmodell verarbeitet mehr als die eingegebene Frage."
+    BIM 1, Vorlesung 04b, Folie 18: Anbieter setzen mehrere Bausteine zu einem Gesamtprompt zusammen. Dazu gehören der System-Prompt des Anbieters mit Rolle, Regeln und Stil, das Memory und dauerhafte Notizen über die Person (Custom Instructions), Werkzeuge und Daten wie Web, Dokumente und Tools, der bisherige Chatverlauf und die aktuelle Eingabe. Alles zusammen muss in das Kontextfenster passen.
+
+    Folie 19 erklärt den Kontext. Er umfasst alle Informationen, die das Modell bei einer Antwort gleichzeitig berücksichtigt: Frage, Vorgeschichte des Chats, hochgeladene Dokumente und Systemanweisungen. Das Kontextfenster begrenzt ihn und wird in Tokens gemessen. Was nicht im Fenster steht, existiert für die KI nicht. Nach dem Chat ist der Kontext weg. Mehr passender Kontext ergibt präzisere Antworten. Die Folie vergleicht das Kontextfenster mit einem Schreibtisch: Nur was darauf liegt, kann genutzt werden. Ist er voll, fällt Älteres herunter. Praxistipps: Rolle, Ziel und Beispiele mitgeben, lange Texte zusammenfassen statt vollständig einfügen, bei einem Themenwechsel einen neuen Chat beginnen.
+
+    Folie 21 erklärt Tokens. Ein Token ist eine Texteinheit, meist ein Wortteil, manchmal ein ganzes Wort. „Künstliche Intelligenz“ zerfällt zum Beispiel in vier Tokens. Die KI verarbeitet keine Buchstaben oder Wörter, sondern Token-Nummern. Als Faustregel für Deutsch gilt: 1 Token entspricht etwa 0,5 bis 0,75 Wörtern. Die Antwort entsteht Token für Token, jeweils als das wahrscheinlichste nächste Token. Lange Eingaben bedeuten viele Tokens und damit höhere Kosten und längere Rechenzeit. Ist das Limit erreicht, fällt das Älteste aus dem Kontext. Folie 20 vergleicht die Kontextfenster aktueller Spitzenmodelle von 128.000 bis zu mehreren Millionen Tokens. <span class="pruefen">Modellnamen und Kontextfenster der Folie 20 sind zeitabhängig</span>
+
+??? punkt "Jede KI-Anfrage verbraucht Energie."
+    BIM 1, Vorlesung 04b, Folie 22: Eine Anfrage an ChatGPT (GPT-4o) verbraucht nach der Folie etwa 0,34 Wh Strom, rund zehnmal so viel wie eine Google-Suche. Bei etwa 2,5 Milliarden Anfragen am Tag ergibt das rund 850 MWh täglich. Rechenzentren verbrauchten 2024 weltweit rund 415 TWh, etwa 1,5 % des globalen Stroms, mit jährlichen Steigerungen von 12 % in den Jahren 2023 und 2024 und 17 % im Jahr 2025. Die Steigerung von 145 TWh entspricht nach der Folie dem Strombedarf der Stadt Würzburg für etwa 1,7 Jahre. Die Kosten treiben die Zahl der Tokens in Eingabe und Ausgabe, die Modellgröße und Bilder, Videos und lange Kontexte. Das Training ist einmalig sehr teuer, danach fallen Kosten je Anfrage an. <span class="pruefen">Zahlen der Folie 22 ohne Quellenangabe; Quellen ergänzen, Würzburg-Vergleich nachrechnen</span>
+
+??? punkt "Der Einsatz von KI verlangt kritisches Denken."
+    BIM 1, Vorlesung 04b, Folien 7 und 12: Die „Dead Internet Theory“ behauptet, das Internet bestehe überwiegend aus Bots und KI-generierten Inhalten. Die Folie ordnet sie als Verschwörungsthese ein und fragt, was daran stimmen könnte: Bots erzeugen tatsächlich einen großen Teil des Datenverkehrs, KI-Texte, -Bilder und -Kommentare nehmen rasant zu, und Algorithmen verstärken automatisierte Inhalte. Daraus folgen Fragen: Was ist online noch echt? Mit welchen Daten wird eine KI trainiert, und wodurch wird sie besser?
+
+    Die Folien 23 bis 25 zeigen Grundrisse, die mit ChatGPT entwickelt wurden. Die Folie merkt an, dass der verwendete Prompt nicht sehr gut ist. Folie 26 verweist auf die Studie „KI 4 EDU“ (11/2024) zur Nutzung von KI durch Lehrende und Studierende in der Bau- und Immobilienwirtschaft.
+
+    Für die Arbeit mit KI gilt eine Grundregel aus dem KI-Leitfaden der Hochschule (Folie 27): Geben Sie keine personenbezogenen Daten, weder Ihre eigenen noch die von Dritten, und keine vertraulichen oder schützenswerten Daten ein. Die Folie merkt an, dass der Leitfaden lokal laufende Modelle noch nicht berücksichtigt. Seit 2025 gilt außerdem die Kompetenzpflicht der europäischen KI-Verordnung (AI Act). Unternehmen müssen sicherstellen, dass alle Mitarbeitenden, die mit KI-Systemen arbeiten, über die erforderlichen Kompetenzen verfügen (Folie 32).
 
 ??? punkt "Die Bauwirtschaft erwartet von KI große Effizienzgewinne."
     Deck 120, Folie 27, zitiert eine Kurzumfrage des Fraunhofer IAO vom Future District Summit 2023: Drei von vier befragten Fachleuten erwarten innerhalb von fünf Jahren mindestens 50 % mehr Effektivität in der Quartiersentwicklung (N = 30). 69 % erwarten bis 2030 eine Verkürzung der Realisierungsdauer von Quartieren um mehr als 40 % (N = 29).

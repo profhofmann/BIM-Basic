@@ -431,6 +431,8 @@ quellen:
 ??? punkt "Das Use Case Management (UCM) ist eine Plattform von buildingSMART, auf der Anwendungsfälle strukturiert beschrieben und geteilt werden."
     Die Plattform ist unter ucm.buildingsmart.org erreichbar. Sie deckt den Lebenszyklus von der Planung bis zum Rückbau ab. Den Betrieb verantwortet laut buildingSMART das Chapter für Deutschland, Österreich und die Schweiz, die strategische Ausrichtung ein internationales Gremium.
 
+    BIM 1, Vorlesung 03, Folie 12: Ziel des UCM ist es, Anwendungsfälle nach einheitlicher Struktur bereitzustellen. Ein typischer Eintrag enthält eine Beschreibung, eine Prozesslandkarte, eine Prozessbeschreibung und Informationsanforderungen. Diese Struktur ist Grundlage für die Wiederverwendung, die Vergleichbarkeit und die technische Weiterführung in MVD oder IDS. Das BIMcert-Handbuch beschreibt das UCM als Plattform, auf der nach IDM entwickelte Anwendungsfälle öffentlich bereitgestellt werden.
+
     ![Die Übersicht im UCM listet veröffentlichte Anwendungsfälle mit Titel, Chapter und Datum. Filter am linken Rand grenzen nach Sprache, Phase und Chapter ein.](bilder/05-ucm-anwendungsfaelle.png)
 
     Bildschirmfoto: Use Case Management von buildingSMART, ucm.buildingsmart.org <span class="pruefen">Stand der Seite zu prüfen</span>

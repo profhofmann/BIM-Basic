@@ -146,6 +146,24 @@ quellen:
     | Alphanumerik | Identifikation über Raumnummer und Türnummer, Merkmale FireRating (z. B. T30), SelfClosing und IsExternal aus Pset_DoorCommon |
     | Dokumentation | keine zu diesem Meilenstein |
 
+??? punkt "Eine LOIN-Festlegung für ein Objekt lässt sich als Tabelle über die Meilensteine schreiben."
+    BIM 2, Vorlesung 04, Folien 19 bis 22, zeigen das an einer Brandschutztür. Zuerst werden die vier Bedingungen geklärt: wozu, wann, wer und wofür. Sie werden berücksichtigt, aber nicht durch die Informationsbedarfstiefe selbst festgelegt. Dann folgen die drei Informationsarten. Die fünf Aspekte der Geometrie sind voneinander unabhängig.
+
+    | Aspekt der Geometrie | Brandschutztür zum ersten Meilenstein | Durchbruchsanfrage zum ersten Meilenstein |
+    | --- | --- | --- |
+    | Detaillierung | Türblatt als vereinfachter Körper in der Wandöffnung, Zarge, Beschlag und Schließer nicht modelliert | Platzhalter als Quader oder Zylinder in der Bauteilachse, ohne Abzug am Bauteil |
+    | Dimensionalität | 3D | 3D |
+    | Lage | bezogen auf den Projektbasispunkt, Toleranz ± 0,05 m | relativ zum durchdrungenen Bauteil |
+
+    Zur Alphanumerik gehören die Identifikation, zum Beispiel Türnummer, Typbezeichnung, Klassifizierung nach DIN 276 und eine über Versionen stabile GUID, und der Informationsgehalt, zum Beispiel Brandschutzanforderung, Feuerwiderstand nach DIN EN 13501-2 und Rauchschutz. Folie 22 fasst die Festlegung für die Tür über vier Zeitpunkte zusammen:
+
+    | | erster Meilenstein | zweiter Meilenstein | Ausführungsplanung | Übergabe in den Betrieb |
+    | --- | --- | --- | --- | --- |
+    | Anwendungsziel | Prüfung der Merkmale, Koordination | Prüfung vollständig, Ziel 100 % | Ausschreibung, Werkplanung | Wartung und Betrieb |
+    | Akteure | Objektplanung an BIM-Koordination | Objektplanung über BIM-Koordination an Bauherrin | Objektplanung, Ausführende | Ausführende an Bauherrin und Nutzer |
+    | Geometrie | Türblatt als Körper in der Öffnung, 3D, absolut | zusätzlich Aufschlagrichtung | Zarge, Schwelle, Beschlagseite | wie ausgeführt |
+    | Alphanumerik | Türnummer, Brandschutzanforderung, Feuerwiderstand, Rauchschutz | zusätzlich Barrierefreiheit | zusätzlich Produktdaten nach Vergabe | zusätzlich Betriebsdaten für das AIM |
+
 ??? punkt "Verifizierung fragt: Ist es da? Validierung fragt: Ist es brauchbar?"
     DIN EN ISO 7817-1, Abschnitt 7, macht die Informationsbedarfstiefe zum Maßstab der Prüfung. BIM 2, Vorlesung 04, Folie 23, stellt beide Prüfungen gegenüber:
 
@@ -169,6 +187,47 @@ quellen:
 
 ??? punkt "Eine Austauschanforderung beschreibt den Inhalt einer Übergabe."
     BIM 2, Vorlesung 04, Folie 12: Die Austauschanforderung ist Teil des IDM (Information Delivery Manual) nach DIN EN ISO 29481-1. Sie ist für Menschen lesbar und Grundlage für LOIN und IDS. In der Prozesskarte (Seite 05) ist jede Übergabe ein Datenobjekt an einer Bahngrenze. Die Austauschanforderung beschreibt, was dieses Datenobjekt enthält. Sie beantwortet die Fragen: Wer liefert an wen? Zu welchem Zweck? Zu welchem Meilenstein? Welche Objekte mit welchen Informationen? In welchem Format? Wie wird geprüft? Sie ist fachsprachlich formuliert, zum Beispiel „Brandschutztür mit Feuerwiderstand“, und noch ohne IFC-Begriffe. Die Abbildung auf IFC ist der nächste Schritt (Seite 11).
+
+??? punkt "Eine Austauschanforderung lässt sich als Tabelle mit festen Feldern schreiben."
+    BIM 2, Vorlesung 04, Folie 13, zeigt ein Beispiel für Türen. Es führt eine Anforderung der AIA, den Informationslieferplan und ein BIM-Ziel zusammen.
+
+    | Feld | Inhalt im Beispiel |
+    | --- | --- |
+    | Zweck | Anwendungsfall Planungsfreigabe mit Prüfung von Merkmalen der Türen. Ziel: Anteil der Brandschutztüren mit vollständigen Merkmalen = 100 % zum zweiten Meilenstein |
+    | Sender und Empfänger | Objektplanung an BIM-Koordination, nach der Prüfung an die Bauherrin mit Status Veröffentlicht |
+    | Meilenstein | erster Meilenstein: Türen mit Brandschutzmerkmalen und Räume; zweiter Meilenstein: Türen vollständig |
+    | Objekte | alle Türen des Gebäudes einschließlich Tore |
+    | Informationen ab dem ersten Meilenstein | Türnummer nach festem Schema, Brandschutzanforderung ja oder nein, Feuerwiderstand, Rauchschutz ja oder nein |
+    | Informationen ab dem zweiten Meilenstein | Barrierefreiheit ja oder nein |
+    | Format und Status | IFC4 Reference View, Benennung nach BAP, Status Veröffentlicht nach Prüfung |
+    | Prüfung | Eingangsprüfung durch die BIM-Koordination, Prüfregeln maschinenlesbar als IDS, Befund als BCF |
+
+    Die Austauschanforderung sagt noch nicht, wie detailliert die Tür geometrisch sein muss und wo im IFC-Modell die Türnummer steht. Dafür folgen LOIN und die Abbildung auf IFC (Seite 11). Die Notiz zur Folie weist auf eine Mehrdeutigkeit hin: Die Angabe „nach DIN 4102 bzw. DIN EN 13501-2“ lässt zwei Schreibweisen zu, T30 oder EI2 30. Eine prüfbare Anforderung legt eine Schreibweise fest.
+
+??? punkt "DIN EN ISO 7817-1 hat sieben Abschnitte. Die Abschnitte 5 und 6 tragen den Inhalt."
+    BIM 2, Vorlesung 04, Folie 17, ordnet die Abschnitte der Norm so ein:
+
+    | Abschnitt | Inhalt | Bedeutung im Projekt |
+    | --- | --- | --- |
+    | 1 Anwendungsbereich | Konzepte und Grundsätze für die Festlegung der Informationsbedarfstiefe über den gesamten Lebenszyklus | gilt für Planung (PIM) und Betrieb (AIM) |
+    | 2 Normative Verweisungen | ISO 29481-1 (IDM) und ISO 6707-1 (Vokabular) | Verbindung zur Austauschanforderung aus dem IDM |
+    | 3 Begriffe | 15 Begriffe, unter anderem Informationscontainer, Meilenstein der Informationsbereitstellung, Informationsbedarfstiefe, Verifizierung, Validierung, Gliederungsstruktur, Objekt und Geometrie | gemeinsame Sprache für AIA, BAP und IDS |
+    | 4 Allgemeines | Rahmen aus geometrischen Informationen, alphanumerischen Informationen und Dokumentation, menschen- und maschinenlesbar | Begründung, warum Anforderungen als IDS formuliert werden |
+    | 5 Rahmen zur Festlegung | vier Bedingungen: Anwendungsziele, Meilensteine der Informationsbereitstellung, Akteure, Objekte in einer Gliederungsstruktur | Anwendungsfälle, Lieferplan, Rollen, Bauteile und Räume |
+    | 6 Definition und Unterteilung | geometrische Informationen mit fünf Aspekten, alphanumerische Informationen mit Identifikation und Informationsgehalt, Dokumentation, Beziehungsdiagramm | Aufbau der LOIN-Tabelle im BAP |
+    | 7 Verifizierung und Validierung | Prüfung des Vorhandenseins und der Brauchbarkeit | Verbindung zur Prüfung |
+
+??? punkt "Von der Anforderung zur Prüfregel führen sechs Schritte."
+    BIM 2, Vorlesung 04, Folie 29, beschreibt das Vorgehen als Arbeitsanweisung:
+
+    1. Anforderung finden: AIA, Lieferplan, Klärungsliste und Entscheidungen des Auftraggebers. Die Quelle wird benannt.
+    2. LOIN festlegen: Anwendungsziel, Meilenstein, Akteur und Objekt, dann Geometrie, Alphanumerik und Dokumentation.
+    3. Ort im IFC-Modell wählen: Klasse, PredefinedType, Attribut oder Merkmal in einem Property Set. Ein Standard-Property-Set hat Vorrang vor einem eigenen.
+    4. Datentyp und Wertebereich festlegen, zum Beispiel IfcLabel, IfcBoolean oder IfcPositiveLengthMeasure mit Muster oder Werteliste. Damit wird die Anforderung prüfbar.
+    5. Mit dem Lieferanten vereinbaren: Export-Mapping der Autorensoftware und Eigenprüfung vor der Lieferung. Das Ergebnis ist eine Anlage des BAP.
+    6. Prüfregel ableiten: je Zeile eine IDS-Spezifikation, eine Solibri-Regel oder ein Skript.
+
+    Die Notiz zur Folie nennt Schritt 5 als den Schritt, der in der Praxis am häufigsten fehlt. Die Tabelle wird geschrieben, aber nie mit dem Fachplaner abgestimmt. Der Fachplaner liefert dann in einem eigenen Property Set.
 
 ## 2 Reifegrade: LOG, LOI und LOD in der Praxis {data-zeit="35" data-art="Inhalt"}
 
