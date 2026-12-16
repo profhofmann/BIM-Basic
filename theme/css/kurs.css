@@ -381,8 +381,8 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 
 /* Zur Person */
 .person-blatt{display:flex;flex-direction:column;gap:2.5rem}
-.person-kopf{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:3rem;align-items:center;background:var(--papier);border:2px solid var(--tinte);padding:2.5rem 3rem}
-.person-bild{margin:0;border:2px solid var(--tinte);box-shadow:10px 10px 0 var(--signal)}
+.person-kopf{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:3.5rem;align-items:center;padding:1rem 0 2.5rem;border-bottom:2px solid var(--tinte)}
+.person-bild{margin:0 12px 12px 0;box-shadow:12px 12px 0 var(--marker)}
 .person-bild img{display:block;width:100%;height:auto}
 .person-text h1{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.035em;line-height:1.05;margin:0 0 1.25rem}
 .person-text h1 .beruf{display:block;font:500 1rem/1.4 var(--mono);letter-spacing:0;color:var(--grau);margin-top:.6rem}
@@ -390,12 +390,12 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 .funktionen li{padding:.55rem 0;border-top:1px solid var(--haarlinie)}
 .funktionen li:last-child{border-bottom:1px solid var(--haarlinie)}
 .funktionen li{display:flex;gap:.65em;align-items:baseline}
-.funktionen li::before{content:"";flex:none;width:.55em;height:.55em;background:var(--signal)}
-.person-liste{background:var(--papier);border:2px solid var(--tinte);padding:2rem 3rem}
+.funktionen li::before{content:"";flex:none;width:.55em;height:.55em;background:var(--tinte)}
+.person-liste{padding:0}
 .person-liste h2{font-size:1.875rem;letter-spacing:-.03em;margin:0 0 1rem}
 .zeitleiste{list-style:none;padding:0;margin:0}
 .zeitleiste li{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1rem;padding:.7rem 0;border-top:1px solid var(--haarlinie)}
-.zeitleiste .jahr{font:600 .95rem/1.6 var(--mono);color:var(--signal-d)}
+.zeitleiste .jahr{font:600 .95rem/1.6 var(--mono);color:var(--tinte)}
 .vortrag .person-blatt{display:block}
 .vortrag .person-kopf.aktiv{display:grid;border:0;padding:3rem 4rem;align-content:center}
 .vortrag .person-kopf .knoepfe{display:none}
@@ -404,9 +404,9 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 .vortrag .person-liste h2{font-size:2.4rem}
 .vortrag .zeitleiste li{font-size:1.25rem}
 @media (max-width:700px){
-  .person-kopf{grid-template-columns:1fr;padding:1.25rem;gap:1.5rem}
-  .person-bild{max-width:16rem;box-shadow:6px 6px 0 var(--signal)}
-  .person-liste{padding:1.25rem}
+  .person-kopf{grid-template-columns:1fr;padding:0 0 1.5rem;gap:1.5rem}
+  .person-bild{max-width:16rem;box-shadow:8px 8px 0 var(--marker)}
+  .person-liste{padding:0}
   .zeitleiste li{grid-template-columns:4rem minmax(0,1fr)}
 }
 

@@ -181,7 +181,6 @@
   <section class="person-kopf folie" aria-labelledby="person-name">
     <figure class="person-bild"><img src="{{ pz.bild|url }}" alt="{{ pz.bild_alt|e }}" width="720" height="960"></figure>
     <div class="person-text">
-      <p class="etikett">Ihr Dozent</p>
       <h1 id="person-name">{{ pz.name|e }}<span class="beruf">{{ pz.beruf|e }}</span></h1>
       <ul class="funktionen">{% for f in pz.funktionen %}<li>{{ f|e }}</li>{% endfor %}</ul>
       <div class="knoepfe"><button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button></div>
