@@ -190,13 +190,46 @@ for i in range(5):
     for j in range(i + 1, 5):
         (xa, ya), (xb, yb) = punkte[i], punkte[j]
         linien.append(f'<line class="z-duenn" x1="{r(xa)}" y1="{r(ya)}" x2="{r(xb)}" y2="{r(yb)}"/>')
-svg("01-uebergaben.svg", 520, 300, "\n".join(linien) + "\n" + knoten() +
+# Dateipakete, die über die Linien wandern (SVG-Animation, bei reduzierter Bewegung ausgeblendet)
+def paket(weg, dauer, start, fuellung, halt=0.15):
+    """Ein Dokumentsymbol läuft den Weg ab, bleibt kurz am Ziel und blendet aus."""
+    pfad = "M" + " L".join(f"{r(x)},{r(y)}" for x, y in weg)
+    ende = 1 - halt
+    return (
+        f'<g class="paket" opacity="0">'
+        f'<path class="z-linie {fuellung}" d="M-7,-9 h9 l5,5 v13 h-14 z"/>'
+        f'<path class="z-duenn" d="M2,-9 v5 h5"/>'
+        f'<animateMotion dur="{dauer}s" begin="{start}s" repeatCount="indefinite" path="{pfad}"'
+        f' keyPoints="0;1;1" keyTimes="0;{ende:.2f};1" calcMode="linear"/>'
+        f'<animate attributeName="opacity" dur="{dauer}s" begin="{start}s" repeatCount="indefinite"'
+        f' values="0;1;1;0" keyTimes="0;0.08;{ende:.2f};1"/>'
+        f'</g>'
+    )
+
+
+BH, AR, TGA, AF, TW = range(5)
+# Ohne gemeinsame Datengrundlage: Pakete laufen kreuz und quer, jedes in einem anderen Stand.
+pakete_direkt = "\n".join([
+    paket([punkte[AR], punkte[TGA]], 3.2, 0.0, "f-papier"),
+    paket([punkte[TW], punkte[AR]], 2.6, 0.8, "f-2"),
+    paket([punkte[BH], punkte[AF]], 3.6, 1.5, "f-rot-hell"),
+    paket([punkte[TGA], punkte[TW]], 3.0, 2.1, "f-papier"),
+    paket([punkte[AF], punkte[AR]], 3.4, 0.4, "f-2"),
+    paket([punkte[AR], punkte[BH]], 2.8, 2.7, "f-rot-hell"),
+])
+# Mit gemeinsamer Datengrundlage: Jedes Paket läuft über die Mitte, alle im selben Stand.
+pakete_mitte = "\n".join(
+    paket([punkte[i], (CX, CY), punkte[j]], 4.0, k * 0.8, "f-rot-hell", halt=0.1)
+    for k, (i, j) in enumerate([(AR, TGA), (TW, AR), (TGA, AF), (AF, BH), (BH, TW)])
+)
+
+svg("01-uebergaben.svg", 520, 300, "\n".join(linien) + "\n" + pakete_direkt + "\n" + knoten() +
     '\n<text class="z-klein" x="260" y="292" text-anchor="middle">5 Beteiligte, 10 Verbindungen, je Verbindung ein eigener Stand</text>')
 
 speichen = []
 for (x, y) in punkte:
     speichen.append(f'<line class="z-rot" x1="{r(x)}" y1="{r(y)}" x2="{CX}" y2="{CY}"/>')
-svg("01-datengrundlage.svg", 520, 300, "\n".join(speichen) + "\n" + knoten() +
+svg("01-datengrundlage.svg", 520, 300, "\n".join(speichen) + "\n" + pakete_mitte + "\n" + knoten() +
     f'\n<rect class="f-rot" x="{CX - 92}" y="{CY - 26}" width="184" height="52"/>'
     f'\n<text class="z-fett z-weiss" x="{CX}" y="{CY - 3}" text-anchor="middle">Gemeinsame</text>'
     f'\n<text class="z-fett z-weiss" x="{CX}" y="{CY + 15}" text-anchor="middle">Datengrundlage</text>'
