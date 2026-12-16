@@ -88,7 +88,12 @@ quellen:
   - {text: "Next Generation BIM (bSD Verlag 2025), Kapitel 8 Anwendungsfälle zur Datenanreicherung, Abschnitt 8.2 und Tabelle 16"}
   - {text: "BIMcert-Handbuch 2024, Grundlagenwissen openBIM, Abschnitt 3.9 UCM"}
   - {text: "buildingSMART: Use Case Management, Beschreibung der Kernelemente, abgerufen am 10.12.2026", url: "https://ucm.buildingsmart.org/en/use-case-management"}
-  - {text: "ISO 29481-1 Information Delivery Manual, Ausgabestand", pruefen: "zu prüfen"}
+  - {text: "ISO 29481-1:2025 Building information models, Information delivery manual, Part 1: Methodology and format (3. Ausgabe, 2025-11)", url: "https://www.iso.org/standard/88515.html"}
+  - {text: "ISO 29481-3:2022 Information delivery manual, Part 3: Data schema", url: "https://www.iso.org/standard/81261.html"}
+  - {text: "BMVI: Masterplan BIM Bundesfernstraßen, Rahmendokument Steckbriefe der Anwendungsfälle, Version 1.0, 12.10.2021", url: "https://www.bimdeutschland.de/fileadmin/media/Downloads/Download-Liste/Strasse/BIM_RD_Anwendungsfaelle_V1_0_barrierefrei.pdf"}
+  - {text: "BundesBauBlatt 7-8/2025: Das BIM-Portal des Bundes als digitales Fundament", url: "https://www.bundesbaublatt.de/artikel/das-bim-portal-des-bundes-als-digitales-fundament-4268285.html"}
+  - {text: "buildingSMART UCM, Eintrag „Clash Detection“ (BIMSpeed_UC15_MOW), abgerufen am 16.12.2026", url: "https://ucm.buildingsmart.org/use-case-details/2729/en"}
+  - {text: "BIMcert-Handbuch 2024, Abschnitte 3.9.2 bis 3.9.4 (UCM Service, Erarbeitung eines Use Cases, Beispiel Absturzsicherheit)"}
   - {text: "Leitfaden zur Strukturierung und zum Aufbau von BIM-Anwendungen, Bergische Universität Wuppertal", url: "https://dpbb.uni-wuppertal.de/fileadmin/architektur/ib/DPBB/Download-Bereich/BIM-Anwendungen/Leitfaden_zur_Strukturierung_und_Aufbau_von_BIM-Anwendung.pdf"}
   - {text: "Zuordnung der Dimensionen 6D bis 10D: zwei bis drei Beispiele aus Herstellermaterial sammeln und verlinken", pruefen: "zu prüfen"}
   - {text: "Deck 140 Anwendungsfälle und Dimensionen (Folien 5 bis 8, 11, 12, 16) und Deck 060 (Folie 15)"}
@@ -148,7 +153,7 @@ quellen:
     | Steckbriefe der wichtigsten BIM-Anwendungsfälle (2019) | BIM4INFRA2020 im Auftrag des Bundesverkehrsministeriums | Infrastruktur des Bundes | 20 Anwendungsfälle mit Steckbrief |
     | Harmonisierte Liste der Anwendungsfälle mit Mustersteckbrief (Version 2.1, 2022) | BIM Deutschland, nationales Zentrum für die Digitalisierung des Bauwesens | Bundeshochbau, Bundesfernstraßen, Bundeswasserstraßen, Eisenbahn | 21 Anwendungsfälle mit einheitlicher Nummer und eine Vorlage für den Steckbrief |
     | Anwendungsfallsteckbriefe 2.0 (2024) | BIM für Bundesbauten (Bundesverteidigungsministerium und Bundesanstalt für Immobilienaufgaben) | Bundesbauten | 19 Anwendungsfälle in drei Einführungsstufen, Nummern nach der harmonisierten Liste |
-    | Use Case Management (UCM) | buildingSMART International, Betrieb durch das Chapter für Deutschland, Österreich und die Schweiz | international, offen für alle | Einträge nach der Methode IDM mit Prozesskarte und Austauschanforderungen (Abschnitt 4) |
+    | Use Case Management (UCM) | buildingSMART International, entstanden auf Initiative von buildingSMART Switzerland, Betrieb durch das Chapter für Deutschland, Österreich und die Schweiz | international, offen für alle | Einträge nach der Methode IDM mit Prozesskarte und Austauschanforderungen, ausführlich unten im Abschnitt Use Case Management |
     | VDI/DIN EE 2552 Blatt 12.1 und 12.2 | VDI und DIN | Empfehlung für alle Projekte | Keine Liste. Blatt 12.1 legt die Struktur einer Beschreibung fest, Blatt 12.2 die Metadaten für die Suche in Sammlungen wie BIM-Portal und UCM. |
 
     Ein Katalog ersetzt nicht die Festlegung im Projekt. Die Arbeitshilfe für Bundesbauten stellt ausdrücklich fest, dass Steckbriefe allein noch keine Grundlage einer Beauftragung sind. Den genauen Inhalt eines Anwendungsfalls legen AIA und BAP fest.
@@ -170,7 +175,18 @@ quellen:
     | 090 | Genehmigungsprozess | 200 | Nutzung für Betrieb und Erhaltung |
     | 100 | Mengen- und Kostenermittlung | | |
 
-    Quelle: BIM Deutschland, Standard-Anwendungsfälle, Version 2.1 vom 15.02.2022, Tabelle 30. Das Dokument bezeichnet sich als Zwischenergebnis. <span class="pruefen">Neuere Fassung im BIM-Portal zu prüfen</span>
+    Quelle: BIM Deutschland, Standard-Anwendungsfälle, Version 2.1 vom 15.02.2022, Tabelle 30. Das Dokument bezeichnet sich als Zwischenergebnis. Die Liste ist seitdem in Gebrauch geblieben: Das BIM-Portal des Bundes stellt laut BundesBauBlatt 7-8/2025 „21 standardisierte BIM-Anwendungsfälle mit erläuternden Steckbriefen“ bereit.
+
+??? punkt "Seit 2019 wurden Kataloge, Richtlinien und Normen zu Anwendungsfällen schrittweise weiterentwickelt."
+    | Jahr | Stand |
+    | --- | --- |
+    | 2019 | BIM4INFRA2020 veröffentlicht Steckbriefe der wichtigsten Anwendungsfälle für die Infrastruktur. |
+    | 2021 | Der Masterplan BIM Bundesfernstraßen legt im Rahmendokument „Steckbriefe der Anwendungsfälle“ (Version 1.0) acht Anwendungsfälle für Phase I fest: 010, 030, 040, 050, 080, 100, 110, 190. |
+    | 2022 | BIM Deutschland veröffentlicht Mustersteckbrief und harmonisierte Liste (Version 2.1). ISO 29481-3 ergänzt die IDM-Methode um ein Datenschema. VDI/DIN EE 2552 Blatt 12.1 erscheint als Entwurf. |
+    | 2024 | VDI/DIN EE 2552 Blatt 12.2 erscheint als Entwurf. BIM für Bundesbauten veröffentlicht die Anwendungsfallsteckbriefe 2.0. |
+    | 2025 | Das BIM-Portal des Bundes stellt die 21 Anwendungsfälle mit Steckbriefen bereit. ISO 29481-1 erscheint in der dritten Ausgabe. |
+
+    Eine neue Fassung der harmonisierten Liste selbst ist nicht veröffentlicht. Neu sind die Steckbriefe der einzelnen Bereiche, die sich auf die Nummern der Liste beziehen.
 
 ??? punkt "Anwendungsfälle unterscheiden sich darin, wie weit sie in der Praxis verbreitet sind."
     Einige Anwendungsfälle sind in der Praxis etabliert, zum Beispiel Kollisionsprüfung und Mengenermittlung. Andere halten gerade Einzug, zum Beispiel die Variantenuntersuchung. Wieder andere sind Gegenstand der Forschung, zum Beispiel die Einbindung von Sensoren (IoT), die Gebäudeökobilanz und der Rückbau (Next Generation BIM, Abschnitt 8.2). Für ein Projekt ohne BIM-Erfahrung eignen sich etablierte Anwendungsfälle, weil Werkzeuge, Prüfregeln und Erfahrungswerte vorliegen.
@@ -277,6 +293,41 @@ quellen:
     ![Die Prozesskarte zeigt den Anwendungsfall Gebäudehülle in BPMN-Notation. Jede Bahn steht für eine Rolle, jedes Dokumentsymbol für eine Informationslieferung.](bilder/05-prozesskarte-gebaeudehuelle.png)
 
     Quelle: buildingSMART Switzerland, Prozesskarte Use Case Gebäudehülle. <span class="pruefen">Titel und Jahr zu prüfen</span>
+
+??? punkt "Ein Use Case im UCM entspricht im Aufbau einem IDM."
+    Ein Use Case beschreibt einen einzelnen, eng abgegrenzten Anwendungsfall. Ein IDM fasst mehrere thematisch ähnliche Use Cases zusammen. Beide folgen demselben Schema (BIMcert-Handbuch 2024, Abschnitt 3.9.1). Ein Use Case ist generisch formuliert. Er verwendet allgemeine Rollen wie Fachplanung oder Gesamtkoordination und keine Organisation eines bestimmten Projekts.
+
+??? punkt "Ein Use Case entsteht in einem Projektteam und wird von buildingSMART geprüft und veröffentlicht."
+    | Schritt | Inhalt |
+    | --- | --- |
+    | Organisation | Die verantwortliche Organisation stellt eine Projektleitung. Diese legt mit dem Chapter von buildingSMART die Projektorganisation fest. |
+    | Use Case Definition | Die Projektleitung beschreibt Umfang, Ziele und Abgrenzung. |
+    | Prozess | Ein Kernteam von höchstens sechs Fachleuten zeichnet den Ablauf in BPMN und legt die Informationsanforderungen auf Basis von LOIN fest. |
+    | Austauschanforderungen | Das Kernteam ordnet die Anforderungen in Tabellen, die Fachleute lesen können. |
+    | IFC-Zuordnung und IDS | Fachleute ordnen die Anforderungen IFC zu und exportieren sie als IDS. |
+    | Test | Das Team prüft den Use Case an Modellen aus mehreren Programmen. |
+    | Prüfung und Veröffentlichung | buildingSMART prüft den Eintrag formal und veröffentlicht ihn. Für den fachlichen Inhalt bleibt das Projektteam verantwortlich. |
+
+    Quelle: BIMcert-Handbuch 2024, Abschnitt 3.9.4. Nach der Veröffentlichung melden Anwender ihre Erfahrungen über eine Kommentarfunktion an die Verantwortlichen zurück.
+
+??? punkt "Ein Auftraggeber verweist in seinen AIA auf die Use Cases, die er im Projekt fordert."
+    Der Auftraggeber wählt die passenden Use Cases aus und referenziert sie in den AIA. Die Bieter antworten im BAP vor Vertragsschluss, nach der Beauftragung im BAP. Wo nötig, präzisieren AIA und BAP die allgemeinen Anforderungen für das Projekt. Das UCM selbst ist keine Projektplattform. Das Projekt läuft in der CDE und den Werkzeugen des Projekts (BIMcert-Handbuch 2024, Abschnitt 3.9.3).
+
+??? punkt "Beispiel: Der Eintrag „Clash Detection“ zeigt, was ein Use Case enthält und was ihm noch fehlen kann."
+    | Angabe im UCM | Eintrag „Clash Detection“ |
+    | --- | --- |
+    | Kennung | BIMSpeed_UC15_MOW, aus dem EU-Forschungsprojekt BIM-SPEED (Horizon) |
+    | Status | Approved, Reifegrad „Outlook“ |
+    | Veröffentlicht | 31.08.2022 |
+    | Lebenszyklusphase | Coordinated design (and procurement) nach ISO 22263 |
+    | Beschreibung | Regelbasierte Kollisionsprüfung zwischen IFC-Modellen. Die Planenden bestätigen und beheben die gefundenen Kollisionen. |
+    | Austauschanforderungen | Überschrift vorhanden, Inhalt leer |
+    | IDS | nicht vorhanden |
+
+    Der Eintrag ist freigegeben, enthält aber nur zwei der vier Kernelemente. Ein Auftraggeber kann ihn deshalb nicht unverändert in seine AIA übernehmen. Quelle: UCM, abgerufen am 16.12.2026. <span class="pruefen">Stand des Eintrags vor der Lehrveranstaltung prüfen</span>
+
+??? punkt "Ein vollständiges Beispiel aus der Schweiz ist der Use Case „Absturzsicherheit“."
+    Die Suva, die größte Unfallversicherung der Schweiz, hat diesen Use Case mit buildingSMART Switzerland entwickelt. Ein eigenes Fachmodell enthält die Maßnahmen gegen Absturz je Bauphase. Die Planung prüft die Maßnahmen im Modell auf Vollständigkeit. Die Bauunternehmen übernehmen sie in die Arbeitsvorbereitung und nutzen das Modell bei Sicherheitsrundgängen (BIMcert-Handbuch 2024, Abschnitt 3.9.4).
 
 ??? punkt "Der Nutzen liegt in der Wiederverwendung."
     Ein Auftraggeber muss einen Anwendungsfall nicht neu beschreiben, wenn ein geprüfter Eintrag vorliegt. Planungsbüros finden dieselbe Struktur in verschiedenen Projekten wieder. Die Qualität der Einträge ist unterschiedlich. Prüfen Sie vor der Übernahme, ob Status, Herkunft und Detaillierung zum eigenen Projekt passen.
