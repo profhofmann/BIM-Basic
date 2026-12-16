@@ -250,7 +250,7 @@ quellen:
     Die AIA legen das Ergebnis fest, nicht das Werkzeug. „Alle digitalen Liefergegenstände sind in neutralen (nichtproprietären) Datenaustauschformaten zu übergeben“ ist eine Anforderung an das Ergebnis (Muster-AIA, Kapitel 4). Die Vorgabe einer bestimmten Modellierungssoftware schränkt den Wettbewerb ein.
 
 ??? punkt "In Plannerly wird eine Anforderung einmal angelegt und für Planung, Verantwortung und Prüfung genutzt."
-    Das Modul Scope von Plannerly ordnet Bauteilen und Meilensteinen Anforderungen zu. Je Feld lassen sich Geometrie, Merkmale mit Prüfbedingung und Verantwortliche festlegen. Das Modul Verify prüft Modelle gegen diese Anforderungen. Plannerly ist proprietär, ob ein Export als IDS möglich ist, ist zu prüfen.
+    Das Modul Scope von Plannerly ordnet Bauteilen und Meilensteinen Anforderungen zu. Je Feld lassen sich Geometrie, Merkmale mit Prüfbedingung und Verantwortliche festlegen. Das Modul Verify prüft Modelle gegen diese Anforderungen. Plannerly ist proprietär. <span class="pruefen">Ob ein Export als IDS möglich ist, ist zu prüfen.</span>
 
 ??? punkt "Entscheidend ist nicht der Umfang einer Anforderung, sondern ihre Prüfbarkeit."
     BIM 1, Vorlesung 05, Folie 25, nennt das Ziel der Arbeit mit einem Werkzeug wie Plannerly. Ziel ist nicht, möglichst viele Texte einzugeben. Ziel ist:

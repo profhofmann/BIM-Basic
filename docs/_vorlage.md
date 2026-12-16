@@ -154,7 +154,7 @@ Nicht verifizierte Normen, Zahlen und Quellen erhalten einen Prüfvermerk:
 <span class="pruefen">Wortlaut am Normtext zu prüfen</span>
 ```
 
-Prüfvermerke, Prüfangaben an Quellen (`pruefen:`) und Planungshinweise (`foundation.hinweis`) sind interne Vermerke. Der Hook entfernt sie beim Bauen aus den öffentlichen Seiten. Mit `extra.interne_vermerke: true` in der Konfiguration bleiben sie sichtbar. Die Sammelliste für Lehrende erzeugt `python3 werkzeug/vorbehalte.py ZIEL.md`. Interne Hinweise an Lehrende, Planungsvorbehalte und Bearbeitungsvermerke stehen nie als normaler Text auf einer Seite, sondern immer als Prüfvermerk.
+Prüfvermerke, Prüfangaben an Quellen (`pruefen:`) und Planungshinweise (`foundation.hinweis`) sind interne Vermerke. Der Hook entfernt sie beim Bauen aus Kurzform und Langform. Die Gesamtfassung zeigt sie. Die Sammelliste für Lehrende erzeugt `python3 werkzeug/vorbehalte.py ZIEL.md`. Interne Hinweise an Lehrende, Planungsvorbehalte und Bearbeitungsvermerke stehen nie als normaler Text auf einer Seite, sondern immer als Prüfvermerk.
 
 ## Website bauen
 
