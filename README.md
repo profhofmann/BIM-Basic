@@ -22,3 +22,11 @@ mkdocs serve
 ## Schriften
 
 Barlow und Barlow Semi Condensed (SIL Open Font License 1.1) liegen im Ordner `theme/fonts/` und werden von der Website selbst ausgeliefert.
+
+## Website veröffentlichen
+
+Die GitHub Action `.github/workflows/website.yml` baut die Website bei jedem Push auf `main` oder `kurs-entwurf` und veröffentlicht sie über GitHub Pages. Die Studierenden öffnen die Website im Browser und brauchen kein GitHub-Konto. Einmalig ist unter Settings > Pages die Quelle „GitHub Actions“ einzustellen.
+
+## Zwei Kursfassungen
+
+Jede Themenseite trägt im Front Matter `ue` (Umfang in BIM 1) und `foundation` (Termin, Präsenz- und Selbststudienminuten in der Foundation, oder `freiwillig: true`). Der Plankopf zeigt beide Angaben. Die Kursübersicht `docs/index.md` und die Projektaufgabe `docs/projekt/foundation.md` beschreiben die Foundation-Fassung.

@@ -4,6 +4,7 @@ teil: B
 teil_titel: "Ziele, Anwendungsfälle und Informationsmanagement"
 seite: 9
 ue: 3
+foundation: {termin: 2, praesenz: 65, selbststudium: 35, hinweis: "Übung 09 auf 45 min gekürzt"}
 einleitung: >-
   Ein Bauteil braucht im Vorentwurf andere Informationen als in der Ausführungsplanung.
   Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Zweck, Meilenstein und Beteiligtem festlegen.

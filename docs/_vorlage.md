@@ -33,6 +33,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 1
 ue: 2
+foundation: {termin: 1, praesenz: 20, selbststudium: 35, hinweis: "Was in der Foundation in Präsenz bleibt und was ins Selbststudium geht"}
 einleitung: >-
   Zwei bis drei Sätze, die sagen, worum es geht.
 zeichnung: abb/01-linie-koerper-objekt.svg

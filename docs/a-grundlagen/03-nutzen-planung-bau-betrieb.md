@@ -4,6 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 3
 ue: 2
+foundation: {termin: 1, praesenz: 30, selbststudium: 40, hinweis: "Vorführung Solibri 10 min, Übung 03 gekürzt"}
 einleitung: >-
   Ein Konflikt zwischen Lüftungskanal und Unterzug fällt auf der Baustelle auf, obwohl beide Informationen in der Planung vorlagen.
   Diese Einheit zeigt die Folgen eines unzureichenden Informationsmanagements und den Nutzen von BIM für Planungsbüros,

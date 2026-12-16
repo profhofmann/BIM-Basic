@@ -4,6 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 7
 ue: 4
+foundation: {termin: 2, praesenz: 90, selbststudium: 40, hinweis: "Schwerpunkt, Übung 07 und Praxisproblem vollständig"}
 einleitung: >-
   Der BIM-Abwicklungsplan (BAP) beschreibt, wie das Projektteam die Anforderungen der AIA erfüllt. Er legt Rollen,
   Verantwortlichkeiten, Lieferplan und Abläufe fest. Diese Seite zeigt den Weg von den AIA zum BAP, die Verantwortlichkeitsmatrix

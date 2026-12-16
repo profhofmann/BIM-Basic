@@ -39,8 +39,9 @@
       <dl class="felder">
         <div><dt>Kursteil</dt><dd>{{ m.teil|e }} {{ m.teil_titel|e }}</dd></div>
         <div><dt>Seite</dt><dd>{{ '%02d'|format(m.seite) }} von {{ config.extra.seiten_gesamt }}</dd></div>
-        <div><dt>Umfang</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
+        <div><dt>Umfang BIM 1</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
         <div><dt>Lernziele bSI</dt><dd>{% set los = (m.lernziele or [])|selectattr('lo')|map(attribute='lo')|unique|list %}{% if los %}LO {{ los|join(', ')|e }}{% else %}ohne{% endif %}</dd></div>
+        {% if m.foundation %}{% set f = m.foundation %}<div class="breit"><dt>Foundation</dt><dd>{% if f.freiwillig %}freiwillig, {{ f.selbststudium }} min Selbststudium{% else %}Termin {{ f.termin }}, {{ f.praesenz }} min Präsenz, {{ f.selbststudium }} min Selbststudium{% endif %}{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</dd></div>{% endif %}
       </dl>
       {% if m.lernziele %}
       <div class="feld">

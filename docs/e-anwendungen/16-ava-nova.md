@@ -4,6 +4,7 @@ teil: E
 teil_titel: Anwendungsfälle in der Praxis
 seite: 16
 ue: 6
+foundation: {freiwillig: true, selbststudium: 300, hinweis: "Freiwillige Vertiefung, nicht prüfungsrelevant"}
 einleitung: >-
   Kosten aus dem Modell abzuleiten ist der Anwendungsfall, den Marketing gern
   als „5D“ bezeichnet. Diese Einheit führt ihn auf die konkrete Aufgabe

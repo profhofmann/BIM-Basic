@@ -4,6 +4,7 @@ teil: D
 teil_titel: Organisation
 seite: 13
 ue: 3
+foundation: {termin: 3, praesenz: 25, selbststudium: 75, hinweis: "Nur Impuls in Präsenz, Übung 13 im Selbststudium"}
 einleitung: >-
   Software lässt sich an einem Tag installieren, eine neue Arbeitsweise braucht im Büro Monate.
   Diese Einheit zeigt, was ein Planungsbüro für die Einführung von BIM organisieren muss und was öffentliche Auftraggeber verlangen.

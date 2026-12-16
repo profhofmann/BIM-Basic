@@ -4,6 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 5
 ue: 4
+foundation: {termin: 1, praesenz: 75, selbststudium: 40, hinweis: "Schwerpunkt, Übung 05 vollständig, UCM als Lektüre"}
 einleitung: >-
   Der Nutzen von BIM ergibt sich aus vereinbarten Zielen und den Anwendungsfällen, mit denen ein Projekt diese Ziele erreicht.
   Diese Seite leitet aus einem Organisationsziel ein prüfbares BIM-Ziel mit KPI ab, beschreibt Anwendungsfälle nach VDI 2552

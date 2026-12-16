@@ -4,6 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 12
 ue: 3
+foundation: {termin: 3, praesenz: 60, selbststudium: 35, hinweis: "Übung 12 in Solibri auf 45 min gekürzt"}
 einleitung: >-
   Ein Modell ist erst brauchbar, wenn es die vereinbarten Informationen enthält und mit den Fachmodellen abgestimmt ist.
   Diese Einheit zeigt, wie Sie Anforderungen maschinenlesbar beschreiben und ein Modell dagegen prüfen.

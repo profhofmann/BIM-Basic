@@ -3,7 +3,9 @@ title: Projektaufgabe
 ---
 # Projektaufgabe: Grundschule mit Sporthalle
 
-Die Projektaufgabe begleitet den Kurs von Block 1 bis Block 8. Sie wenden die Inhalte der Themenseiten an einem durchgehenden Lehrprojekt an. Jede Gruppe übernimmt dabei zwei Rollen. In der ersten Rolle stellt sie als Auftraggeber die Anforderungen auf. In der zweiten Rolle erfüllt sie als Auftragnehmer die Anforderungen einer anderen Gruppe.
+Diese Seite beschreibt die vollständige Fassung für BIM 1. Für die Foundation mit drei Terminen gilt die [Foundation-Fassung](foundation.md). Lehrprojekt, Rollen, Abgaberegeln und Störungen gelten für beide Fassungen.
+
+Die Projektaufgabe begleitet den Kurs von Block 1 bis Block 8. <span class="pruefen">Zuordnung der Blöcke zu den Semesterwochen von BIM 1 festzulegen</span> Sie wenden die Inhalte der Themenseiten an einem durchgehenden Lehrprojekt an. Jede Gruppe übernimmt dabei zwei Rollen. In der ersten Rolle stellt sie als Auftraggeber die Anforderungen auf. In der zweiten Rolle erfüllt sie als Auftragnehmer die Anforderungen einer anderen Gruppe.
 
 Sie arbeiten mit fünf Werkzeugen, die auch in Projekten eingesetzt werden. Die Werkzeuge folgen aus den Aufgaben des Informationsmanagements. Die Bedienung einzelner Funktionen ist nicht Gegenstand der Bewertung.
 

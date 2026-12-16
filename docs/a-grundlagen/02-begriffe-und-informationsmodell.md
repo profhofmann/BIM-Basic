@@ -4,6 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 2
 ue: 2
+foundation: {termin: 1, praesenz: 35, selbststudium: 35, hinweis: "Übung 02 auf 25 min gekürzt"}
 einleitung: >-
   Ein Bauwerksmodell ist nur ein Teil dessen, was ISO 19650 als Informationsmodell bezeichnet. Dazu gehören auch Pläne,
   Protokolle, Listen und E-Mails. Diese Einheit führt die Begriffe Informationsmodell, Informationscontainer,

@@ -4,6 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 11
 ue: 4
+foundation: {termin: 3, praesenz: 70, selbststudium: 45, hinweis: "Inhalt vorab lesen, Übung 11 auf 45 min gekürzt"}
 einleitung: >-
   „Schicken Sie uns das IFC“ ist in vielen Projekten die einzige Vorgabe zum Datenaustausch.
   Diese Einheit zeigt, was eine IFC-Datei enthält und welche Angaben eine vollständige Vorgabe braucht.

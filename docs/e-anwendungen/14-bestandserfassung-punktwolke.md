@@ -4,6 +4,7 @@ teil: E
 teil_titel: Anwendungsfälle in der Praxis
 seite: 14
 ue: 2
+foundation: {freiwillig: true, selbststudium: 90, hinweis: "Freiwillige Vertiefung, nicht prüfungsrelevant"}
 einleitung: >-
   Ein Umbau beginnt mit der Frage, was tatsächlich gebaut steht. Diese Einheit
   zeigt, wie eine Punktwolke den Bestand erfasst, welche Angaben das

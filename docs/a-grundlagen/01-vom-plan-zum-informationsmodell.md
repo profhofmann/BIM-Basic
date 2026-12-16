@@ -4,6 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 1
 ue: 2
+foundation: {termin: 1, praesenz: 20, selbststudium: 35, hinweis: "Inhalt vorab lesen, Übung 01 in Präsenz"}
 einleitung: >-
   Eine CAD-Linie zeigt eine Wand. Ein Objekt im Bauwerksinformationsmodell ist eine Wand
   und kennt ihr Material, ihre Dicke und ihre Feuerwiderstandsklasse. Diese Einheit zeigt,

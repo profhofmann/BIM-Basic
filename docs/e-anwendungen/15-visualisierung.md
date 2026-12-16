@@ -4,6 +4,7 @@ teil: E
 teil_titel: Anwendungsfälle in der Praxis
 seite: 15
 ue: 2
+foundation: {freiwillig: true, selbststudium: 90, hinweis: "Freiwillige Vertiefung, nicht prüfungsrelevant"}
 einleitung: >-
   Visualisierung ist für viele Büros der erste Anwendungsfall, den sie mit
   einem Bauwerksmodell umsetzen. Diese Einheit behandelt Visualisierung als
