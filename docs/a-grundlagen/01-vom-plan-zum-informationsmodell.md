@@ -243,6 +243,8 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 ??? punkt "Im modellbasierten Prozess zeigt die nächste Prüfung die Kollision."
     Jede Fachplanung erstellt ein eigenes Fachmodell. Die BIM-Koordination ist die Rolle, die diese Fachmodelle regelmäßig in einem Koordinationsmodell zusammenführt und prüft. Die Kollision zwischen Schacht und Unterzug wird als Meldung an TGA-Planung und Tragwerksplanung adressiert.
 
+    Auch in der 2D-Planung kann die Kollision auffallen, etwa wenn die Tragwerksplanung den TGA-Plan mit ihrem Schalplan überlagert. Das hängt aber davon ab, dass jemand zum richtigen Zeitpunkt den richtigen Plan prüft. Eine Eigenprüfung der Fachplanung am eigenen Modell und eine automatische Kollisionsprüfung zwischen den Fachmodellen gibt es im 2D-Prozess nicht.
+
     ![Deckenaufsicht mit Unterzug. Der neue Schacht überschneidet den Unterzug, die Überschneidung ist als Kollision markiert.](abb/01-kollision.svg){.abb}
 
 ## Übung 01: Definitionen von BIM vergleichen {.uebung data-zeit="60" data-art="Übung" data-dauer="ca. 15 min, Einzelarbeit"}
