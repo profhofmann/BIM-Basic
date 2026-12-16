@@ -43,12 +43,12 @@ quiz:
       - {text: "Teil 5", richtig: true, rueck: "Teil 5 behandelt schutzbedürftige Informationen und Sicherheitsmaßnahmen."}
       - {text: "Teil 6", rueck: "Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit."}
   - lo: "1.5"
-    frage: Welche Aussage beschreibt die Reifegradstufen nach ISO 19650-1 zutreffend?
+    frage: Welche Aussage beschreibt die Reifestadien von BIM (Stage 0 bis 3) zutreffend?
     antworten:
-      - {text: "Die Stufen beschreiben die Detaillierung der Geometrie eines Modells.", rueck: "Die Detaillierung beschreibt die Informationstiefe (Seite 09)."}
-      - {text: "Die Stufen beschreiben, wie weit Standards, Technologie und Geschäftsprozesse des Informationsmanagements digitalisiert und integriert sind.", richtig: true, rueck: "Die Norm stellt die Stufen mit diesen drei Ebenen dar."}
-      - {text: "Die Stufen entsprechen den Leistungsphasen der HOAI.", rueck: "Die Stufen haben keinen Bezug zur HOAI."}
-      - {text: "Die Stufen sind für öffentliche Auftraggeber verbindlich vorgeschrieben.", rueck: "Die Norm beschreibt die Stufen als Einordnungshilfe, nicht als Pflicht."}
+      - {text: "Die Stadien beschreiben die Detaillierung der Geometrie eines Modells.", rueck: "Das verwechselt die Reifestadien von BIM mit den Detaillierungsstufen von Bauteilen (Seite 09)."}
+      - {text: "Die Stadien beschreiben, wie strukturiert und kollaborativ Informationen ausgetauscht werden, von 2D-Dateien bis zum vernetzten Modell-Ökosystem.", richtig: true, rueck: "Stage 2 entspricht dem kollaborativen Arbeiten nach ISO 19650."}
+      - {text: "Die Stadien entsprechen den Leistungsphasen der HOAI.", rueck: "Die Stadien haben keinen Bezug zur HOAI."}
+      - {text: "Die Stadien sind die acht Aktivitäten aus ISO 19650-2.", rueck: "Stage 0 bis 3 sind ein Reifegradmodell, keine Prozessschritte."}
   - lo: "2.3"
     frage: Wodurch erhält ISO 19650 in einem Planungsvertrag Verbindlichkeit?
     antworten:
@@ -83,7 +83,9 @@ quellen:
 ## Einstieg: Was fordert die Ausschreibung? {data-zeit="0" data-art="Einstieg"}
 
 ??? punkt "Ein öffentlicher Auftraggeber schreibt Objektplanung „mit BIM nach ISO 19650 und VDI 2552“ aus."
-    Die Bekanntmachung nennt zwei Regelwerke mit zusammen über 20 Teilen und Blättern. Welche Teile gelten und was sie regeln, steht nicht in der Bekanntmachung. Notieren Sie, welche Fragen Sie vor der Abgabe eines Angebots klären müssen.
+    Die Bekanntmachung nennt zwei Regelwerke mit zusammen über 20 Teilen und Blättern. Welche Teile gelten und was sie regeln, steht nicht in der Bekanntmachung. Formulieren Sie zu zweit drei Fragen, die Sie dem Auftraggeber vor der Abgabe eines Angebots stellen würden. Übung 04 greift Ihre Fragen wieder auf.
+
+    Mögliche Fragen sind: Welche Teile der ISO 19650 und welche Blätter der VDI 2552 gelten, in welchem Ausgabestand? Liegen Auftraggeber-Informationsanforderungen vor? Welche Anwendungsfälle sind gefordert?
 
 ??? punkt "Der Verweis auf eine Normenreihe ersetzt keine Anforderung."
     Ein Angebot lässt sich erst kalkulieren, wenn klar ist, welche Informationen wann und in welcher Form zu liefern sind. Diese Angaben stehen in den Auftraggeber-Informationsanforderungen (Seite 06). Die Normen legen den Rahmen fest, in dem diese Anforderungen formuliert werden.
@@ -197,7 +199,7 @@ quellen:
 Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
 
 ??? punkt "Material"
-    Ein Architekturbüro bereitet ein Angebot für die Ausschreibung aus dem Einstieg vor. Im Büro werden sechs Fragen gesammelt:
+    Ein Architekturbüro bereitet ein Angebot für die Ausschreibung aus dem Einstieg vor. Im Büro werden sechs Fragen gesammelt. Vergleichen Sie sie vor der Bearbeitung mit Ihren drei Fragen aus dem Einstieg.
 
     | Nr. | Frage des Büros |
     | --- | --- |
@@ -212,7 +214,7 @@ Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
 | --- | --- | --- |
 | a | Ordnen Sie jeder Frage das Regelwerk und den Teil oder das Blatt zu, das die Frage beantwortet. | Sechs Zuordnungen mit Teil oder Blatt |
 | b | Begründen Sie die Zuordnung zu Frage 3 und Frage 4 in je einem Satz. | Zwei Begründungssätze |
-| c | Ordnen Sie die Arbeitsweise des Büros einer Reifegradstufe nach ISO 19650-1 zu. Das Büro modelliert in Revit und verschickt Pläne als PDF per E-Mail. | Eine Stufe mit Begründung |
+| c | Ordnen Sie die Arbeitsweise des Büros einem Reifestadium von BIM (Stage 0 bis 3) zu. Das Büro modelliert in Revit und verschickt Pläne als PDF per E-Mail. | Ein Stadium mit Begründung |
 | d | Formulieren Sie den Verweis auf ISO 19650 so, dass er im Vertrag eindeutig ist. | Ein Satz mit Teil und Ausgabestand |
 
 ??? punkt loesung "Musterlösung"
@@ -236,7 +238,7 @@ Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
 
     **Teil c**
 
-    Stufe 1. Das Büro arbeitet modellbasiert, tauscht aber Dateien ohne gemeinsame Regeln und ohne gemeinsame Datenumgebung aus.
+    Stage 1. Das Büro arbeitet modellbasiert mit eigenen Standards, tauscht aber PDF-Pläne per E-Mail aus. Gemeinsame Datenumgebung, Status und Kollaboration fehlen, deshalb ist Stage 2 nicht erreicht. Stage 0 ist ebenfalls vertretbar, wenn begründet wird, dass der Austausch nur aus unstrukturierten 2D-Dateien besteht.
 
     **Teil d**
 
@@ -248,7 +250,7 @@ Die Übung prüft die Lernziele 1.3, 1.5 und 2.3.
     | --- | --- | --- |
     | a | 6 | Je richtige Zuordnung 1 Punkt |
     | b | 2 | Je Begründung 1 Punkt |
-    | c | 2 | 1 Punkt Stufe, 1 Punkt Begründung |
+    | c | 2 | 1 Punkt Stadium, 1 Punkt Begründung |
     | d | 2 | 1 Punkt Teil, 1 Punkt Ausgabestand |
     | Summe | 12 | Bestanden ab 7 Punkten |
 
