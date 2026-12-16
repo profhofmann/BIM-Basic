@@ -22,7 +22,7 @@ ablauf:
   - {start: 25, dauer: 20, titel: "Status, Revision und Freigabe"}
   - {start: 45, dauer: 10, titel: "Prüfung vor dem Statuswechsel"}
   - {start: 55, dauer: 15, titel: "Informationssicherheit"}
-  - {start: 70, dauer: 10, titel: "Praxisproblem: Das Modell liegt 5.500 km entfernt"}
+  - {start: 70, dauer: 10, titel: "Praxisproblem: Das Modell in falscher Lage"}
   - {start: 80, dauer: 45, titel: "Übung 08", art: uebung}
   - {start: 125, dauer: 10, titel: "Quiz"}
 unterlagen:
@@ -169,7 +169,7 @@ quellen:
 ??? punkt "Informationssicherheit ist von Datenschutz zu unterscheiden."
     Datenschutz schützt personenbezogene Daten, zum Beispiel Namen und Kontaktdaten in Beteiligtenlisten. Informationssicherheit nach ISO 19650-5 schützt das Bauwerk und seine Nutzer. Beide Anforderungen gelten nebeneinander.
 
-## Beispiel aus der Baupraxis: Das Modell liegt 5.500 km entfernt {data-zeit="70" data-art="Beispiel"}
+## Beispiel aus der Baupraxis: Das Modell in falscher Lage {data-zeit="70" data-art="Beispiel"}
 
 ??? punkt praxis "Praxisproblem: Das TGA-Modell erscheint im Koordinationsmodell nicht neben dem Architekturmodell."
     **Befund.** In Dalux lädt das Modell, ist in der Gesamtansicht aber nicht sichtbar. In Solibri zeigt der Dialog Modellpositionen weit voneinander entfernte Modelle. Die Kollisionsprüfung meldet keine Kollision. Das Ergebnis wirkt gut und ist falsch.

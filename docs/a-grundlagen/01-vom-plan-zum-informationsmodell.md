@@ -226,9 +226,9 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     ![Fünf Projektbeteiligte sind über eine gemeinsame Datengrundlage in der Mitte verbunden. Es entstehen fünf Verbindungen.](abb/01-datengrundlage.svg){.abb}
 
-## Beispiel aus der Baupraxis: Der verlegte Lüftungsschacht {data-zeit="50" data-art="Beispiel"}
+## Beispiel aus der Baupraxis: Der Lüftungsschacht {data-zeit="50" data-art="Beispiel"}
 
-??? punkt "Die TGA-Planung verlegt in Leistungsphase 5 einen Lüftungsschacht um 60 cm."
+??? punkt "Die TGA-Planung verschiebt in Leistungsphase 5 einen Lüftungsschacht um 60 cm."
     Der Schacht mit 80 cm auf 60 cm rückt näher an einen Unterzug. Die neue Lage schneidet den Unterzug auf 25 cm Tiefe. Die TGA-Planung bemerkt das nicht, weil der Unterzug in ihrem Plan nicht dargestellt ist.
 
     ![Deckenaufsicht mit Unterzug. Der Schacht liegt zunächst frei neben dem Unterzug und wird um 60 cm in Richtung des Unterzugs verschoben.](abb/01-schacht.svg){.abb}
