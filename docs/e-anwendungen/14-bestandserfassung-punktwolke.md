@@ -143,8 +143,6 @@ quellen:
 
 ## Verfahren der Punktwolkenerzeugung {data-zeit="10" data-art="Inhalt"}
 
-In der Foundation ist dieser Abschnitt Pflicht.
-
 ??? punkt "Eine Punktwolke ist eine Menge gemessener Punkte und noch kein Modell."
     Jeder Punkt trägt Koordinaten im Raum. Viele Verfahren speichern zusätzlich Farbe oder Intensität. Die Punktwolke enthält keine Wände und keine Decken. Diese Bauteile entstehen erst, wenn Sie auf der Punktwolke modellieren.
 
@@ -161,17 +159,17 @@ In der Foundation ist dieser Abschnitt Pflicht.
 ??? punkt "Mobiles LiDAR in Tablets und Smartphones liefert schnelle, aber ungenaue Punktwolken."
     LiDAR (Light Detection and Ranging) ist eine lasergestützte Vermessungstechnologie. Man unterscheidet Rotations-LiDAR und Festkörper-LiDAR (Deck 070, Folie 9). Einige Tablets und Smartphones besitzen einen LiDAR-Sensor mit wenigen Metern Reichweite. Apps erzeugen damit in Minuten eine Punktwolke eines Raums. Die Abweichungen liegen im Zentimeterbereich und wachsen mit der Raumgröße <span class="pruefen">zu prüfen</span>. Das Verfahren eignet sich für Raumbuch, Vorentwurf und Dokumentation, nicht für Ausführungsmaße.
 
+    Deck 070, Folie 11, zeigt den Scan einer Punktwolke live mit einem LiDAR-fähigen iPhone. Geeignete Apps sind zum Beispiel Scaniverse und Polycam.
+
     | Verfahren | Genauigkeit (Richtwert) | Aufwand | Typischer Einsatz |
     | --- | --- | --- | --- |
     | Terrestrischer Laserscan | mm bis 1 cm | hoch | Bestandsmodell für Umbau, Fertigung |
     | Photogrammetrie mit Drohne | 1 bis 5 cm | mittel | Dach, Fassade, Gelände |
     | Mobiles LiDAR (Smartphone) | 1 bis 5 cm | gering | Raumaufnahme, Vorentwurf |
 
-    Die Richtwerte stammen aus Deck 070 und sind <span class="pruefen">zu prüfen</span>. Maßgeblich ist die Angabe des Vermessungsbüros für das konkrete Projekt.
+    Die Richtwerte stammen aus Deck 070. <span class="pruefen">Richtwerte zu prüfen</span> Maßgeblich ist die Angabe des Vermessungsbüros für das konkrete Projekt.
 
 ## Genauigkeit und Leistungsbeschreibung {data-zeit="25" data-art="Inhalt"}
-
-In der Foundation ist dieser Abschnitt Pflicht.
 
 ??? punkt "Die erforderliche Genauigkeit folgt aus dem Zweck der Erfassung."
     Für eine Machbarkeitsstudie genügen wenige Zentimeter. Für vorgefertigte Fassadenelemente sind Millimeter nötig. Eine höhere Genauigkeit als nötig erhöht die Kosten, ohne die Planung zu verbessern. Deshalb beschreiben Sie zuerst den Zweck und leiten daraus die Genauigkeit ab.
@@ -239,7 +237,7 @@ In der Foundation ist dieser Abschnitt Pflicht.
 
     **Teil b.** Die Datei liegt im Format E57 vor und lässt sich öffnen. Bewertet wird die Vollständigkeit: Boden und Decke müssen an beiden Messstellen erfasst sein.
 
-    **Teil c.** Für die bereitgestellte Punktwolke gelten diese Werte: Messstelle 1 (Fensterseite) 2,98 m, Messstelle 2 (Flurseite) 3,01 m <span class="pruefen">zu prüfen</span>, nach Testlauf mit der Datei einzutragen. Bei eigenem Scan sind die Werte individuell. Der Screenshot zeigt den Schnitt mit Bemaßung zwischen Bodenpunkt und Deckenpunkt.
+    **Teil c.** Für die bereitgestellte Punktwolke gelten diese Werte: Messstelle 1 (Fensterseite) 2,98 m, Messstelle 2 (Flurseite) 3,01 m <span class="pruefen">zu prüfen, nach Testlauf mit der Datei einzutragen</span>. Bei eigenem Scan sind die Werte individuell. Der Screenshot zeigt den Schnitt mit Bemaßung zwischen Bodenpunkt und Deckenpunkt.
 
     **Teil d.** Beispiel für ein vollständiges Messprotokoll:
 

@@ -216,8 +216,28 @@ def on_files(files, config):
     return files
 
 
+# Interne Vermerke (Prüfvermerke, Planungshinweise) erscheinen nicht auf den
+# öffentlichen Seiten. Mit extra.interne_vermerke: true bleiben sie sichtbar,
+# zum Beispiel für eine Fassung für Lehrende. Die Sammelliste erzeugt
+# werkzeug/vorbehalte.py.
+PRUEFVERMERK = re.compile(r'[ \t]*<span class="pruefen">[^<]*</span>')
+
+
+def _interne_vermerke(markdown, page, config):
+    if (config.get("extra") or {}).get("interne_vermerke"):
+        return markdown
+    for q in page.meta.get("quellen") or []:
+        if isinstance(q, dict):
+            q.pop("pruefen", None)
+    f = page.meta.get("foundation")
+    if isinstance(f, dict):
+        f.pop("hinweis", None)
+    return PRUEFVERMERK.sub("", markdown)
+
+
 def on_page_markdown(markdown, page, config, files):
     markdown = _kursform(markdown, page, config)
+    markdown = _interne_vermerke(markdown, page, config)
     if "seite" in page.meta:
         nr = NUMMERN.get(_alte_nummer(page.meta), "")
         page.meta["nr"] = nr

@@ -105,7 +105,7 @@ quellen:
 ??? punkt "Dateiablage ist nicht gleich Datenraum."
     Deck 130, Folien 24 und 25: Beim Datenaustausch mit CDE werden die Daten zentral auf einem Server gehalten, und jede Software kann darauf zugreifen. Jede Disziplin arbeitet mit dem eigenen Werkzeug am selben Datenbestand. Die Lösung ist eine zentralisierte Datenhaltung.
 
-    Initiativen für offene und öffentliche CDE sind openCDE von buildingSMART, ARKO der Bayerischen Architektenkammer und die planen-bauen 4.0 GmbH. Als Zukunft nennt die Folie KI-Anwendungen, die über RAG (Retrieval-Augmented Generation) und MCP-Server (Model Context Protocol) auf die Daten zugreifen (Seite 13). Die Folie schreibt „RAC“; gemeint ist vermutlich RAG.
+    Initiativen für offene und öffentliche CDE sind openCDE von buildingSMART, ARKO der Bayerischen Architektenkammer und die planen-bauen 4.0 GmbH. Als Zukunft nennt die Folie KI-Anwendungen, die über RAG (Retrieval-Augmented Generation) und MCP-Server (Model Context Protocol) auf die Daten zugreifen (Seite 13). <span class="pruefen">Folie schreibt „RAC“, vermutlich RAG gemeint</span>
 
 ??? punkt "Ein Informationscontainer ist in der Praxis im Prinzip eine Datei."
     DIN EN ISO 19650-1:2019-08, Abschnitt 3.3.12, definiert den Informationscontainer als „benannte persistente Zusammenstellung von Informationen, die innerhalb einer Datei, eines Systems oder einer Anwendungsspeicherhierarchie abrufbar sind“. BIM 2, Vorlesung 02, Folie 22, erläutert:

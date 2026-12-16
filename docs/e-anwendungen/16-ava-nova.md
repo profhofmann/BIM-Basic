@@ -131,9 +131,9 @@ begriffe:
     text: Übernahme von Flächen, Volumen, Längen und Stückzahlen aus den Bauteilen eines Modells.
 quellen:
   - text: Deck 200 AVA und BIM (Stand 14.04.2025)
-  - text: DIN 276:2018-12, Kosten im Bauwesen (Ausgabe zu prüfen)
+  - text: DIN 276:2018-12, Kosten im Bauwesen
     pruefen: zu prüfen
-  - text: NOVA AVA, Herstellerdokumentation zum IFC-Import (IFC-Version und Hochschulzugang zu prüfen)
+  - text: NOVA AVA, Herstellerdokumentation zum IFC-Import
     url: https://www.avanova.de
     pruefen: zu prüfen
   - text: baulinks (2019), IFC-Zertifizierung NOVA AVA
@@ -230,15 +230,15 @@ quellen:
     **Abhilfe.** Sie prüfen Lage und Größenordnung der Mengen in Solibri vor dem Import. Nach dem Import vergleichen Sie eine bekannte Menge, zum Beispiel die BGF, mit dem Wert aus dem Modell.
 
 ??? punkt "Solibri prüft das Modell vor der Übernahme mit Regeln."
-    Solibri öffnet das IFC-Modell und prüft es mit Regelsätzen. Regeln finden doppelte Bauteile, fehlende Eigenschaften und Bauteile ohne Geschoss. Mit der Informationsauswertung (Information Takeoff) zählen Sie Bauteile je Klasse und summieren Mengen <span class="pruefen">zu prüfen</span>, Bezeichnung in der aktuellen Version. Diese Zahlen dienen später als Kontrolle für den Import in die AVA.
+    Solibri öffnet das IFC-Modell und prüft es mit Regelsätzen. Regeln finden doppelte Bauteile, fehlende Eigenschaften und Bauteile ohne Geschoss. Mit der Informationsauswertung (Information Takeoff) zählen Sie Bauteile je Klasse und summieren Mengen <span class="pruefen">zu prüfen, Bezeichnung in der aktuellen Version</span>. Diese Zahlen dienen später als Kontrolle für den Import in die AVA.
 
 ## Ablauf in NOVA AVA {data-zeit="60" data-art="Beispiel"}
 
 ??? punkt "NOVA AVA ist eine Webanwendung mit Modellansicht."
-    NOVA AVA läuft im Browser und benötigt keine lokale Installation. Das IFC-Modell wird in das Projekt geladen und im Viewer dargestellt. Bauteile und Mengen erscheinen in einer Liste neben dem Modell. Die IFC-Zertifizierung bezog sich 2019 auf IFC2x3. Ob der aktuelle Stand IFC4 importiert, ist <span class="pruefen">zu prüfen</span>.
+    NOVA AVA läuft im Browser und benötigt keine lokale Installation. Das IFC-Modell wird in das Projekt geladen und im Viewer dargestellt. Bauteile und Mengen erscheinen in einer Liste neben dem Modell. Die IFC-Zertifizierung bezog sich 2019 auf IFC2x3. <span class="pruefen">Ob der aktuelle Stand IFC4 importiert, ist zu prüfen.</span>
 
 ??? punkt "Die Zuordnung verbindet Bauteile mit Kostenelementen."
-    Sie wählen im Modell oder in der Liste eine Gruppe gleichartiger Bauteile aus. Dieser Gruppe ordnen Sie ein Kostenelement zu. Die Auswahl gelingt über Filter auf IFC-Klasse und Eigenschaften. Eine Regel wie „IfcWall mit IsExternal = wahr → Außenwand Mauerwerk“ lässt sich beim nächsten Planstand wiederverwenden <span class="pruefen">zu prüfen</span>, Funktionsumfang in NOVA AVA.
+    Sie wählen im Modell oder in der Liste eine Gruppe gleichartiger Bauteile aus. Dieser Gruppe ordnen Sie ein Kostenelement zu. Die Auswahl gelingt über Filter auf IFC-Klasse und Eigenschaften. Eine Regel wie „IfcWall mit IsExternal = wahr → Außenwand Mauerwerk“ lässt sich beim nächsten Planstand wiederverwenden <span class="pruefen">zu prüfen, Funktionsumfang in NOVA AVA</span>.
 
 ??? punkt "Die Kostenschätzung entsteht als Auswertung nach Kostengruppen."
     NOVA AVA summiert die Kosten der Kostenelemente je Kostengruppe. Sie ergänzen Pauschalen für Kosten ohne Bauteil. Die Auswertung exportieren Sie als PDF. Die Schrittanleitung mit Menüpfaden liegt als eigenes Dokument bei der Übung, weil sich die Oberfläche mit jeder Version ändert.
@@ -255,8 +255,8 @@ quellen:
     - Übungsmodell Mehrfamilienhaus `assets/uebung-16-mfh.ifc` (IFC4 oder IFC2x3, je nach Importfähigkeit von NOVA AVA <span class="pruefen">zu prüfen</span>)
     - Solibri (Hochschullizenz) mit dem Regelsatz `assets/uebung-16-regeln.cset`
     - NOVA AVA mit Projektvorlage und Kostenelementkatalog `assets/uebung-16-kostenelemente.xlsx`
-    - Schrittanleitung NOVA AVA `assets/uebung-16-anleitung.pdf` (wird nach Testlauf erstellt)
-    - BGF des Übungsmodells: 640 m² (<span class="pruefen">zu prüfen</span>, aus Übungsmodell zu übernehmen)
+    - Schrittanleitung NOVA AVA `assets/uebung-16-anleitung.pdf` <span class="pruefen">wird nach Testlauf erstellt</span>
+    - BGF des Übungsmodells: 640 m² <span class="pruefen">zu prüfen, aus Übungsmodell zu übernehmen</span>
     - Referenzwert KG 300: wird von der Lehrperson vorgegeben
 
 | Teil | Aufgabe | Erwartetes Ergebnis |
@@ -270,7 +270,7 @@ quellen:
 | g | Nennen Sie zwei Kostenanteile, die Sie nicht aus dem Modell ableiten konnten, und geben Sie an, wie Sie sie berücksichtigt haben. | Zwei Kostenanteile mit Vorgehen |
 
 ??? punkt loesung "Musterlösung"
-    Die Musterlösung beruht auf dem Übungsmodell. Alle Zahlenwerte sind nach dem Testlauf mit dem endgültigen Modell zu bestätigen <span class="pruefen">zu prüfen</span>.
+    Die Musterlösung beruht auf dem Übungsmodell. <span class="pruefen">Alle Zahlenwerte sind nach dem Testlauf mit dem endgültigen Modell zu bestätigen.</span>
 
     **Teil a.** Das Übungsmodell enthält absichtlich diese Mängel:
 
@@ -283,7 +283,7 @@ quellen:
 
     Drei der vier Mängel genügen für die volle Punktzahl. Andere zutreffende Mängel sind gleichwertig, wenn Bauteil und Auswirkung stimmen.
 
-    **Teil b.** Erwartete Anzahl im Übungsmodell (Werte nach Testlauf einzutragen):
+    **Teil b.** Erwartete Anzahl im Übungsmodell <span class="pruefen">Werte nach Testlauf einzutragen</span>:
 
     | Klasse | Anzahl |
     | --- | --- |

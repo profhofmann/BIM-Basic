@@ -78,7 +78,7 @@ begriffe:
 quellen:
   - {text: "DIN EN ISO 19650-2:2019-08, Abschnitte 5.3 (Angebot, BAP vor Beauftragung, Bewertung der Fähigkeiten) und 5.4 (Beauftragung, detaillierte Verantwortlichkeitsmatrix, TIDP, MIDP)", pruefen: "zu prüfen"}
   - {text: "DIN EN ISO 19650-2:2019-08, Anhang A Verantwortlichkeitsmatrix für Aufgaben des Informationsmanagements", pruefen: "zu prüfen"}
-  - {text: "VDI 2552 Blatt 10:2021-02, Aufbau des BAP; ob das Blatt eine Verantwortlichkeitsmatrix vorsieht, ist am Normtext zu prüfen", url: "https://vdi.de/richtlinien/details/vdi-2552-blatt-10-building-information-modeling-employers-information-requirements-eir-and-bim-execution-plan-bep", pruefen: "zu prüfen"}
+  - {text: "VDI 2552 Blatt 10:2021-02, Aufbau des BAP", url: "https://vdi.de/richtlinien/details/vdi-2552-blatt-10-building-information-modeling-employers-information-requirements-eir-and-bim-execution-plan-bep", pruefen: "zu prüfen"}
   - {text: "BIM für Bundesbauten: Arbeitshilfe Muster-BAP", url: "https://fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/BIM_AH_Muster-BAP.pdf"}
   - {text: "BIM für Bundesbauten: Arbeitshilfe Muster-AIA, Kapitel 5.2 BIM-Rollen", url: "https://fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/BIM_AH_Muster-AIA.pdf"}
   - {text: "Baustein RACI aus Uebergabe-BIM-Basic.md (Stand 08.12.2026)"}
@@ -176,7 +176,7 @@ quellen:
 
     Ist nicht eindeutig geregelt, ob aktiv geholt oder geliefert wird, entstehen Lücken. Der BAP legt deshalb je Datentyp und Lieferzeitpunkt fest, welche Seite verantwortlich ist. Die Folie verweist auf den KPI Termintreue von mindestens 95 % (Seite 05).
 
-    Hinweis zur Folie: Die Folie ordnet die Verantwortung für den MIDP dem BIM-Management beziehungsweise dem Informationsmanagement des Auftraggebers zu. Nach DIN EN ISO 19650-2:2019-08, Abschnitt 5.4.5, aggregiert der federführende Informationsbereitsteller, also die Auftragnehmerseite, die TIDP der Aufgabenteams zum MIDP des Bereitstellungsteams. Im deutschen Sprachgebrauch übernimmt das in der Regel die BIM-Gesamtkoordination. Die Begriffe Hol- und Bringschuld stammen aus dem deutschen Vertragsrecht und sind keine Begriffe der ISO 19650 <span class="pruefen">zu prüfen</span>.
+    Nach DIN EN ISO 19650-2:2019-08, Abschnitt 5.4.5, aggregiert der federführende Informationsbereitsteller, also die Auftragnehmerseite, die TIDP der Aufgabenteams zum MIDP des Bereitstellungsteams. Im deutschen Sprachgebrauch übernimmt das in der Regel die BIM-Gesamtkoordination. <span class="pruefen">Hinweis zur Folie: VL07 F16 ordnet den MIDP dem BIM-Management bzw. Informationsmanagement des AG zu; nach ISO 19650-2, 5.4.5, Auftragnehmerseite. Hol-/Bringschuld sind keine Begriffe der ISO 19650, zu prüfen.</span>
 
 ??? punkt "In Plannerly wird der BAP als strukturierter Online-Plan geführt."
     Das Modul Docs erzeugt AIA und BAP aus Vorlagen. Jeder Abschnitt trägt einen Status (In Progress, Shared, Published), der den Status der CDE nachbildet. Änderungen sind im Versionsverlauf nachvollziehbar. Gegenüber einer Word-Datei lässt sich so erkennen, welcher Abschnitt abgestimmt ist.

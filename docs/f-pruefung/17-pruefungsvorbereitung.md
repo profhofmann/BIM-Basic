@@ -69,7 +69,7 @@ quiz:
     antworten:
       - text: Auf Stufe 2
         richtig: true
-        rueck: Seite 04. Die Bezeichnung der Stufen ist am Normtext zu prüfen.
+        rueck: Seite 04.
       - text: Auf Stufe 0
         rueck: Stufe 0 beschreibt unstrukturierte, analoge Information. Seite 04.
       - text: Auf Stufe 4
@@ -296,7 +296,7 @@ quellen:
     | 5 | Einführung und Organisation | 08, 13 |
 
 ??? punkt "Die Prüfung besteht aus Auswahlfragen mit einer richtigen Antwort."
-    Die Prüfung wird online über die Plattform von buildingSMART abgelegt. Fragenzahl, Bearbeitungszeit und Bestehensgrenze legt der jeweilige Prüfungsanbieter fest <span class="pruefen">zu prüfen</span>, aktuelle Angaben von buildingSMART Deutschland bzw. ByAK. Eine nicht bestandene Prüfung kann nach Angaben einzelner Anbieter nur mit einem neuen Prüfungszugang wiederholt werden <span class="pruefen">zu prüfen</span>.
+    Die Prüfung wird online über die Plattform von buildingSMART abgelegt. Fragenzahl, Bearbeitungszeit und Bestehensgrenze legt der jeweilige Prüfungsanbieter fest <span class="pruefen">zu prüfen, aktuelle Angaben von buildingSMART Deutschland oder ByAK</span>. Eine nicht bestandene Prüfung kann nach Angaben einzelner Anbieter nur mit einem neuen Prüfungszugang wiederholt werden <span class="pruefen">zu prüfen</span>.
 
 ??? punkt "Lesen Sie jede Frage zweimal und achten Sie auf Verneinungen."
     Viele Fragen enthalten Formulierungen wie „Welche Aussage trifft nicht zu?“. Streichen Sie zuerst die Antworten, die sicher falsch sind. Bleiben zwei Antworten übrig, wählen Sie die Antwort, die dem Wortlaut der Norm am nächsten kommt. Begriffe wie PIM, AIM, AIA und BAP verwenden die Prüfungsfragen in der Bedeutung des LOF.
@@ -314,7 +314,7 @@ quellen:
 | c | Nennen Sie für jedes Modul mit weniger als 70 % richtigen Antworten die Themenseiten, die Sie wiederholen. | Liste der Module mit zugehörigen Seiten |
 
 ??? punkt loesung "Musterlösung"
-    **Teil a.** Lösungsschlüssel. Die richtige Antwort ist in jeder Frage die erste Antwort im Front Matter. Die Website mischt die Reihenfolge bei der Anzeige <span class="pruefen">zu prüfen</span>, Funktion der Vorlage.
+    **Teil a.** Lösungsschlüssel. Die richtige Antwort ist in jeder Frage die erste Antwort im Front Matter. Die Website mischt die Reihenfolge bei der Anzeige <span class="pruefen">zu prüfen, Funktion der Vorlage</span>.
 
     | Modul | Fragen | Lernziele |
     | --- | --- | --- |
@@ -326,7 +326,7 @@ quellen:
 
     Modul 4 enthält fünf Fragen, Modul 5 drei Fragen. Für die Auswertung je Modul rechnen Sie den Anteil richtiger Antworten in Prozent.
 
-    **Teil b.** Die Punktzahl je Modul ist die Zahl der richtigen Antworten. Die Gesamtpunktzahl liegt zwischen 0 und 20. Als Orientierung gelten 14 richtige Antworten (70 %) als ausreichende Vorbereitung <span class="pruefen">zu prüfen</span>, Bestehensgrenze der Foundation-Prüfung.
+    **Teil b.** Die Punktzahl je Modul ist die Zahl der richtigen Antworten. Die Gesamtpunktzahl liegt zwischen 0 und 20. Als Orientierung gelten 14 richtige Antworten (70 %) als ausreichende Vorbereitung <span class="pruefen">zu prüfen, Bestehensgrenze der Foundation-Prüfung</span>.
 
     **Teil c.** Die Seiten ergeben sich aus der Tabelle im Abschnitt „Ablauf und Format der Prüfung“. Beispiel: Modul 3 mit zwei von vier Punkten (50 %) führt zur Wiederholung der Seiten 06, 07, 08 und 09. Antworten, die mit „sicher“ markiert und falsch sind, weisen auf ein Missverständnis hin. Diese Fragen besprechen Sie in der Auswertung zuerst.
 

@@ -75,7 +75,7 @@ Jeder Meilenstein folgt auf die Kursblöcke, deren Inhalte er anwendet. Die Abga
 | [M6 Kosten, Übergabe und Abnahme](m6-kosten-uebergabe-abnahme.md) | Auftragnehmer und Auftraggeber | 02, 05, 16 | Solibri, NOVA AVA, Dalux | Block 8 | 12 h |
 | Abschlusspräsentation | beide | alle | – | in Block 8 | 4 h |
 
-Der Gesamtaufwand beträgt rund 72 Stunden je Gruppe, also rund 18 Stunden je Person. Die Schätzung ist nach dem ersten Durchlauf an der tatsächlichen Bearbeitungszeit zu prüfen.
+Der Gesamtaufwand beträgt rund 72 Stunden je Gruppe, also rund 18 Stunden je Person. <span class="pruefen">Schätzung nach dem ersten Durchlauf an der tatsächlichen Bearbeitungszeit prüfen</span>
 
 ## Abgabe über die CDE
 

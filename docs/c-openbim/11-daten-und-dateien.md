@@ -102,13 +102,13 @@ quellen:
     - IFC 4 Reference View: Übergabe zur Referenzierung und Koordination
     - IFC 4 Design Transfer View: Übergabe zur weiteren Bearbeitung
 
-    Hinweis zur Folie: Die Folie schreibt „Version IFC 2.0“; gemeint ist die Version 2.0 der Coordination View. Die Folie ordnet außerdem beiden IFC-4-Ansichten die weitere Bearbeitung zu. Die Reference View ist nach buildingSMART für Referenz und Koordination ohne Weiterbearbeitung gedacht, die Design Transfer View für die Weiterbearbeitung. Die Seite folgt dieser Abgrenzung.
+    <span class="pruefen">Hinweis zur Folie: Deck 130 F17 schreibt „Version IFC 2.0“ (gemeint Coordination View 2.0) und ordnet auch der Reference View die Weiterbearbeitung zu. Die Seite folgt der Abgrenzung von buildingSMART.</span>
 
 ??? punkt "Eine vollständige Austauschvorgabe nennt Version und MVD."
     Die Angabe „IFC 4 Reference View“ ist vollständig. Die Angabe „IFC“ ist es nicht. Merkmale, Klassifikation und Prüfregeln gehören zusätzlich in die AIA. Seite 12 zeigt, wie diese Anforderungen als IDS maschinenlesbar werden.
 
 ??? punkt "IFC ist als internationale Norm veröffentlicht."
-    IFC (Industry Foundation Classes) ist ein offener Standard im Bauwesen zur digitalen Beschreibung von Gebäudemodellen. buildingSMART entwickelt ihn weiter. IFC 4 ist seit dem 26.10.2016 Europäische Norm (Deck 020, Folie 28; Deck 130, Folie 14). IFC 4.3 ist als ISO 16739-1:2024 veröffentlicht. Deck 130, Folie 14, nennt für IFC 4.3 „Dez. 2023“, Deck 030, Folie 19, „seit Dez. 2024 aktueller Standard“. <span class="pruefen">Erscheinungsdatum ISO 16739-1:2024 und DIN-Fassung zu prüfen</span> IFC 4.3 erweitert das Schema um Infrastruktur wie Straßen, Brücken und Bahnanlagen. Für den Hochbau sind IFC 4 und IFC 4.3 weitgehend gleich aufgebaut.
+    IFC (Industry Foundation Classes) ist ein offener Standard im Bauwesen zur digitalen Beschreibung von Gebäudemodellen. buildingSMART entwickelt ihn weiter. IFC 4 ist seit dem 26.10.2016 Europäische Norm (Deck 020, Folie 28; Deck 130, Folie 14). IFC 4.3 ist als ISO 16739-1:2024 veröffentlicht. <span class="pruefen">Deck 130 F14 nennt für IFC 4.3 „Dez. 2023“, Deck 030 F19 „seit Dez. 2024“; Erscheinungsdatum ISO 16739-1:2024 und DIN-Fassung zu prüfen</span> IFC 4.3 erweitert das Schema um Infrastruktur wie Straßen, Brücken und Bahnanlagen. Für den Hochbau sind IFC 4 und IFC 4.3 weitgehend gleich aufgebaut.
 
 ## 2 Aufbau eines IFC-Modells {data-zeit="40" data-art="Inhalt"}
 

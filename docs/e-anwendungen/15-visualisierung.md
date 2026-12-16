@@ -93,7 +93,7 @@ begriffe:
     text: Person oder Gremium, das auf Grundlage der Darstellung eine Entscheidung trifft.
 quellen:
   - text: Deck 080 Visualisierung (Version 02.0 vom 27.05.2025)
-  - text: Wettbewerbsbeitrag Hubland Terrassenpark, mayarchitekten (aus Deck 080 und Vortrag; Bildrechte zu prüfen)
+  - text: Wettbewerbsbeitrag Hubland Terrassenpark, mayarchitekten (aus Deck 080 und Vortrag)
     pruefen: zu prüfen
   - text: HOAI 2021, Anlage 10, Besondere Leistungen der Objektplanung
     pruefen: zu prüfen
@@ -173,7 +173,7 @@ quellen:
 ??? punkt "Material: Übungsmodell Kita, Revit und Viewer"
     - Übungsmodell Kita `assets/uebung-15-kita.rvt` und als IFC `assets/uebung-15-kita.ifc`
     - Revit (Hochschullizenz)
-    - Dalux Viewer oder Solibri Anywhere für die IFC-Datei <span class="pruefen">zu prüfen</span>, je nach Hochschullizenz
+    - Dalux Viewer oder Solibri Anywhere für die IFC-Datei <span class="pruefen">zu prüfen, je nach Hochschullizenz</span>
 
 | Teil | Aufgabe | Erwartetes Ergebnis |
 | --- | --- | --- |
@@ -195,7 +195,7 @@ quellen:
 
     **Teil b.** Die Kamera steht auf der Straße in 1,60 m bis 1,80 m Höhe. Das Bild zeigt die Straßenfassade und, soweit im Modell enthalten, die Nachbarbebauung. Eine Vogelperspektive erfüllt die Aufgabe nicht.
 
-    **Teil c.** Für das Übungsmodell gelten diese Werte: lichte Raumhöhe der Lüftungszentrale 3,20 m, Decke über der Zentrale mit der GlobalId aus dem Übungsmodell <span class="pruefen">zu prüfen</span>, nach Erstellung des Übungsmodells einzutragen.
+    **Teil c.** Für das Übungsmodell gelten diese Werte: lichte Raumhöhe der Lüftungszentrale 3,20 m, Decke über der Zentrale mit der GlobalId aus dem Übungsmodell <span class="pruefen">zu prüfen, nach Erstellung des Übungsmodells einzutragen</span>.
 
     **Teil d.** Das Übungsmodell enthält absichtlich diese Mängel: Die Außenwände der Straßenfassade tragen das Material „Standard“. Das Vordach schwebt 10 cm über der Stütze. Weitere sichtbare Mängel sind richtig, wenn das Bauteil benannt ist.
 
