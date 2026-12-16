@@ -338,6 +338,15 @@ quellen:
 
     Die vollständige Spezifikation enthält weitere Symbole, die für Beschreibungen von Anwendungsfällen meist nicht benötigt werden.
 
+??? punkt "Prozesse lassen sich mit allgemeinen oder mit BIM-spezifischen Werkzeugen darstellen."
+    BIM 1, Vorlesung 04, Folie 11, unterscheidet drei Gruppen von Werkzeugen.
+
+    | Gruppe | Beispiele | Eigenschaften |
+    | --- | --- | --- |
+    | Generische Werkzeuge | draw.io, Miro, Visio, PowerPoint | flexibel und kostenlos, ohne BIM-Bezug, geeignet für Einstieg und Studium, keine automatische Verknüpfung mit AIA oder LOIN |
+    | BIM-spezifisch | Plannerly | verknüpft Anwendungsfälle mit Prozessschritten, LOIN und Lieferterminen, erzeugt automatisch Teile von AIA und BAP, alle Beteiligten arbeiten am gleichen Plan |
+    | Integrierte Plattformen | BIM Collaborate, Autodesk Docs, Workflows in der CDE | Prozess und Datenübergabe am selben Ort, Status-Workflows direkt am Modell, Freigaben, BCF und Data Drops integriert, typisch in großen Projekten |
+
 ??? punkt "Beispiel Fachkoordination: acht Schritte über vier Rollen."
     BIM 1, Vorlesung 07, Folien 11 und 12, zerlegt den Anwendungsfall Fachkoordination in acht Schritte und ordnet sie Rollen zu.
 

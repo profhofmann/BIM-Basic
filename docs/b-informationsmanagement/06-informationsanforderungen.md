@@ -107,12 +107,25 @@ quellen:
 
     | Kürzel | Englisch | Deutsch | Bezug |
     | --- | --- | --- | --- |
-    | OIR | Organizational Information Requirements | Organisationsinformationsanforderungen | Strategische Ziele der Organisation |
+    | OIR | Organizational Information Requirements | Organisatorische Informationsanforderungen | Strategische Ziele der Organisation |
     | AIR | Asset Information Requirements | Asset-Informationsanforderungen | Betrieb eines Assets |
-    | PIR | Project Information Requirements | Projektinformationsanforderungen | Entscheidungen im Projekt |
+    | PIR | Project Information Requirements | Projekt-Informationsanforderungen | Entscheidungen im Projekt |
     | EIR | Exchange Information Requirements | Austausch-Informationsanforderungen | Einzelner Auftrag und Informationsaustausch |
 
-    Die deutschen Benennungen sind an DIN EN ISO 19650-1 zu prüfen.
+    Die deutschen Benennungen folgen DIN EN ISO 19650-1:2019-08, Abschnitte 3.3.3 bis 3.3.6. Die Norm definiert eine Informationsanforderung als „Festlegung für was, wann, wie und für wen Informationen erstellt werden sollen“ (Abschnitt 3.3.2).
+
+    BIM 1, Vorlesung 04, Folie 14, erläutert die Hierarchie mit Beispielen:
+
+    | Ebene | Bedeutung | Beispiel |
+    | --- | --- | --- |
+    | OIR | Organisationsziele des Bauherrn | Kostensicherheit, Digitalisierung der Bewirtschaftung |
+    | AIR | assetbezogene Anforderungen | Welche Daten werden für FM und CAFM dauerhaft gebraucht? |
+    | PIR | projektbezogene Anforderungen | Mengenermittlung, Fachkoordination, Betriebsdokumentation |
+    | EIR / AIA | Anforderungen an den Auftragnehmer | konkrete Lieferleistungen, LOIN, Formate, Termine; Vertragsbestandteil |
+
+    Achtung: Die AIA sind nicht das AIM. Das AIM ist das Ergebnis nach der Übergabe. Die AIA sind auch nicht der BAP. Der BAP ist die Antwort des Auftragnehmers (Seite 07).
+
+    Deck 035, Folie 13, ergänzt: Die EIR sind ein zentrales, vertragliches Dokument des Auftraggebers. Sie legen fest, welche Informationen, Datenmodelle und Standards die Projektbeteiligten während Planung, Bau und Betrieb liefern müssen. Die Kaskade von OIR über AIR und PIR bis EIR ist der rote Faden. Ohne sie werden AIA und BAP in der Praxis beliebig.
 
 ??? punkt "Die OIR stehen an der Spitze und speisen AIR und PIR."
     Ein Landkreis will seine Schulen über den Lebenszyklus wirtschaftlich betreiben. Daraus folgen AIR für den Betrieb jeder Schule. Für ein einzelnes Neubauprojekt folgen PIR, zum Beispiel die Kostenkontrolle zu jeder Leistungsphase.
@@ -123,6 +136,31 @@ quellen:
 ??? punkt "Die Anforderungen entstehen aus den Anwendungsfällen von Seite 05."
     Der Anwendungsfall „Übergabe der Anlagendaten an das CAFM-System“ erzeugt AIR. Der Anwendungsfall „Kostenberechnung aus dem Modell“ erzeugt PIR. Beide werden in den EIR des jeweiligen Auftrags zu konkreten Lieferungen.
 
+    BIM 1, Vorlesung 04, Folie 7, zeigt die Leitkette: AIA, BIM-Ziele, Anwendungsfälle, Prozess, Informationsanforderungen. Nach den Anwendungsfällen werden Prozesse beschrieben und definiert. Aus den Prozessen ergeben sich die Informationsanforderungen im Projekt. Die Kette stellt sicher, dass kein Element isoliert entsteht: Jede Informationsanforderung lässt sich auf einen Anwendungsfall zurückführen, jeder Anwendungsfall auf ein Ziel, jedes Ziel auf die AIA. Ohne diese Rückbindung entstehen beliebige Modellinhalte ohne Mehrwert (BIM 1, Vorlesung 04, Folie 5).
+
+??? punkt "Ein Anwendungsfall beschreibt, wozu das Modell verwendet wird. Er ist kein Ziel, keine Softwarefunktion und kein Wunsch."
+    BIM 1, Vorlesung 04, Folie 4: Ein BIM-Anwendungsfall beschreibt eine konkrete, abgegrenzte Aufgabe, für die BIM-Methoden und Modellinformationen gezielt eingesetzt werden. Er beantwortet die Frage: Wozu wird das Modell verwendet? Beispiele sind die Kollisionsprüfung zwischen Fachmodellen, die Mengenermittlung für die Kostenschätzung in Leistungsphase 3 und die Ableitung von Plänen aus dem Modell. Ein BIM-Anwendungsfall ist nicht ein BIM-Ziel, denn Ziele beschreiben ein angestrebtes Ergebnis und Anwendungsfälle den Weg dorthin. Er ist keine Softwarefunktion („wir nutzen Revit für …“) und kein allgemeiner Wunsch („bessere Qualität durch BIM“).
+
+    | | BIM-Ziel | BIM-Anwendungsfall |
+    | --- | --- | --- |
+    | Fragestellung | Was wollen wir erreichen? | Womit erreichen wir es? |
+    | Ebene | strategisch | operativ |
+    | Beispiel | Kostensicherheit in Leistungsphase 2 bis 5 | AwF 100: Mengen- und Kostenermittlung |
+    | Festgelegt in | AIA (Auftraggeber) | AIA und BAP |
+
+    Das Ziel gibt die Richtung vor, der Anwendungsfall ist der konkrete Schritt zur Umsetzung. Ohne Ziel ist der Anwendungsfall beliebig, ohne Anwendungsfall bleibt das Ziel folgenlos (BIM 1, Vorlesung 04, Folie 5).
+
+??? punkt "Aus jedem Anwendungsfall folgt eine Frage nach der benötigten Information."
+    BIM 1, Vorlesung 04, Folie 8, übersetzt drei Anwendungsfälle der Muster-AIA in Fragen:
+
+    | Anwendungsfall | Frage nach der Information |
+    | --- | --- |
+    | AwF 050 Koordination der Fachgewerke | Welche Geometrien je Fachmodell werden benötigt, damit Kollisionen erkannt werden können? |
+    | AwF 100 Mengen- und Kostenermittlung | Welche Attribute an Wand, Decke und Stütze sind erforderlich für eine Kostenschätzung nach DIN 276 in Leistungsphase 3? |
+    | AwF 200 Nutzung für den Betrieb | Welche Datensätze müssen übergeben werden, damit ein CAFM-System befüllt werden kann? |
+
+    Zwischen Anwendungsfall und Informationsanforderung steht immer ein Prozess: wer macht was, wann, mit welchem Ergebnis. Ohne Prozess gibt es keine klare Verantwortung, und ohne klare Verantwortung keine prüfbaren Informationsanforderungen. Das Ergebnis eines Prozesses ist eine Information, zum Beispiel ein Modell, ein Bericht oder eine Tabelle. Dieses Ergebnis ist der Input für die Informationsanforderung (BIM 1, Vorlesung 04, Folie 9). Seite 05, Abschnitt 2a, beschreibt die Prozessmodellierung.
+
 ## 3 AIA nach VDI 2552 Blatt 10 {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "Die AIA sind das Lastenheft des Auftraggebers und werden Vertragsbestandteil."
@@ -131,6 +169,26 @@ quellen:
     ![Deckblatt der AIA-Vorlage der DEGES für die Objektplanung, Version 2.00.](bilder/06-aia-deges.png)
 
     Auch Auftraggeber der Infrastruktur veröffentlichen AIA-Vorlagen. Quelle: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH, BIM-Auftraggeber-Informationsanforderungen (AIA) für Objektplanung, Version 2.00. <span class="pruefen">Jahr zu prüfen</span>
+
+??? punkt "Eine vollständige Informationsanforderung hat sechs Merkmale."
+    BIM 1, Vorlesung 04, Folie 12:
+
+    | Merkmal | Frage |
+    | --- | --- |
+    | 1 Zweck | Wofür wird die Information gebraucht? Welche Entscheidung soll sie ermöglichen? |
+    | 2 Empfänger | Wer nutzt sie? Wer trifft damit Entscheidungen: Auftraggeber, Planer, Prüfer, Betreiber? |
+    | 3 Zeitpunkt | In welcher Leistungsphase wird sie benötigt? Zu welchem Meilenstein oder Data Drop? |
+    | 4 Inhalt | Was genau muss bekannt sein? Welche Attribute, Geometrien, Dokumente? |
+    | 5 Prüfbarkeit | Wie wird überprüft, ob die Anforderung erfüllt ist? Was ist das Abnahmekriterium? |
+    | 6 Format | In welcher Form wird geliefert? IFC-Datei, BCF-Bericht, Tabelle, Dokument? |
+
+    Formulieren Sie die Merkmale so präzise wie möglich (BIM 1, Vorlesung 04, Folie 13):
+
+    | Merkmal | Unscharf formuliert | Präzise formuliert |
+    | --- | --- | --- |
+    | Inhalt | „Modell geliefert“ | „Wände mit den Attributen Nutzungszone und BGF, IFC-Klasse IfcWall“ |
+    | Zeitpunkt | „Zu Planungsbeginn“ | „Data Drop D2, Ende Leistungsphase 3, spätestens 15 Tage vor dem Meilenstein“ |
+    | Prüfbarkeit | „Qualität sicherstellen“ | „Kollisionsfreiheit vor Freigabe Leistungsphase 5, nachgewiesen per BCF-Report“ |
 
 ??? punkt "Die Muster-AIA des Bundes zeigt einen typischen Aufbau."
     | Kapitel | Inhalt |
@@ -149,6 +207,26 @@ quellen:
     ![Deckblatt der Arbeitshilfe Muster-AIA aus dem BIM-Handbuch für Bundesbauten.](bilder/06-muster-aia-bund.jpg)
 
     Quelle: BIM-Handbuch, Arbeitshilfe Muster-AIA, BIM für Bundesbauten, herausgegeben von Bundesministerien und Bundesbau. <span class="pruefen">Ausgabe und Jahr zu prüfen</span>
+
+??? punkt "Eine gute AIA erkennen Sie an fünf Kriterien."
+    BIM 1, Vorlesung 04, Folien 15 und 16, untersucht die AIA eines Berufsschulzentrums als Fallbeispiel. Die AIA enthält BIM-Ziele in drei Phasen (Planung, Ausführung, Betrieb), Anwendungsfälle in den Stufen Basis und Erweitert mit AwF-Nummern, eine Rollenmatrix (Informationsmanagement, BIM-Management, BIM-Gesamtkoordination, BIM-Fachkoordination, BIM-Autor), eine LOIN-Tabelle mit Level 100 bis 500 als Anhang sowie CDE-Statuslogik, Data Drops und Lieferzeitpunkte. Kritisch fällt auf: Die Organisationsziele sind benannt, aber nicht alle prüfbar formuliert. Die Hierarchie von OIR über AIR zu PIR ist im Dokument nicht ausdrücklich sichtbar. Die Liste der Anwendungsfälle zeigt Breite, aber ohne vollständige Informationsanforderungen. Der LOIN steht im Anhang, die Rückbindung an die Anwendungsfälle ist offen.
+
+    | Kriterium | Gutes Beispiel | Typisch schwach |
+    | --- | --- | --- |
+    | Phasenspezifische Ziele | getrennte Ziele für Planung, Ausführung und Betrieb | „BIM verbessert die Qualität“, ohne Phasenbezug und Messbarkeit |
+    | Begründete Anwendungsfälle | AwF-Nummern mit Zuordnung zu Leistungsphasen | Liste „Kollisionsprüfung, Visualisierung“ ohne Begründung |
+    | Verknüpfte Liefertermine | Data Drops mit Meilensteinen und Hol- oder Bringschuld | „Zu liefern in LP 3“, ohne konkreten Termin oder Übergabeprozess |
+    | Rollen mit Aufgaben | jede Rolle mit Aufgabenprofil | „BIM-Manager verantwortlich“, ohne Abgrenzung zur Koordination |
+    | LOIN je Anwendungsfall | LOIN-Tabelle je Anwendungsfall und Leistungsphase | generische LOD-Tabelle ohne Bezug zu Verwendungszwecken |
+
+??? punkt "Fünf Fehler treten in AIA häufig auf."
+    BIM 1, Vorlesung 04, Folie 17:
+
+    - Anwendungsfälle ohne Bezug zu Zielen, zum Beispiel „AwF Visualisierung“ ohne definierten Empfänger oder Entscheidungszweck.
+    - Informationsanforderungen ohne Prüfkriterium. Dann bleibt offen, wie das BIM-Management die Qualität abnehmen soll.
+    - LOIN-Tabellen als Alibi-Anhang: ausgefüllt, aber nicht an Anwendungsfälle zurückgebunden.
+    - Die AIA als einmaliges Dokument missverstanden, statt als Grundlage für einen BAP-Workshop und die Fortschreibung.
+    - Verwechslung von AIA, AIM und BAP. Das sind drei verschiedene Dokumente mit verschiedener Funktion und Richtung.
 
 ??? punkt "Gute AIA lassen den Auftragnehmern Methodenfreiheit."
     Die AIA legen das Ergebnis fest, nicht das Werkzeug. „Alle digitalen Liefergegenstände sind in neutralen (nichtproprietären) Datenaustauschformaten zu übergeben“ ist eine Anforderung an das Ergebnis (Muster-AIA, Kapitel 4). Die Vorgabe einer bestimmten Modellierungssoftware schränkt den Wettbewerb ein.
