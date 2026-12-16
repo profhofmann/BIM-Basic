@@ -1,4 +1,4 @@
-{% macro nummer(p) %}{{ p.meta.seite_label if p.meta.seite_label else '%02d'|format(p.meta.seite) }}{% endmacro %}
+{% macro nummer(p) %}{{ p.meta.nr }}{% endmacro %}
 {% if m.kursform == 'kurz' %}
 {% if not fest %}<script>try{localStorage.setItem('bim-basic:kursform','kurz')}catch(e){}</script>{% endif %}
 <h2 id="themenseiten">Themenseiten nach Terminen</h2>

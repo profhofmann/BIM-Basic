@@ -45,7 +45,7 @@
         {% set person_knopf %}<a class="knopf" href="{{ 'zur-person.html'|url }}">Zur Person</a>{% endset %}
         {% if fest == 'kurz' %}<a class="knopf voll" href="#themenseiten">Zu den drei Terminen <span aria-hidden="true">↓</span></a>
         <a class="knopf" href="{{ 'projekt/foundation.html'|url }}">Projektaufgabe</a>
-        {% elif fest == 'lang' %}{% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite 01 öffnen <span aria-hidden="true">→</span></a>{% endif %}
+        {% elif fest == 'lang' %}{% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite {{ themen[0].meta.nr }} öffnen <span aria-hidden="true">→</span></a>{% endif %}
         <a class="knopf" href="{{ 'projekt/index.html'|url }}">Projektaufgabe</a>
         {% else %}<a class="knopf voll" href="{{ 'kurzform.html'|url }}">Kurzform: drei Termine <span aria-hidden="true">→</span></a>
         <a class="knopf" href="{{ 'langform.html'|url }}">Langform: Semester <span aria-hidden="true">→</span></a>{% endif %}
@@ -69,7 +69,7 @@
 {% set worte = page.title.split(' ') %}
 <section class="titelfeld folie" aria-labelledby="seitentitel">
   <ul class="kenndaten" aria-label="Umfang">
-    <li>Teil {{ m.teil|e }} {{ m.teil_titel|e }} · Seite {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} von {{ config.extra.seiten_gesamt }}</li>
+    <li>Teil {{ m.teil|e }} {{ m.teil_titel|e }} · Seite {{ m.nr }}</li>
     {% if fest != 'kurz' %}<li data-nur="lang">Langform · {{ m.ue }} UE</li>{% endif %}
     {% if m.foundation and fest != 'lang' %}{% set f = m.foundation %}<li data-nur="kurz">Kurzform · {% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
     {% if not fest %}<li class="kursform-wahl" role="group" aria-label="Kursform"><button type="button" data-kursform-wahl="kurz" aria-pressed="false">Kurzform</button><button type="button" data-kursform-wahl="lang" aria-pressed="false">Langform</button></li>{% endif %}
@@ -210,7 +210,7 @@
 
 {% if ist_themenseite or ist_person %}
 <div class="vortragsleiste" role="toolbar" aria-label="Vortragssteuerung" hidden>
-  <span class="vl-seite">{{ config.extra.kurs|e }} · {% if ist_themenseite %}{{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} {% endif %}{{ page.title|e }}</span>
+  <span class="vl-seite">{{ config.extra.kurs|e }} · {% if ist_themenseite %}{{ m.nr }} {% endif %}{{ page.title|e }}</span>
   <span class="vl-stand" aria-live="polite"></span>
   <span class="vl-knoepfe">
     <button type="button" data-vortrag-zurueck aria-label="Schritt zurück">Zurück</button>

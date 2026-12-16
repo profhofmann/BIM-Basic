@@ -123,6 +123,60 @@ def on_page_context(context, page, config, nav):
 
 KURSFORM_DATEI = {"kurz": "kurzform.md", "lang": "langform.md"}
 
+# Nummerierung Teil.Seite.Abschnitt, zum Beispiel A.1.3 oder B.2.4.
+# Die Seiten zählen je Teil neu. Die Zuordnung entsteht aus dem Front Matter
+# (teil, seite, seite_label). Dateinamen und Quelltexte behalten die alten
+# laufenden Nummern („Seite 05“); der Hook schreibt sie beim Bauen um.
+NUMMERN = {}
+VERWEIS = re.compile(
+    r"\b(Seiten|Seite|Übungen|Übung)(\s+)(\d{2}a?)\b((?:\s*(?:,|und|bis|oder|sowie|–)\s*\d{2}a?\b)*)"
+)
+
+
+def _alte_nummer(meta):
+    return str(meta.get("seite_label") or "%02d" % int(meta["seite"]))
+
+
+def _nummern_bilden(docs_dir):
+    from mkdocs.utils import meta as meta_lesen
+    seiten = []
+    for wurzel, _, dateien in os.walk(docs_dir):
+        for name in dateien:
+            if not name.endswith(".md") or name.startswith("_"):
+                continue
+            with open(os.path.join(wurzel, name), encoding="utf-8") as f:
+                _, kopf = meta_lesen.get_data(f.read())
+            if "seite" in kopf and "teil" in kopf:
+                seiten.append((str(kopf["teil"]), int(kopf["seite"]), _alte_nummer(kopf)))
+    NUMMERN.clear()
+    zaehler = {}
+    for teil, _, alt in sorted(seiten):
+        zaehler[teil] = zaehler.get(teil, 0) + 1
+        NUMMERN[alt] = f"{teil}.{zaehler[teil]}"
+
+
+def _verweise(text):
+    """„Seite 05“, „Seiten 06 und 07“, „Übung 07a“ auf die neue Nummer setzen."""
+    if not isinstance(text, str) or not NUMMERN:
+        return text
+
+    def ersetze(t):
+        def nr(m):
+            return NUMMERN.get(m.group(0), m.group(0))
+        return t.group(1) + t.group(2) + nr(re.match(r".+", t.group(3))) + re.sub(r"\d{2}a?", nr, t.group(4))
+
+    return VERWEIS.sub(ersetze, text)
+
+
+def _meta_verweise(wert):
+    if isinstance(wert, str):
+        return _verweise(wert)
+    if isinstance(wert, list):
+        return [_meta_verweise(w) for w in wert]
+    if isinstance(wert, dict):
+        return {k: _meta_verweise(v) for k, v in wert.items()}
+    return wert
+
 
 def on_files(files, config):
     """Getrennte Kursform-Builds: Die Übersicht der Kursform wird zur Startseite.
@@ -130,6 +184,7 @@ def on_files(files, config):
     In mkdocs-kurzform.yml und mkdocs-langform.yml steht extra.kursform.
     Ohne diesen Wert entsteht die Gesamtfassung mit beiden Übersichten.
     """
+    _nummern_bilden(config["docs_dir"])
     kursform = (config.get("extra") or {}).get("kursform")
     if not kursform:
         return files
@@ -146,6 +201,19 @@ def on_files(files, config):
 
 
 def on_page_markdown(markdown, page, config, files):
+    markdown = _kursform(markdown, page, config)
+    if "seite" in page.meta:
+        nr = NUMMERN.get(_alte_nummer(page.meta), "")
+        page.meta["nr"] = nr
+        # „## 3 Titel“ wird zu „## B.1.3 Titel“.
+        markdown = re.sub(r"(?m)^## (\d+) ", lambda t: f"## {nr}.{t.group(1)} ", markdown)
+    for schluessel in list(page.meta):
+        if schluessel not in ("seite", "seite_label", "nr", "teil"):
+            page.meta[schluessel] = _meta_verweise(page.meta[schluessel])
+    return _verweise(markdown)
+
+
+def _kursform(markdown, page, config):
     kursform = (config.get("extra") or {}).get("kursform")
     if kursform:
         # Absätze mit {: .nur-kurz } oder {: .nur-lang } gehören nur in diese Kursform.
