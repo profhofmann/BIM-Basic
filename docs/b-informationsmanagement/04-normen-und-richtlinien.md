@@ -152,7 +152,7 @@ quellen:
     Mit dem Projektabschluss folgt eine kontrollierte Übergabe. Geprüfte Informationen werden übernommen und bilden die Grundlage des AIM (Asset-Informationsmodell) für den Betrieb. Das AIM ist kein Endstand. Es wird im Betrieb fortgeschrieben (Deck 035, Folie 15). Seite 02 vertieft PIM und AIM.
 
 ??? punkt "Wie viel Information ein Container enthalten muss, beschreibt der Informationsbedarf (LOIN)."
-    ISO 19650 verwendet den Begriff Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. Die EIR legen den Informationsbedarf je Austausch fest. Wie dieser Bedarf beschrieben wird, regelt DIN EN ISO 7817-1:2024-11. Seite 09 behandelt LOIN ausführlich.
+    ISO 19650-1 verwendet den Begriff Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. Nach Abschnitt 11.2 wird die Informationsbedarfstiefe jeder Lieferung nach ihrem Zweck bestimmt, mit Qualität, Quantität und Granularität der Informationen. Maßgeblich ist die Mindestmenge an Informationen, die eine Anforderung erfüllt. Was darüber hinausgeht, bezeichnet die Norm als Verschwendung. Die EIR legen den Informationsbedarf je Austausch fest. Wie dieser Bedarf im Einzelnen beschrieben wird, regelt DIN EN ISO 7817-1:2024-11. Seite 09 behandelt LOIN ausführlich.
 
 ??? punkt "Teil 2 beschreibt die Prozessschritte der Lieferphase von der Bewertung des Bedarfs bis zum Projektabschluss."
     Teil 2 gilt für die Projektphase mit Planung, Bau und Inbetriebnahme. Er ist die normative Grundlage für AIA und BAP (Deck 035, Folie 16). Der Prozess lässt sich in vier Abschnitte gliedern (Deck 035, Folie 17):
@@ -164,14 +164,14 @@ quellen:
     | Beauftragung und Mobilisierung | BAP nach der Beauftragung, CDE, Rollen |
     | Kollaborative Informationserstellung | Erstellung, Prüfung, Übergabe |
 
-    Die Norm selbst beschreibt acht Aktivitäten: Bewertung und Bedarf, Ausschreibung, Angebot, Beauftragung, Mobilisierung, kollaborative Erstellung von Informationen, Übergabe des Informationsmodells und Projektabschluss. <span class="pruefen">Deutsche Bezeichnungen am Normtext DIN EN ISO 19650-2, Abschnitt 5, zu prüfen</span> Für jeden Schritt nennt Teil 2 die verantwortliche Partei.
+    Die Norm selbst beschreibt in Abschnitt 5 acht Aktivitäten des Informationsmanagementprozesses: Bedarfsbewertung (5.1), Ausschreibung (5.2), Angebotsabgabe (5.3), Informationsbestellung (5.4), Mobilisierung (5.5), kollaborative Erzeugung von Informationen (5.6), Bereitstellung von Informationsmodellen (5.7) und Projektabschluss (5.8). Für jeden Schritt nennt Teil 2 die verantwortliche Partei.
 
-    In der Mobilisierung legt das Team Rollen, Verantwortlichkeiten und Funktionen des Informationsmanagements fest. Es legt außerdem Struktur, Status, Benennung, Freigaben und Revisionen in der CDE fest sowie Methoden und Prüfregeln zur Qualitätssicherung (Deck 035, Folie 18).
+    In der Mobilisierung (Abschnitt 5.5) legt das Team Rollen, Verantwortlichkeiten und Funktionen des Informationsmanagements fest. Es legt außerdem Struktur, Status, Benennung, Freigaben und Revisionen in der CDE fest sowie Methoden und Prüfregeln zur Qualitätssicherung (Deck 035, Folie 18).
 
     Bei der kollaborativen Erstellung erzeugt jede Disziplin Informationen in eigener Verantwortung, aber nach gemeinsamen Regeln. Die CDE ist die einzige verbindliche Quelle (Single Source of Truth). Sie ist kein Ablageordner, sondern ein kontrolliertes System mit Status: Informationscontainer mit Status statt „Dateien versenden“ (Deck 035, Folie 20). Die Seiten 06 und 07 greifen diese Schritte auf.
 
-??? punkt "Abschnitt 5.1.9 von Teil 2 verlangt, dass das Projektteam seine Kompetenz und Befähigung nachweist."
-    <span class="pruefen">Abschnittsnummer am Normtext zu prüfen</span> Das Team muss zeigen, dass es die Anforderungen fachlich und organisatorisch erfüllen kann. Abschnitt 5.1.9 ist die Grundlage für Kompetenzabfragen in Vergaben, für Rollenbeschreibungen und für nachvollziehbare Qualifikationskriterien. Es geht dabei nicht nur um Softwarekenntnis. Es geht um die Fähigkeit, den Informationsprozess einzuhalten. Die Mobilisierung ist der Start des Systems. Dort entscheidet sich der Projekterfolg (Deck 035, Folien 18 und 19).
+??? punkt "Teil 2 verlangt, dass das Bereitstellungsteam seine Fähigkeit und Kapazität nachweist."
+    Nach Abschnitt 5.3.3 bewertet jedes Aufgabenteam bei der Angebotsabgabe seine Fähigkeit und Kapazität, die geforderten Informationen zu liefern. Abschnitt 5.3.4 fasst das für das gesamte Bereitstellungsteam zusammen. Das Team muss zeigen, dass es die Anforderungen fachlich und organisatorisch erfüllen kann. Diese Bewertung ist die Grundlage für Kompetenzabfragen in Vergaben, für Rollenbeschreibungen und für nachvollziehbare Qualifikationskriterien. Es geht dabei nicht nur um Softwarekenntnis. Es geht um die Fähigkeit, den Informationsprozess einzuhalten. Die Mobilisierung ist der Start des Systems. Dort entscheidet sich der Projekterfolg (Deck 035, Folien 18 und 19; Abschnittsnummern nach dem Normtext korrigiert).
 
 ??? punkt "Teil 3 überträgt die Logik auf die Betriebsphase."
     Projekte sind phasenorientiert, der Betrieb ist ereignisorientiert. Informationsbedarfe entstehen durch Wartungszyklen, Störungen, Umbauten, Inspektionen oder Compliance-Anforderungen. Das AIM ist im Betrieb die zentrale Informationsbasis. Es wird fortgeschrieben und muss organisatorisch gepflegt werden, mit Verantwortlichkeiten und Prozessen (Deck 035, Folien 21 und 22).
@@ -182,7 +182,7 @@ quellen:
 ??? punkt "Die Teile wirken zusammen: Teil 1 ist die Sprache, Teil 2 und 3 sind die Prozesse, Teil 4 sichert die Qualität, Teil 5 die Sicherheit."
     Teil 1 definiert Begriffe, Prinzipien und die Informationslogik. Teil 2 und Teil 3 setzen den Prozess im Projekt und im Betrieb um. Teil 4 sichert die Qualität an den Austauschpunkten. Teil 5 ergänzt Sicherheitsanforderungen (Deck 035, Folie 26).
 
-    Für die Praxis folgen daraus drei Kernaussagen (Deck 035, Folie 27). Erstens: Ohne klar definierte AIA gibt es keinen steuerbaren Prozess, und BIM wird zur Modellierungsübung. Zweitens: Die Mobilisierung ist ernst zu nehmen, einschließlich des Kompetenznachweises nach Abschnitt 5.1.9. Drittens: Die CDE ist eine kontrollierte Umgebung mit Status und keine Dateiablage.
+    Für die Praxis folgen daraus drei Kernaussagen (Deck 035, Folie 27). Erstens: Ohne klar definierte AIA gibt es keinen steuerbaren Prozess, und BIM wird zur Modellierungsübung. Zweitens: Die Mobilisierung ist ernst zu nehmen, einschließlich des Nachweises von Fähigkeit und Kapazität nach den Abschnitten 5.3.3 und 5.3.4. Drittens: Die CDE ist eine kontrollierte Umgebung mit Status und keine Dateiablage.
 
 ??? punkt "Teil 5 und Teil 6 behandeln besondere Arten von Informationen."
     Teil 5 behandelt Informationen, deren Veröffentlichung die Sicherheit eines Bauwerks oder seiner Nutzer gefährdet, zum Beispiel Lagepläne von Sicherheitseinrichtungen. Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit über den Lebenszyklus, zum Beispiel Gefährdungen bei Wartungsarbeiten.
@@ -226,7 +226,7 @@ quellen:
     | Stage 2 | Kollaboratives Arbeiten mit CDE, definierten Informationsanforderungen, Rollen, Status und Revision, Qualitätssicherung; föderierte, koordinierte Modelle. Durchgängiger Einsatz von ISO 19650 |
     | Stage 3 | Voll integriertes, hochgradig vernetztes Modell-Ökosystem mit starker Datenintegration, „Single Source“ als Zielbild |
 
-    Quelle: Deck 100 Masterpläne, Folie 9. <span class="pruefen">Darstellung der Stufen in DIN EN ISO 19650-1, Bild 1, zu prüfen</span>
+    Quelle: Deck 100 Masterpläne, Folie 9. DIN EN ISO 19650-1, Abschnitt 4.2 und Bild 1, zeigt die Stufen 1, 2 und 3. Die Norm wird hauptsächlich in Stufe 2 angewendet, die sie auch „BIM nach ISO 19650“ nennt. Stage 0 stammt aus dem britischen Reifegradmodell und kommt in der Norm nicht vor.
 
 ??? punkt "Stage 0 bis 3 sind ein Reifegradmodell und nicht die acht Aktivitäten aus ISO 19650-2."
     ISO 19650 beschreibt Prozesse, Rollen, CDE und Informationsanforderungen. Das entspricht dem, was Stage 2 unter „kollaborativ gemanagt“ versteht. Auch hier wird von „Reifegrad“ gesprochen, allerdings in Bezug auf BIM insgesamt. Verwechseln Sie diesen Begriff nicht mit den Detaillierungsstufen von Bauteilen im Modell (Seite 09). Treffender ist der Begriff Reifestadien von BIM.

@@ -191,7 +191,7 @@ quellen:
 ## 4 Prüfung der Lieferkette {data-zeit="80" data-art="Inhalt"}
 
 ??? punkt "Der Auftraggeber prüft vor der Beauftragung, ob das Lieferteam die geforderten Informationen erzeugen kann."
-    ISO 19650-2 sieht vor, dass Fähigkeit und Kapazität des Lieferteams bewertet werden <span class="pruefen">Abschnitt 5.3 zu prüfen, Deck 035 nennt 5.1.9</span>. Geprüft wird, ob der Informationsprozess eingehalten werden kann. Softwarekenntnis allein genügt nicht.
+    ISO 19650-2 sieht vor, dass Fähigkeit und Kapazität des Lieferteams bewertet werden (DIN EN ISO 19650-2, Abschnitte 5.3.3 und 5.3.4). Geprüft wird, ob der Informationsprozess eingehalten werden kann. Softwarekenntnis allein genügt nicht.
 
 ??? punkt "Geprüft werden Personal, Erfahrung, Ausstattung und Kapazität."
     | Prüfpunkt | Nachweis, zum Beispiel |
