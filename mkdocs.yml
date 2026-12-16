@@ -29,7 +29,7 @@ markdown_extensions:
 extra:
   kurs: BIM Basic
   untertitel: Grundkurs nach buildingSMART Foundation
-  seiten_gesamt: 17
+  seiten_gesamt: 18
   # Die Navigation entsteht aus den Dateinamen. Bitte keinen nav-Abschnitt anlegen.
   # true: Punkte sind beim Lesen aufgeklappt. false: Punkte sind zugeklappt.
   punkte_offen: false

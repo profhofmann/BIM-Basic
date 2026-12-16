@@ -30,7 +30,7 @@
 
   <section class="titelfeld folie" aria-labelledby="seitentitel">
     <div class="titel">
-      <p class="ort">Teil {{ m.teil|e }} {{ m.teil_titel|e }}, Seite {{ '%02d'|format(m.seite) }}</p>
+      <p class="ort">Teil {{ m.teil|e }} {{ m.teil_titel|e }}, Seite {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }}</p>
       <h1 id="seitentitel">{{ page.title|e }}</h1>
       {% if m.einleitung %}<p class="einleitung">{{ m.einleitung|e }}</p>{% endif %}
       {% if zeichnung_svg %}<figure class="zeichnung">{{ zeichnung_svg }}</figure>{% endif %}
@@ -38,7 +38,7 @@
     <aside class="plankopf" aria-label="Plankopf">
       <dl class="felder">
         <div><dt>Kursteil</dt><dd>{{ m.teil|e }} {{ m.teil_titel|e }}</dd></div>
-        <div><dt>Seite</dt><dd>{{ '%02d'|format(m.seite) }} von {{ config.extra.seiten_gesamt }}</dd></div>
+        <div><dt>Seite</dt><dd>{{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} von {{ config.extra.seiten_gesamt }}</dd></div>
         <div><dt>Umfang BIM 1</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
         <div><dt>Lernziele bSI</dt><dd>{% set los = (m.lernziele or [])|selectattr('lo')|map(attribute='lo')|unique|list %}{% if los %}LO {{ los|join(', ')|e }}{% else %}ohne{% endif %}</dd></div>
         {% if m.foundation %}{% set f = m.foundation %}<div class="breit"><dt>Foundation</dt><dd>{% if f.freiwillig %}freiwillig, ca. {{ f.selbststudium }} min Selbststudium{% else %}Termin {{ f.termin }}, ca. {{ f.praesenz }} min Präsenz, ca. {{ f.selbststudium }} min Selbststudium{% endif %}{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</dd></div>{% endif %}
@@ -134,7 +134,7 @@
 
 {% if ist_themenseite %}
 <div class="vortragsleiste" role="toolbar" aria-label="Vortragssteuerung" hidden>
-  <span class="vl-seite">{{ config.extra.kurs|e }} · {{ '%02d'|format(m.seite) }} {{ page.title|e }}</span>
+  <span class="vl-seite">{{ config.extra.kurs|e }} · {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} {{ page.title|e }}</span>
   <span class="vl-stand" aria-live="polite"></span>
   <span class="vl-knoepfe">
     <button type="button" data-vortrag-zurueck aria-label="Schritt zurück">Zurück</button>

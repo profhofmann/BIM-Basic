@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 6
 ue: 2
-foundation: {termin: 1, praesenz: 50, selbststudium: 35, hinweis: "Übung 06 vollständig"}
+foundation: {termin: 1, praesenz: 45, selbststudium: 35, hinweis: "Übung 06 vollständig"}
 einleitung: >-
   Der Auftraggeber legt fest, welche Informationen er benötigt. ISO 19650 ordnet diese Anforderungen in einer Hierarchie
   von den Zielen der Organisation bis zum einzelnen Informationsaustausch. In Deutschland fasst der Auftraggeber sie in den

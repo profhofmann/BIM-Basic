@@ -4,7 +4,7 @@ teil: A
 teil_titel: Grundlagen
 seite: 1
 ue: 2
-foundation: {termin: 1, praesenz: 20, selbststudium: 35, hinweis: "Inhalt vorab lesen, Übung 01 in Präsenz"}
+foundation: {termin: 1, praesenz: 25, selbststudium: 40, hinweis: "Einstieg, die fünf BIM-Faktoren und Übung 01 in Präsenz, Quiz im Selbststudium"}
 einleitung: >-
   Eine CAD-Linie zeigt eine Wand. Ein Objekt im Bauwerksinformationsmodell ist eine Wand
   und kennt ihr Material, ihre Dicke und ihre Feuerwiderstandsklasse. Diese Einheit zeigt,
@@ -60,7 +60,14 @@ quiz:
       - {text: "Weil die HOAI eine gemeinsame Software vorschreibt.", rueck: "Die HOAI regelt keine Software."}
       - {text: "Weil Bauprojekte üblicherweise von einem einzigen Unternehmen geplant und gebaut werden.", rueck: "Das Gegenteil trifft zu. Mehrere Unternehmen arbeiten auf Zeit zusammen."}
       - {text: "Weil E-Mail als Kommunikationsweg unzulässig ist.", rueck: "E-Mail ist zulässig, sichert aber keinen eindeutigen Informationsstand."}
+  - frage: Ein Büro kauft eine neue Autorensoftware, legt aber keine Abläufe für Prüfung und Freigabe fest. Welcher BIM-Faktor nach VDI/BS-MT 2552 Blatt 8.1 bleibt dabei unberücksichtigt?
+    antworten:
+      - {text: "Prozesse", richtig: true, rueck: "Prüfung und Freigabe sind Abläufe. Die Software gehört zum Faktor Technologie."}
+      - {text: "Technologie", rueck: "Die Software ist Teil der Technologie. Dieser Faktor ist berücksichtigt."}
+      - {text: "Daten", rueck: "Der Faktor Daten betrifft die Informationen im Modell. Die Frage betrifft Abläufe."}
+      - {text: "Keiner, Software genügt für die Einführung", rueck: "Blatt 8.1 bezieht die Basiskenntnisse auf alle fünf Faktoren."}
 begriffe:
+  - {begriff: "BIM-Faktoren", text: "Fünf Bereiche nach VDI/BS-MT 2552 Blatt 8.1, die ein Projekt oder Unternehmen für BIM gestalten muss: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen."}
   - {begriff: CAD, text: "Computer-Aided Design. Rechnergestütztes Zeichnen und Konstruieren."}
   - {begriff: Bauwerksinformationsmodell, text: "Digitales Abbild eines Bauwerks aus Objekten mit Eigenschaften. Kurzform im Kurs: Modell."}
   - {begriff: Objekt, text: "Bauteil oder Raum im Modell, den die Software als solchen erkennt."}
@@ -70,6 +77,8 @@ begriffe:
   - {begriff: Koordinationsmodell, text: "Zusammenführung der Fachmodelle zur gemeinsamen Prüfung."}
   - {begriff: BIM-Koordination, text: "Rolle, die Fachmodelle zusammenführt und prüft."}
 quellen:
+  - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01 Building Information Modeling, Qualifikationen, Basiskenntnisse, Abschnitt 5 (fünf BIM-Faktoren)"}
+  - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18, Lernziele mit den fünf BIM-Faktoren in abweichender Benennung)"}
   - {text: "VDI 2552 Blatt 2: Building Information Modeling, Begriffe", pruefen: "Ausgabestand und Wortlaut zu prüfen"}
   - {text: "DIN SPEC 91400: Building Information Modeling, Klassifikation nach STLB-Bau", pruefen: "Titel und Wortlaut zu prüfen"}
   - {text: "McKinsey Global Institute (2017): Reinventing Construction. A Route to Higher Productivity", pruefen: "Zahlen zu prüfen"}
@@ -161,6 +170,21 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
 ??? punkt "BIM ist eine Methode. Software ist ihr Werkzeug."
     Die Richtlinie verwendet das Wort Methodik. Der Kurs spricht kurz von der BIM-Methode. Wer BIM einführt, verändert Abläufe und Zuständigkeiten im Projekt. Die Beschaffung einer Software reicht dafür nicht aus.
+
+??? punkt "VDI/BS-MT 2552 Blatt 8.1 beschreibt BIM als System aus fünf BIM-Faktoren."
+    Die Richtlinie legt fest, welche Basiskenntnisse eine Person für die Arbeit mit BIM benötigt. Sie bezieht alle Basiskenntnisse auf fünf BIM-Faktoren: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen. Die Faktoren wirken aufeinander und auf das Umfeld eines Projekts. Ein BIM-Faktor ist damit ein Bereich, den ein Projekt oder ein Unternehmen gestalten muss, damit die Methode funktioniert.
+
+    | BIM-Faktor | Bedeutung | Beispiel aus dem Lehrprojekt Grundschule |
+    | --- | --- | --- |
+    | Menschen | Kenntnisse, Rollen und Zusammenarbeit der Beteiligten | Die BIM-Gesamtkoordination ist benannt und geschult. |
+    | Prozesse | Abläufe, Übergaben und Freigaben | Jedes Fachmodell wird vor dem Teilen geprüft. |
+    | Daten | Informationen im Modell und in den Dokumenten | Jeder Raum trägt Raumnummer und Nutzungsart. |
+    | Technologie | Software, Hardware und gemeinsame Datenumgebung | Alle Beteiligten tauschen IFC über Dalux aus. |
+    | Rahmenbedingungen | Normen, Verträge, Vergütung und Vorgaben des Auftraggebers | Die AIA sind Teil des Planervertrags. |
+
+    Fehlt ein Faktor, wirkt sich das auf die anderen aus. Ein Büro mit guter Software, aber ohne festgelegte Abläufe liefert Modelle, die niemand prüft. Seite 13 verwendet die fünf Faktoren als Gliederung für die Einführung von BIM im Unternehmen.
+
+    In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Dieser Kurs verwendet die Faktoren nach Blatt 8.1.
 
 ## 4 Warum Bauprojekte Zusammenarbeit benötigen {data-zeit="40" data-art="Inhalt"}
 

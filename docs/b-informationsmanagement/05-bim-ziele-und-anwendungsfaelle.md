@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 5
 ue: 4
-foundation: {termin: 1, praesenz: 75, selbststudium: 40, hinweis: "Schwerpunkt, Übung 05 vollständig, UCM als Lektüre"}
+foundation: {termin: 1, praesenz: 80, selbststudium: 50, hinweis: "Schwerpunkt, Übung 05 vollständig, Werkzeuge je Anwendungsfall als Impuls, UCM als Lektüre"}
 einleitung: >-
   Der Nutzen von BIM ergibt sich aus vereinbarten Zielen und den Anwendungsfällen, mit denen ein Projekt diese Ziele erreicht.
   Diese Seite leitet aus einem Organisationsziel ein prüfbares BIM-Ziel mit KPI ab, beschreibt Anwendungsfälle nach VDI 2552
@@ -19,8 +19,9 @@ ablauf:
   - {start: 0, dauer: 10, titel: "Einstieg: Der Bauträger will 5D"}
   - {start: 10, dauer: 30, titel: "Vom Organisationsziel zum KPI"}
   - {start: 40, dauer: 30, titel: "Anwendungsfälle"}
-  - {start: 70, dauer: 25, titel: "BIM-Dimensionen einordnen"}
-  - {start: 95, dauer: 25, titel: "Use Case Management von buildingSMART"}
+  - {start: 70, dauer: 20, titel: "BIM-Dimensionen einordnen"}
+  - {start: 90, dauer: 20, titel: "Use Case Management von buildingSMART"}
+  - {start: 110, dauer: 10, titel: "Werkzeuge je Anwendungsfall"}
   - {start: 120, dauer: 45, titel: "Übung 05", art: uebung}
   - {start: 165, dauer: 15, titel: "Quiz"}
 unterlagen:
@@ -68,6 +69,7 @@ begriffe:
   - {begriff: "IDM", text: "Information Delivery Manual nach ISO 29481-1. Methode, mit der Prozesse und Austauschanforderungen eines Anwendungsfalls beschrieben werden."}
   - {begriff: "UCM", text: "Use Case Management. Plattform von buildingSMART zur strukturierten Beschreibung und Veröffentlichung von Anwendungsfällen."}
 quellen:
+  - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01, Abschnitt 5.8 Überblick BIM-Werkzeuge in lokalen und vernetzten Systemen"}
   - {text: "VDI 2552 Blatt 2:2022-08 Begriffe, Definition BIM-Anwendung", pruefen: "zu prüfen"}
   - {text: "VDI/DIN EE 2552 Blatt 12.1:2022-10 Struktur zur Beschreibung von BIM-Anwendungsfällen (Entwurf)", url: "https://vdi.de/richtlinien/details/vdidin-ee-2552-blatt-121-building-information-modeling-structural-description-of-bim-use-cases"}
   - {text: "VDI/DIN EE 2552 Blatt 12.2:2024-03 Metadaten zur Identifikation von BIM-Anwendungsfällen (Entwurf)", url: "https://www.dinmedia.de/de/technische-regel/vdi-din-ee-2552-blatt-12-2/375473668"}
@@ -213,6 +215,30 @@ quellen:
 
 ??? punkt "Vorführung: Die Lehrperson sucht im UCM einen Anwendungsfall zur Kollisionsprüfung und öffnet die vier Kernelemente."
     Die Studierenden notieren, welche der vier Elemente der Eintrag enthält. Viele Einträge enthalten Beschreibung und Prozesskarte, aber noch keine IDS. In Übung 05 suchen die Studierenden selbst einen Eintrag.
+
+## 5 Werkzeuge je Anwendungsfall {data-zeit="110" data-art="Inhalt"}
+
+??? punkt "Das Werkzeug folgt aus dem Anwendungsfall und nicht umgekehrt."
+    Ein Büro wählt zuerst die Anwendungsfälle aus, die es anbieten will. Danach prüft es, welche Software, welche Hardware und welche gemeinsame Datenumgebung diese Anwendungsfälle erfordern. VDI/BS-MT 2552 Blatt 8.1 gliedert den Überblick über BIM-Werkzeuge deshalb nach Anwendungsfällen. Wer mit dem Kauf einer Software beginnt, richtet seine Abläufe nach dem Werkzeug aus.
+
+??? punkt "Für jeden Anwendungsfall wird eine bestimmte Werkzeugklasse benötigt."
+    Eine Werkzeugklasse fasst Programme mit derselben Aufgabe zusammen. Die Tabelle nennt die Klassen, die Sie in diesem Kurs verwenden. Die Produktnamen sind Beispiele und keine Empfehlung.
+
+    | Werkzeugklasse | Aufgabe | Anwendungsfall, Beispiel | Produkt im Kurs |
+    | --- | --- | --- | --- |
+    | Autorensoftware | Modell erstellen und Pläne ableiten | Planableitung, Mengenermittlung | Revit; im Büro auch Archicad, Vectorworks oder Allplan |
+    | Viewer | Modelle ansehen, messen und kommentieren | Modellbasierte Besprechung, Baustellenbegehung | Dalux-Viewer |
+    | Prüfsoftware | Modelle regelbasiert und auf Kollisionen prüfen | Koordination mit Kollisionsprüfung, Qualitätsprüfung | Solibri Office |
+    | Gemeinsame Datenumgebung (CDE) | Informationscontainer mit Status und Revision verwalten | Alle Anwendungsfälle mit Informationsaustausch | Dalux Box |
+    | Anforderungsmanagement | AIA, BAP und Lieferplan strukturiert führen | Erstellung von AIA und BAP | Plannerly |
+    | AVA-Software | Mengen übernehmen, Kosten ermitteln, ausschreiben | Kostenermittlung, Leistungsverzeichnis | NOVA AVA |
+    | Erfassung und Auswertung von Punktwolken | Punktwolken registrieren und in das Modell einfügen | Bestandserfassung | Scanner-Software und Revit |
+
+??? punkt "Auch die Hardware richtet sich nach dem Anwendungsfall."
+    Autorensoftware und Prüfsoftware benötigen einen Arbeitsplatzrechner mit ausreichend Arbeitsspeicher und einer leistungsfähigen Grafikkarte. Für eine Baustellenbegehung genügt ein Tablet mit einem Viewer. Für eine Bestandserfassung benötigen Sie ein Messgerät, zum Beispiel einen Laserscanner oder ein Tablet mit LiDAR-Sensor (Seite 14). Die Mindestanforderungen stehen in den Angaben der Hersteller. <span class="pruefen">Systemanforderungen der eingesetzten Versionen zu prüfen</span>
+
+??? punkt "Die gemeinsame Datenumgebung verbindet die Werkzeuge."
+    Jedes Werkzeug erzeugt oder liest Informationscontainer. Die CDE stellt sicher, dass alle Beteiligten mit demselben Stand arbeiten. Seite 08 behandelt die CDE im Einzelnen. Seite 10 zeigt, warum offene Formate den Austausch zwischen Werkzeugen verschiedener Hersteller ermöglichen.
 
 ## Übung 05: Ziele, KPI und Anwendungsfälle ableiten {.uebung data-zeit="120" data-art="Übung" data-dauer="ca. 45 min, Partnerarbeit, Rechner mit Internetzugang"}
 

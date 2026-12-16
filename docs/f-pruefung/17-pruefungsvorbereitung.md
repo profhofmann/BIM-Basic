@@ -4,7 +4,7 @@ teil: F
 teil_titel: Prüfung
 seite: 17
 ue: 2
-foundation: {termin: 3, praesenz: 60, selbststudium: 180, hinweis: "Probeprüfung ca. 40 min und Besprechung ca. 20 min"}
+foundation: {termin: 3, praesenz: 55, selbststudium: 180, hinweis: "Probeprüfung ca. 40 min und Besprechung ca. 15 min"}
 einleitung: >-
   Diese Einheit bereitet Sie auf die Foundation-Prüfung von buildingSMART vor.
   Sie lernen Ablauf und Fragenformat kennen, bearbeiten eine Probeprüfung zu

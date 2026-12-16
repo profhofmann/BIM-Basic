@@ -4,7 +4,7 @@ teil: E
 teil_titel: Anwendungsfälle in der Praxis
 seite: 14
 ue: 2
-foundation: {freiwillig: true, selbststudium: 90, hinweis: "Freiwillige Vertiefung, nicht prüfungsrelevant"}
+foundation: {termin: 3, praesenz: 10, selbststudium: 20, hinweis: "Pflicht: Abschnitte Verfahren sowie Genauigkeit und Leistungsbeschreibung. Übrige Abschnitte und Übung 14 freiwillig"}
 einleitung: >-
   Ein Umbau beginnt mit der Frage, was tatsächlich gebaut steht. Diese Einheit
   zeigt, wie eine Punktwolke den Bestand erfasst, welche Angaben das
@@ -143,6 +143,8 @@ quellen:
 
 ## Verfahren der Punktwolkenerzeugung {data-zeit="10" data-art="Inhalt"}
 
+In der Foundation ist dieser Abschnitt Pflicht.
+
 ??? punkt "Eine Punktwolke ist eine Menge gemessener Punkte und noch kein Modell."
     Jeder Punkt trägt Koordinaten im Raum. Viele Verfahren speichern zusätzlich Farbe oder Intensität. Die Punktwolke enthält keine Wände und keine Decken. Diese Bauteile entstehen erst, wenn Sie auf der Punktwolke modellieren.
 
@@ -164,6 +166,8 @@ quellen:
     Die Richtwerte stammen aus Deck 070 und sind <span class="pruefen">zu prüfen</span>. Maßgeblich ist die Angabe des Vermessungsbüros für das konkrete Projekt.
 
 ## Genauigkeit und Leistungsbeschreibung {data-zeit="25" data-art="Inhalt"}
+
+In der Foundation ist dieser Abschnitt Pflicht.
 
 ??? punkt "Die erforderliche Genauigkeit folgt aus dem Zweck der Erfassung."
     Für eine Machbarkeitsstudie genügen wenige Zentimeter. Für vorgefertigte Fassadenelemente sind Millimeter nötig. Eine höhere Genauigkeit als nötig erhöht die Kosten, ohne die Planung zu verbessern. Deshalb beschreiben Sie zuerst den Zweck und leiten daraus die Genauigkeit ab.

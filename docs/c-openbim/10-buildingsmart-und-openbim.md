@@ -4,7 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 10
 ue: 2
-foundation: {termin: 3, praesenz: 25, selbststudium: 60, hinweis: "Nur Impuls in Präsenz, Übung 10 im Selbststudium"}
+foundation: {termin: 3, praesenz: 25, selbststudium: 60, hinweis: "Impuls in Präsenz, Übung 10 als Hausarbeit vor Termin 3, sie ist Voraussetzung für Übung 11"}
 einleitung: >-
   Im Projekt arbeiten Büros mit unterschiedlicher Software zusammen.
   Diese Einheit erklärt, wer die offenen Standards für den Datenaustausch entwickelt und nach welchen Grundsätzen.

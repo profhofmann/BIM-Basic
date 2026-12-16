@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 4
 ue: 2
-foundation: {termin: 1, praesenz: 20, selbststudium: 50, hinweis: "Nur Impuls in Präsenz, Übung 04 im Selbststudium"}
+foundation: {termin: 1, praesenz: 25, selbststudium: 45, hinweis: "Impuls in Präsenz, Übung 04 gekürzt als Hausarbeit, Quiz im Selbststudium"}
 einleitung: >-
   Normen und Richtlinien legen fest, wie Informationen in einem BIM-Projekt angefordert, erzeugt, geprüft und übergeben werden.
   Diese Seite ordnet ISO 19650, VDI 2552 und DIN EN 17412-1 ein und zeigt, welches Dokument welche Frage regelt.

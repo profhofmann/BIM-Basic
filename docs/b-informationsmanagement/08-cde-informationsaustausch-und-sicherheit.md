@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 8
 ue: 3
-foundation: {termin: 2, praesenz: 75, selbststudium: 40, hinweis: "Übung 08 in Dalux vollständig, Informationssicherheit als Lektüre"}
+foundation: {termin: 2, praesenz: 70, selbststudium: 40, hinweis: "Übung 08 in Dalux vollständig, Informationssicherheit als Lektüre"}
 einleitung: >-
   Die gemeinsame Datenumgebung (CDE) ist die vereinbarte Quelle für alle Informationscontainer eines Projekts. Über Status,
   Revision und Freigabe regelt sie, welcher Stand gilt. Diese Seite zeigt den Statusablauf nach ISO 19650, die Prüfung vor
