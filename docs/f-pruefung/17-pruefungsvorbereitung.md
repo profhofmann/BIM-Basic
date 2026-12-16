@@ -350,7 +350,10 @@ quellen:
     | Frage | Seite |
     | --- | --- |
     | Worin unterscheiden sich 2D, 3D und BIM hinsichtlich Daten und Informationen? | 01 |
+    | Was bedeutet Digitalisierung? | 01 |
     | Wie steht die Bauwirtschaft bei der Digitalisierung im Branchenvergleich da? | 01 |
+    | Welche Ziele und Technologien hat die Digitalisierung? | 01 |
+    | Wie lassen sich CAD und BIM definieren? | 01 |
     | Welche vier Bausteine enthält eine Definition von BIM? | 01 |
     | Welche sechs Thesen beschreiben, was die BIM-Methode für Planungsbüros bedeutet? | 01 |
     | Welche grundlegenden Arten der Zusammenarbeit gibt es bei der BIM-Methode? | 01 |
@@ -362,8 +365,11 @@ quellen:
     | Nennen Sie zwei Autorensoftwareprodukte für die Erstellung digitaler Bauwerksmodelle. | 10 |
     | Nennen Sie ein internationales, softwareunabhängiges Austauschformat für kollaboratives Arbeiten mit BIM. | 10, 11 |
     | Ist es immer sinnvoll, alle Informationen in ein IFC-Modell zu exportieren? | 11 |
-    | Welche Ziele verfolgt der Masterplan BIM des Bundes? | 13 |
+    | Ab wann will der Bund alle Projekte nach Masterplan BIM, Level 1, durchführen? | 13 |
     | Welche Arten der Visualisierung lassen sich aus dem 3D-Modell ableiten? | 15 |
+
+??? punkt "Eine Wiederholungsübung prüft, ob Sie Detaillierungsstufen am Bild erkennen."
+    Deck 999 enthält auf den Folien 5 bis 12 eine Übung zur Feststellung der Detaillierungsstufe. Die Folien zeigen eine Mauerwerkswand mit Öffnung, einen Stahlbetonträger und eine Stütze, jeweils in vier Ausarbeitungen. Sie ordnen jede Darstellung einer der Stufen LOD 100, LOD 200, LOD 350 oder LOD 400 zu. Begründen Sie jede Zuordnung mit dem, was das Bauteil an Geometrie und Information zeigt. Seite 09 erklärt die Stufen und ihre Ablösung durch LOIN nach DIN EN ISO 7817-1.
 
 ??? punkt "Die Übung am Beispielprojekt verbindet die Lernziele mit einem durchgehenden Fall."
     Die Übung am Beispielprojekt Grundschule wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von dieser Übung.
