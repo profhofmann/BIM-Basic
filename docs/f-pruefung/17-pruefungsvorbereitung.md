@@ -47,7 +47,7 @@ quiz:
         richtig: true
         rueck: Seite 04 und Seite 08.
       - text: Teil 2
-        rueck: Teil 2 behandelt die Lieferphase. Seite 04.
+        rueck: Teil 2 behandelt die Bereitstellungsphase. Seite 04.
       - text: Teil 3
         rueck: Teil 3 behandelt die Betriebsphase. Seite 04.
       - text: Teil 4
@@ -55,7 +55,7 @@ quiz:
   - lo: "1.6"
     frage: Worin unterscheiden sich PIM und AIM?
     antworten:
-      - text: Das PIM entsteht in der Lieferphase, das AIM unterstützt den Betrieb des Bauwerks.
+      - text: Das PIM entsteht in der Bereitstellungsphase, das AIM unterstützt den Betrieb des Bauwerks.
         richtig: true
         rueck: Seite 02.
       - text: Das PIM ist ein 2D-Modell, das AIM ein 3D-Modell.
@@ -339,7 +339,7 @@ quellen:
     | Begriffspaar | Unterscheidung | Seite |
     | --- | --- | --- |
     | AIA und BAP | Anforderung des Auftraggebers gegenüber Umsetzungsplan des Auftragnehmers | 06, 07 |
-    | PIM und AIM | Lieferphase gegenüber Betriebsphase | 02 |
+    | PIM und AIM | Bereitstellungsphase gegenüber Betriebsphase | 02 |
     | IDS und BCF | Anforderung prüfen gegenüber Meldung transportieren | 12 |
     | MVD und IDS | Teilmenge des Schemas gegenüber projektspezifischer Anforderung | 11, 12 |
     | Geteilt und veröffentlicht | Abstimmung gegenüber angenommener Stand | 08 |

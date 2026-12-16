@@ -56,20 +56,20 @@ quiz:
   - lo: "1.6"
     frage: Welche Information gehört nicht zum Projektinformationsmodell?
     antworten:
-      - {text: "Ein Protokoll der Planungsbesprechung.", rueck: "Das Protokoll entsteht in der Lieferphase."}
-      - {text: "Ein Kollisionsbericht.", rueck: "Der Bericht entsteht in der Lieferphase."}
+      - {text: "Ein Protokoll der Planungsbesprechung.", rueck: "Das Protokoll entsteht in der Bereitstellungsphase."}
+      - {text: "Ein Kollisionsbericht.", rueck: "Der Bericht entsteht in der Bereitstellungsphase."}
       - {text: "Die Wartungsrechnung aus dem dritten Betriebsjahr.", richtig: true, rueck: "Die Rechnung entsteht im Betrieb und gehört zum AIM."}
-      - {text: "Ein Foto vom Baufortschritt.", rueck: "Das Foto entsteht in der Lieferphase."}
+      - {text: "Ein Foto vom Baufortschritt.", rueck: "Das Foto entsteht in der Bereitstellungsphase."}
 begriffe:
   - {begriff: Informationsmodell, text: "Satz strukturierter und unstrukturierter Informationscontainer (ISO 19650-1)."}
   - {begriff: Informationscontainer, text: "Benannte, dauerhaft gespeicherte Menge an Informationen, die sich aus einer Datei-, System- oder Anwendungsablage abrufen lässt."}
   - {begriff: Strukturierte Information, text: "Information, die eine Software auswerten kann, zum Beispiel Modell, Raumliste, Datenbank."}
   - {begriff: Unstrukturierte Information, text: "Information, die nur ein Mensch deutet, zum Beispiel PDF-Plan, Foto, Protokoll, E-Mail."}
   - {begriff: Metadaten, text: "Angaben über einen Informationscontainer, zum Beispiel Name, Revision, Status und Verfasser."}
-  - {begriff: PIM, text: "Projektinformationsmodell (project information model). Informationsmodell der Lieferphase."}
+  - {begriff: PIM, text: "Projektinformationsmodell (project information model). Informationsmodell der Bereitstellungsphase."}
   - {begriff: AIM, text: "Asset-Informationsmodell (asset information model). Informationsmodell der Betriebsphase."}
   - {begriff: Asset, text: "Gegenstand, der für eine Organisation einen Wert hat, zum Beispiel Gebäude, Brücke oder Lüftungsanlage."}
-  - {begriff: Lieferphase, text: "Planung, Ausführung und Inbetriebnahme (delivery phase)."}
+  - {begriff: Bereitstellungsphase, text: "Planung, Ausführung und Inbetriebnahme (delivery phase, Begriff nach DIN EN ISO 19650-1, 3.2.11)."}
   - {begriff: Betriebsphase, text: "Nutzung, Betrieb und Instandhaltung (operational phase)."}
   - {begriff: Auftraggeber, text: "Partei, die Informationen beauftragt und empfängt (appointing party)."}
   - {begriff: Auftragnehmer, text: "Partei, die Informationen liefert (appointed party). Der federführende Auftragnehmer (lead appointed party) bündelt die Lieferungen eines Teams."}
@@ -107,11 +107,18 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 ??? punkt "Strukturierte Information kann eine Software auswerten."
     Beispiele sind ein Bauwerksmodell mit Bauteileigenschaften, eine Raumliste als Tabelle und eine Datenbank mit Anlagendaten. Eine Software kann aus strukturierter Information Mengen ermitteln, Listen filtern und Prüfregeln anwenden.
 
+    Deck 020, Folie 22, zeigt den Unterschied am Grundriss. In der 2D-Zeichnung ist eine Wand eine Linie. Im Bauwerksmodell ist dieselbe Wand ein Bauteil mit einer Liste von Eigenschaften, zum Beispiel Typ, Dicke, Material und Brandschutzanforderung. Deck 020, Folie 21, zeigt ein Raumbuch mit Informationsangaben je Raum. Auch das Raumbuch ist strukturierte Information, wenn jede Angabe in einer eigenen Spalte steht.
+
 ??? punkt "Unstrukturierte Information kann nur ein Mensch lesen und deuten."
     Beispiele sind ein Plan als PDF, ein Foto vom Baufortschritt, ein Besprechungsprotokoll und eine E-Mail. Auch diese Information gehört zum Informationsmodell, wenn das Projekt sie benötigt.
 
 ??? punkt "Viele Entscheidungen eines Projekts stehen in unstrukturierter Information."
     Abstimmungen stehen in E-Mails, Messenger-Nachrichten und Protokollen. Ein Projekt, das nur das 3D-Modell verwaltet, verliert diese Informationen. Informationsmanagement nach ISO 19650 regelt deshalb den Umgang mit allen Informationscontainern.
+
+??? punkt "Informationsmanagement steuert den Fluss von den Anforderungen bis zu den Informationsmodellen."
+    BIM 1, Vorlesung 01, Folie 9, zeigt die Kette in vier Schritten: 1. Informationsbesteller, 2. Anforderungen (AIA/AIR), 3. Informationsbereitsteller, 4. Informationsmodelle. Die Folie zitiert dazu: „Informationsmanagement unterscheidet sich fundamental von der reinen Informationserzeugung. Es ist die prozessuale Steuerung des Flusses von Anforderungen hin zu strukturierten Modellen.“
+
+    Die ISO 19650 betrachtet BIM primär aus der Perspektive des Auftraggebers, um den gesamten Lebenszyklus eines Assets normgerecht abzubilden (BIM 1, Vorlesung 01, Folie 9). Seite 04 stellt die Normenreihe vor, Seite 06 die Anforderungen des Auftraggebers.
 
 ## 2 Informationscontainer {data-zeit="15" data-art="Inhalt"}
 
@@ -130,10 +137,29 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 
 ## 3 Projektinformationsmodell und Asset-Informationsmodell {data-zeit="25" data-art="Inhalt"}
 
-??? punkt "Das Projektinformationsmodell (PIM) ist das Informationsmodell der Lieferphase."
-    Die Lieferphase umfasst Planung, Ausführung und Inbetriebnahme. Das PIM enthält alle Informationen, die das Projektteam dafür erzeugt und benötigt: Fachmodelle, Pläne, Kollisionsberichte, Terminpläne und Protokolle.
+??? punkt "Das Projektinformationsmodell (PIM) ist das Informationsmodell der Bereitstellungsphase."
+    Die Bereitstellungsphase umfasst Planung, Ausführung und Inbetriebnahme. Das PIM enthält alle Informationen, die das Projektteam dafür erzeugt und benötigt: Fachmodelle, Pläne, Kollisionsberichte, Terminpläne und Protokolle.
 
     ![Das 3D-Modell ist ein Teil des Projektinformationsmodells. Zum PIM gehören auch Pläne, Tabellen, Berichte und Dokumente.](bilder/02-3d-modell-pim.jpg)
+
+??? punkt "Ein 3D-Modell ist nur ein möglicher Bestandteil des PIM, aber nicht das PIM selbst."
+    Deck 035, Folie 5, definiert: „Das PIM (Projekt-Informationsmodell) ist die strukturierte Gesamtheit aller für die Planungs-, Bau- und Inbetriebnahmephase eines Projekts erforderlichen und erzeugten Informationen, die in Form von Informationscontainern organisiert und fortgeschrieben werden.“
+
+    Das PIM umfasst neben 3D-Modellen auch 2D-Pläne, Listen, Protokolle, Termin- und Kostendaten sowie weitere Informationscontainer in einer klaren und sauberen Struktur. Die Folie fasst zusammen: Nicht jedes PIM ist nur ein Modell, aber jedes Modell kann Teil eines PIM sein.
+
+??? punkt "PIM und AIM unterscheiden sich in Phase, Zweck, Zustand und Beteiligten."
+    BIM 1, Vorlesung 01, Folien 12 bis 14, stellt die beiden Begriffe gegenüber.
+
+    | Kriterium | PIM (Project Information Model) | AIM (Asset Information Model) |
+    | --- | --- | --- |
+    | Normative Definition | Informationsmodell für die Bereitstellungsphase (Planen und Bauen) nach ISO 19650-1, 3.3.10 | Informationsmodell für die Betriebsphase (Nutzung) nach ISO 19650-1, 3.3.9 |
+    | Lebenszyklusphase | Bereitstellungsphase (Planung, Ausführung) | Betriebsphase (Nutzung, Erhaltung) |
+    | Primärer Zweck | Unterstützt die Durchführung und Lieferung des Bauprojekts. Dient als Arbeitsgrundlage für Fachplaner und ausführende Firmen. | Unterstützt das Asset-Management und das Facility Management (FM). Repräsentiert den exakten As-built-Zustand des fertiggestellten Bauwerks. |
+    | Primärer Fokus | Konstruktion, Machbarkeit, Baukoordination | Bewirtschaftung, Wartung, Facility Management |
+    | Typische Inhalte | Detaillierte Projektgeometrie (Konstruktion), Zeitplanung (4D), Bauweisen, Kostenberechnungen. Das PIM wächst progressiv während der Planungs- und Bauphase (Work in Progress). | Wartungsanforderungen, Leistungsdaten, Zertifikate, Anlagenkennzeichnung für den Betrieb. Direkte Verknüpfung mit dem CAFM-Zielsystem des Betreibers. |
+    | Modellzustand | Dynamisch, Work in Progress, progressiver Aufbau | Statischer, As-built, Repräsentation des Bestands |
+    | Hauptakteure | Planer, Bauunternehmen, BIM-Gesamtkoordination | Eigentümer, Betreiber, Facility Manager |
+
 
 ??? punkt "Das Asset-Informationsmodell (AIM) ist das Informationsmodell der Betriebsphase."
     Ein Asset ist ein Gegenstand, der für eine Organisation einen Wert hat, zum Beispiel ein Gebäude, eine Brücke oder eine Lüftungsanlage. Das AIM enthält die Informationen für Betrieb, Wartung und spätere Umbauten.
@@ -143,8 +169,42 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 
     Welche Informationen übernommen werden, legt der Auftraggeber vorab fest (Seite 06). Ein Kollisionsbericht aus Leistungsphase 5 wird in der Regel nicht übernommen. Die Anlagendaten der Lüftungsanlage werden übernommen.
 
+??? punkt "Bei der Übergabe wird das PIM gefiltert. Nur vertraglich geforderte Betriebsdaten fließen in das AIM."
+    BIM 1, Vorlesung 01, Folie 15, zeigt die Datenverarbeitung im Gebäudebetrieb als Trichter. Das PIM wächst in der Planungs- und Bauphase durch unzählige bautechnische Details, zum Beispiel Hilfskonstruktionen und Schalungspläne. Bei der Übergabe (Handover) wird rigoros gefiltert. Es werden ausschließlich die vertraglich geforderten, betriebsrelevanten Daten aus dem PIM extrahiert und in das AIM überführt. Ziel ist die strenge Vermeidung von Datenmüll im FM-System.
+
+    Deck 035, Folie 15, beschreibt den Lebenszyklus als Folge PIM, Übergabe und Abnahme, AIM. Die Projektphase regelt ISO 19650-2, die Betriebsphase ISO 19650-3. Mit dem Projektabschluss erfolgt eine kontrollierte Übergabe: Geprüfte Information wird übernommen und bildet die Grundlage des AIM. Das AIM wird im Betrieb fortgeschrieben. Es ist kein Endstand, sondern ein „lebendes“ Informationsmodell.
+
+??? punkt "Zwei Irrtümer zu PIM und AIM sind in der Praxis verbreitet."
+    BIM 1, Vorlesung 01, Folie 16, nennt zwei typische Missverständnisse.
+
+    | Irrtum | Mythos | Fakt |
+    | --- | --- | --- |
+    | Software-Irrtum | PIM und AIM sind eigenständige Softwareprodukte. | PIM und AIM sind Informations-Zusammenstellungen (strukturierte Modelle und unstrukturierte Dokumente) auf einem CDE, völlig unabhängig von einer spezifischen Softwaremarke. |
+    | Datenübergabe-Irrtum | Am Ende des Bauprojekts wird das gesamte PIM automatisch als 1:1-Kopie zum AIM. | Nur die in den AIR vertraglich spezifizierten und geforderten Betriebsdaten fließen ins AIM. Alles andere verbleibt im Langzeitarchiv des PIM. |
+
 ??? punkt "Bei einem Umbau liefert das AIM die Ausgangsdaten für ein neues PIM."
     Der Informationsfluss bildet einen Kreislauf über den Lebenszyklus. Je besser das AIM gepflegt ist, desto weniger Bestand muss vor einem Umbau neu erfasst werden.
+
+## 4 Management vor Koordination {data-zeit="35" data-art="Inhalt"}
+
+??? punkt "Wer koordiniert, ohne vorher Anforderungen festzulegen, erhält ein geometrisch perfektes, aber unbrauchbares Modell."
+    BIM 1, Vorlesung 01, Folie 7, vergleicht zwei Szenarien.
+
+    | Koordination ohne vorheriges Management | Management als Fundament |
+    | --- | --- |
+    | Es werden Kollisionen geprüft, die bautechnisch irrelevant sind. | OIR, PIR und AIR sind vorab klar definiert. |
+    | Daten für den Betrieb fehlen, da sie nie bestellt wurden. | Die Koordination prüft gezielt nur die vertraglich geschuldeten Attribute. |
+    | Resultat: ein geometrisch perfektes, aber informationstechnisch unbrauchbares Modell. | Resultat: ein effizienter Übergang in die Betriebsphase. |
+
+??? punkt "Management ist das Fundament, Koordination ist der Aufbau."
+    BIM 1, Vorlesung 01, Folie 8, beschreibt diese Logik als Gebäude. Das Fundament ist das Management: Zuerst wird definiert, was geliefert werden muss, in den Auftraggeber-Informationsanforderungen (AIA), im BIM-Abwicklungsplan (BAP) und in Richtlinien. Der Aufbau ist die Koordination: Danach wird geprüft, ob richtig geliefert wurde, mit Modellprüfung, Kollisionsprüfung (Clash Detection) und Issue Management. Das Management setzt die Regeln, die Koordination erzwingt deren Einhaltung.
+
+??? punkt "Drei Kernaussagen fassen die Begriffe zusammen."
+    BIM 1, Vorlesung 01, Folie 17:
+
+    1. BIM-Basiswissen (openBIM, IFC, Rollen) ist die zwingende Voraussetzung, um Informationsmanagement nach ISO 19650 betreiben zu können.
+    2. Management, also das Setzen von Regeln und Anforderungen, kommt logisch und zeitlich immer vor der Koordination, also der Modellprüfung.
+    3. Das PIM dient der Bereitstellung (Planung und Errichtung). Das AIM dient dem Betrieb. Nur gefilterte, relevante Daten gehen vom PIM in das AIM über.
 
 ## Beispiel aus der Baupraxis: Die Brandschutzklappen im Labor {data-zeit="40" data-art="Beispiel"}
 
@@ -201,7 +261,7 @@ Die Übung prüft die Lernziele 1.4 und 1.6.
     | 9 | PIM mit Übernahme in das AIM |
     | 10 | nur PIM |
 
-    Der Wartungsvertrag (3) kann auch während der Lieferphase abgeschlossen werden. Die Zuordnung „PIM mit Übernahme“ ist dann ebenfalls richtig, wenn die Begründung den Zeitpunkt nennt.
+    Der Wartungsvertrag (3) kann auch während der Bereitstellungsphase abgeschlossen werden. Die Zuordnung „PIM mit Übernahme“ ist dann ebenfalls richtig, wenn die Begründung den Zeitpunkt nennt.
 
     **Teil b.** Container 4: Das Raumbuch entsteht in der Planung und enthält Raumnummern und Flächen, die der Betreiber für die Flächenverwaltung benötigt. Container 5: Die E-Mail dokumentiert eine Abstimmung der Planung, deren Ergebnis in die Fachmodelle eingeflossen ist. Container 9: Das Bestandsmodell bildet den ausgeführten Zustand ab und dient dem Betreiber als Grundlage für Betrieb und Umbau.
 

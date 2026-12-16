@@ -31,7 +31,7 @@ quiz:
   - lo: "1.3"
     frage: Welcher Teil der ISO 19650 regelt das Informationsmanagement in der Betriebsphase der Assets?
     antworten:
-      - {text: "Teil 2", rueck: "Teil 2 regelt die Lieferphase mit Planung, Bau und Inbetriebnahme."}
+      - {text: "Teil 2", rueck: "Teil 2 regelt die Bereitstellungsphase mit Planung, Bau und Inbetriebnahme."}
       - {text: "Teil 3", richtig: true, rueck: "Teil 3 überträgt die Grundsätze auf die Betriebsphase."}
       - {text: "Teil 4", rueck: "Teil 4 regelt den Informationsaustausch und die Prüfung vor dem Statuswechsel."}
       - {text: "Teil 5", rueck: "Teil 5 regelt das sicherheitsbewusste Informationsmanagement."}
@@ -66,7 +66,7 @@ quiz:
 begriffe:
   - {begriff: "Norm", text: "Von einer anerkannten Normungsorganisation im Konsens erarbeitetes Regelwerk. Eine Norm wird durch Vertrag oder gesetzlichen Verweis verbindlich."}
   - {begriff: "Richtlinie (VDI)", text: "Technische Regel des Vereins Deutscher Ingenieure. Sie konkretisiert den Stand der Technik und wird ebenfalls erst durch Vereinbarung verbindlich."}
-  - {begriff: "Lieferphase", text: "Phase eines Projekts mit Planung, Bau und Inbetriebnahme."}
+  - {begriff: "Bereitstellungsphase", text: "Phase eines Projekts mit Planung, Bau und Inbetriebnahme."}
   - {begriff: "Betriebsphase", text: "Phase, in der ein Asset genutzt, betrieben und instand gehalten wird."}
 quellen:
   - {text: "DIN Media: Inhaltsverzeichnis Paket BIM-Normen online (Ausgabestände DIN EN ISO 19650-1 bis -6), abgerufen am 10.12.2026", url: "https://www.dinmedia.de/resource/blob/1053828/f7735c385792dd3d3e32f9d22fc2aefa/bim-normen-online-inhalt-data.pdf"}
@@ -131,7 +131,7 @@ quellen:
     | Teil | Gegenstand | Deutsche Ausgabe |
     | --- | --- | --- |
     | 1 | Begriffe und Grundsätze | DIN EN ISO 19650-1:2019-08 |
-    | 2 | Planungs-, Bau- und Inbetriebnahmephase (Lieferphase) | DIN EN ISO 19650-2:2019-08 |
+    | 2 | Planungs-, Bau- und Inbetriebnahmephase (Bereitstellungsphase) | DIN EN ISO 19650-2:2019-08 |
     | 3 | Betriebsphase der Assets | DIN EN ISO 19650-3:2021-03 |
     | 4 | Informationsaustausch | DIN EN ISO 19650-4:2023-06 |
     | 5 | Sicherheitsbewusstes Informationsmanagement | DIN EN ISO 19650-5:2021-03 |
@@ -154,7 +154,7 @@ quellen:
 ??? punkt "Wie viel Information ein Container enthalten muss, beschreibt der Informationsbedarf (LOIN)."
     ISO 19650-1 verwendet den Begriff Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. Nach Abschnitt 11.2 wird die Informationsbedarfstiefe jeder Lieferung nach ihrem Zweck bestimmt, mit Qualität, Quantität und Granularität der Informationen. Maßgeblich ist die Mindestmenge an Informationen, die eine Anforderung erfüllt. Was darüber hinausgeht, bezeichnet die Norm als Verschwendung. Die EIR legen den Informationsbedarf je Austausch fest. Wie dieser Bedarf im Einzelnen beschrieben wird, regelt DIN EN ISO 7817-1:2024-11. Seite 09 behandelt LOIN ausführlich.
 
-??? punkt "Teil 2 beschreibt die Prozessschritte der Lieferphase von der Bewertung des Bedarfs bis zum Projektabschluss."
+??? punkt "Teil 2 beschreibt die Prozessschritte der Bereitstellungsphase von der Bewertung des Bedarfs bis zum Projektabschluss."
     Teil 2 gilt für die Projektphase mit Planung, Bau und Inbetriebnahme. Er ist die normative Grundlage für AIA und BAP (Deck 035, Folie 16). Der Prozess lässt sich in vier Abschnitte gliedern (Deck 035, Folie 17):
 
     | Abschnitt | Inhalt |

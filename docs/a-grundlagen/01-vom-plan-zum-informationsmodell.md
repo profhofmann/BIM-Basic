@@ -136,6 +136,8 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 ??? punkt "Im Bauwerksinformationsmodell sind Bauteile und Räume Objekte mit Eigenschaften."
     Ein Objekt trägt Eigenschaften, zum Beispiel Material, Dicke oder Feuerwiderstandsklasse. Aus diesen Eigenschaften leitet die Software Mengen, Listen und Pläne ab. Der Plan ist damit ein Auszug aus dem Modell.
 
+    Deck 010, Folie 53, nennt das „I“ in BIM: Aus dem digitalen Gebäude sollen Mengen, Massen und Parameter ausgewertet werden. Die Folie zeigt dazu ein Gebäudemodell, aus dem eine Bauteilliste entsteht.
+
     | | CAD | Bauwerksinformationsmodell |
     | --- | --- | --- |
     | Wand | Linienpaar oder Körper | Objekt mit Eigenschaften |
@@ -147,23 +149,86 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     Die Zeiträume beschreiben die Verbreitung in Deutschland näherungsweise. Viele Büros arbeiten heute weiterhin mit CAD 2D. Ab etwa 2003 bedeutete BIM vor allem, in 3D zu modellieren, mit einer Datenbank im Hintergrund. Ab etwa 2007 verbreitete sich BIM als durchgängiger Prozess in allen Fachdisziplinen und über den gesamten Lebenszyklus des Bauwerks.
 
-## 2 Einflussfaktoren für die Entwicklung von BIM {data-zeit="15" data-art="Inhalt"}
+??? punkt "Die Stationen der Rechnerentwicklung zeigen, wie sich der Arbeitsplatz der Planung verändert hat."
+    Deck 010, Folien 21 bis 29, zeigt die Entwicklung in Bildern. 1961 arbeiten Ingenieure an Großrechnern mit einem ersten Bildschirm. 1967 zeichnen sie mit einem Lichtgriffel direkt auf dem Bildschirm. 1976 kommen Digitizer und Stylus hinzu, mit denen sich Zeichnungen in den Rechner übertragen lassen. 1985 stehen Personal Computer in Schulungsräumen. 1990 und 1994 setzt sich der PC am Arbeitsplatz durch. 1999 arbeiten Planerinnen und Planer an mehreren Bildschirmen mit farbigen 3D-Modellen. 2005 sind leistungsfähige Workstations mit 3D-Modellen Standard im Büro. Etwa seit 2013 sind Pläne und Modelle auch mobil auf dem Tablet verfügbar.
 
-??? punkt "Die Produktivität der Bauwirtschaft wächst langsamer als die der Gesamtwirtschaft."
-    Die Bauwirtschaft trägt rund 6 % zur weltweiten Wirtschaftsleistung bei. Ihre Arbeitsproduktivität ist über Jahrzehnte deutlich langsamer gestiegen als die der Gesamtwirtschaft. Im Vergleich der Wirtschaftszweige gehört der Bau zu den am wenigsten digitalisierten Branchen.
+??? punkt "Die Zukunft des Arbeitsplatzes zeichnet sich in Virtual Reality und Augmented Reality ab."
+    Deck 010, Folien 30 bis 34, fragt: „Wie sieht die Zukunft aus?“ Die Folien zeigen Arbeitsplätze mit mehreren Bildschirmen, VR-Brillen mit Controllern, Begehungen eines Modells in einem Projektionsraum und Stadtmodelle in Augmented Reality. Folie 34 zeigt eine Vision aus dem Jahr 2009. Viele dieser Bilder sind heute in Projekten bereits umgesetzt, etwa die Begehung eines Modells mit einer VR-Brille. Seite 15 behandelt Visualisierung und VR ausführlich.
+
+    Der Begriff Industrie 4.0 bündelt Schlagworte wie intelligente Systeme, Echtzeitdaten, cyber-physische Systeme, Internet der Dinge, Big Data, Smart Factory und Machine Learning (Deck 010, Folie 15). Am Bau sind diese Entwicklungen nur teilweise angekommen (Deck 010, Folie 20).
+
+## 2 Digitalisierung der Baubranche {data-zeit="15" data-art="Inhalt"}
+
+??? punkt "Digitalisierung bedeutet mehr als die Umwandlung analoger Informationen in digitale Formate."
+    Deck 010, Folie 35, nennt drei Bedeutungen. Digitalisierung bedeutet die Umwandlung analoger Informationen in digitale Formate. Digitalisierung ist die automatische, maschinenlesbare Erfassung, Verarbeitung und Verbindung von Informationen. Digitalisierung beschreibt außerdem die Veränderungsprozesse der Gesellschaft auf der Basis digitaler Prozesse.
+
+    Die Bauwirtschaft hat einen Anteil von 6 % am weltweiten Bruttoinlandsprodukt (BIP). Zur Digitalisierung gibt es nach Deck 010, Folie 35, keine Alternative, auch nicht für den Bau.
+
+??? punkt "Die Digitalisierung hat ganze Branchen umgebaut. Für die Bauwirtschaft ist offen, wie ihre Unternehmenslandschaft künftig aussieht."
+    Deck 010, Folie 36, stellt Unternehmen vor und nach der digitalen Revolution gegenüber. In der Musik standen früher Sony, Universal und EMI, heute stehen Spotify, Apple Music und Soundcloud. In den Medien folgten auf Zeitungen wie Bild, Frankfurter Allgemeine und Financial Times die Plattformen Twitter, Facebook, LinkedIn, Xing und Instagram. Im Reisen folgten auf TUI, Hilton und Thomas Cook die Plattformen Airbnb, Expedia und Kayak. In der Mobilität folgten auf Taxi und Sixt die Dienste Uber, car2go und DriveNow.
+
+    Für die Bauwirtschaft nennt die Folie Vinci, Hilti, Würth, Knauf, Saint-Gobain, Cemex, Hochtief und Strabag. Die Frage der Folie lautet: „Wie wird die Unternehmenslandschaft künftig aussehen?“
+
+??? punkt "Im Vergleich der Wirtschaftszweige gehört der Bau zu den am wenigsten digitalisierten Branchen."
+    Deck 010, Folie 37, bewertet die Durchdringung der Digitalisierung auf einer Skala von 1 (größtenteils digitalisiert) bis 4 (ansatzweise digitalisiert). Der Mittelwert aller Branchen liegt bei 2,8.
+
+    | Wirtschaftszweig | Bewertung |
+    | --- | --- |
+    | Telekommunikation | 1,82 |
+    | Medien und Unterhaltung | 1,97 |
+    | Informationstechnologie | 1,97 |
+    | Automobilhersteller | 2,05 |
+    | Elektronik und High Tech | 2,35 |
+    | Dienstleister | 2,47 |
+    | Logistik und Transport | 2,51 |
+    | Maschinen- und Anlagenbau | 2,70 |
+    | Handel | 2,90 |
+    | Pharma und Medizingeräte | 3,01 |
+    | Konsumgüter | 3,03 |
+    | Versorger | 3,10 |
+    | Automobilzulieferer | 3,12 |
+    | Chemische Industrie | 3,21 |
+    | Metall | 3,30 |
+    | Bau | 3,33 |
+    | Öl und Gas | 3,82 |
+
+    Der Bau liegt auf dem vorletzten Platz. Die Folie hebt die Automobilhersteller als Vergleich hervor. Beide Branchen stellen Einzelstücke oder Serien aus vielen zugelieferten Teilen her, sind aber sehr unterschiedlich digitalisiert.
+
+    <span class="pruefen">Quelle der Bewertung auf der Folie nicht angegeben, zu ergänzen</span>
+
+
+??? punkt "Die Baubranche hat ein Produktivitätsproblem."
+    Deck 010, Folie 38, zeigt die Entwicklung der Arbeitsproduktivität in Deutschland seit 1991. Gemessen wird die reale Bruttowertschöpfung je Erwerbstätigenstunde, das Jahr 1991 ist gleich 100 gesetzt. Das verarbeitende Gewerbe steigert seine Produktivität bis 2023 auf etwa das Doppelte. Die Gesamtwirtschaft erreicht etwa 145. Das Baugewerbe liegt seit Mitte der 1990er-Jahre unter dem Wert von 1991 und fällt zuletzt auf unter 80.
+
+    Der rechte Teil der Folie zerlegt die Entwicklung im Baugewerbe in Phasen: Bauaufschwung, Baurezession, Bauaufschwung und Bauabschwung. Die Arbeitsproduktivität bleibt in allen Phasen nahezu unverändert. Sie steigt auch im Aufschwung nicht, weil reale Bruttowertschöpfung und Arbeitsstunden gemeinsam wachsen.
+
+    Quelle der Folie: Hauptverband der Deutschen Bauindustrie, 21.11.2024, nach Daten des Statistischen Bundesamts.
+
+    Ergänzung: Die Studie „Reinventing Construction“ des McKinsey Global Institute (2017) kommt weltweit zu einem ähnlichen Ergebnis. Die Arbeitsproduktivität wächst danach in der Bauwirtschaft um 1,0 % je Jahr, in der Gesamtwirtschaft um 2,8 % je Jahr.
 
     <span class="pruefen">Zahlen nach McKinsey Global Institute 2017, zu prüfen</span>
 
     ![Balkendiagramm: Die Arbeitsproduktivität wächst in der Bauwirtschaft um 1,0 Prozent je Jahr, in der Gesamtwirtschaft um 2,8 Prozent je Jahr.](abb/01-produktivitaet.svg){.abb}
 
+## 3 Einflussfaktoren für die Entwicklung von BIM {data-zeit="20" data-art="Inhalt"}
+
 ??? punkt "Die Zahl der Fachplanungen je Projekt ist gestiegen."
     Vor allem die technische Gebäudeausrüstung (TGA) nimmt in heutigen Gebäuden mehr Raum ein als früher. Jede zusätzliche Fachplanung erhöht die Zahl der Stellen, an denen Informationen abgestimmt werden.
 
 ??? punkt "Planungsfehler sind teurer geworden."
+    Deck 010, Folie 39, nennt Zinsen und Baukosten als Herausforderung. Die Bauzinsen sind 2022 innerhalb weniger Monate stark gestiegen. Der Baupreisindex für Wohngebäude steigt seit 2021 deutlich schneller als in den Jahren davor. Quelle der Folie: immobilienfinanzierung.de, Abruf 17.12.2025.
+
     Baukosten und Zinsen sind gestiegen. Ein Fehler, der erst auf der Baustelle auffällt, verursacht Kosten für Umplanung und Verzug. Je früher ein Fehler erkannt wird, desto geringer ist der Aufwand für seine Behebung.
 
 ??? punkt "Öffentliche Auftraggeber und Betreiber fordern strukturierte Daten."
     Der Bund hat 2015 den Stufenplan Digitales Planen und Bauen veröffentlicht. Seite 13 behandelt die aktuellen Masterpläne. Betreiber benötigen die Daten des Bauwerks für die Bewirtschaftung. Seite 03 behandelt diesen Nutzen.
+
+??? punkt "Technische Systeme in Städten verändern sich unterschiedlich schnell. Gebäude gehören zu den langsamen Systemen."
+    Deck 010, Folie 40, vergleicht die Veränderungsgeschwindigkeit technischer Systeme in Städten in Jahren. Informations- und Kommunikationstechnologien erneuern sich am schnellsten, danach folgen Automobil, Gebäudetechnik und Fassaden. Die Konstruktion von Gebäuden, Verkehrsstraßen und Abwasserinfrastruktur verändern sich in Zeiträumen von 50 bis 100 Jahren. Die Stadtstruktur verändert sich in mehr als 100 Jahren.
+
+    Die Folie nennt dazu jährliche Erneuerungsraten: Kommunikation mit Wachstum von etwa 39 %, Automobil mit Neuzulassungen von etwa 6 %, Gebäude mit einer Sanierungsrate von etwa 2,4 %, Verkehrsstraßen mit Aus- und Neubau von etwa 1 % und Stadtstruktur mit Umbau von etwa 0,5 %. Ein Gebäude, das heute geplant wird, ist damit über Jahrzehnte in Betrieb. Die Informationen über dieses Gebäude müssen deshalb über einen langen Zeitraum nutzbar bleiben.
+
+    <span class="pruefen">Prozentwerte nach Deck 010, Folie 40; Quelle auf der Folie nicht angegeben</span>
 
 ??? punkt "Die Idee ist älter als ihre Verbreitung."
     Das Grundkonzept existiert seit den 1970er-Jahren. Der Begriff Building Information Model erscheint 1992 in einem Aufsatz von van Nederveen und Tolman. 2007 kannten nur 12 % der deutschen Architekten und Ingenieure BIM (Fink 2008). In einer zeitgleichen Studie in Finnland waren es 60 % (VTT 2007). Damals herrschte große Skepsis, ob sich BIM durchsetzen würde.
@@ -174,7 +239,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     ![Balkendiagramm: 2007 kannten 12 Prozent der Architekten und Ingenieure in Deutschland BIM, in Finnland 60 Prozent. 2025 arbeiten rund 20 Prozent der deutschen Betriebe mit BIM, im Handwerk unter 10 Prozent.](abb/01-verbreitung.svg){.abb}
 
-## 3 Was BIM ist {data-zeit="25" data-art="Inhalt"}
+## 4 Was BIM ist {data-zeit="25" data-art="Inhalt"}
 
 ??? punkt "BIM steht für Building Information Modeling. Die wörtliche Übersetzung beschreibt eine Tätigkeit."
     Je nach Quelle unterscheiden sich die Definitionen von BIM. Die reine Übersetzung spricht von einer Tätigkeit. Auch die englischsprachigen Definitionen meinen aber keine Tätigkeit.
@@ -221,6 +286,17 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     Erst alle vier Bausteine zusammen ergeben BIM. Ein Büro, das ein Gebäude in 3D modelliert und Pläne als PDF verschickt, erfüllt nur den ersten Baustein.
 
+??? punkt "Drei Säulen tragen BIM: Methodik statt Software, Informationsaustausch und Lebenszyklus."
+    BIM 1, Vorlesung 01, Folie 5, stellt die Bausteine als drei Säulen dar.
+
+    | Säule | Aussage der Folie |
+    | --- | --- |
+    | Methodik, nicht Software | BIM ist eine kollaborative Arbeitsmethodik. Software ist nur das ausführende Werkzeug. |
+    | Informationsaustausch | Der Wert von BIM entsteht durch definierte und standardisierte Informations-Austauschanforderungen (AIA). |
+    | Lebenszyklus | Der Blickwinkel weitet sich von der reinen Planung hin zur Nutzung und Bewirtschaftung des Bauwerks. |
+
+    Die Säulen fassen die vier Bausteine aus Deck 010, Folie 49, zusammen. Die Kollaboration steckt in der Säule Methodik, das Bauwerksinformationsmodell ist Gegenstand des Informationsaustauschs.
+
 ??? punkt "Sechs Thesen beschreiben, was die BIM-Methode für Planungsbüros bedeutet."
     1. Building Information Modeling ist eine Methode und keine Software. Die Einführung, Umsetzung und Förderung von BIM ist daher keine IT-Aufgabe, sondern eine Managementaufgabe.
     2. Die BIM-Methode lässt sich unabhängig vom Projektvolumen anwenden. Sie ist daher in absehbarer Zeit für die meisten Architekten und Ingenieure relevant, die an der Planung beteiligt sind.
@@ -244,7 +320,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Maßgeblich sind die Faktoren nach Blatt 8.1.
 
-## 4 Zusammenarbeit in Bauprojekten {data-zeit="45" data-art="Inhalt"}
+## 5 Zusammenarbeit in Bauprojekten {data-zeit="45" data-art="Inhalt"}
 
 ??? punkt "Ein Bauprojekt wird von einer Projektorganisation auf Zeit umgesetzt."
     Bauherr, Architektur, Tragwerksplanung, TGA-Planung und ausführende Firmen gehören verschiedenen Unternehmen an. Sie arbeiten nur für die Dauer des Projekts zusammen. Jede Fachplanung baut auf Informationen der anderen auf.
@@ -334,4 +410,4 @@ Die Übung prüft Lernziel 1.2. Als Hilfsmittel ist nur das Material zugelassen.
 
     **Bewertung.** Teil a ergibt 12 Punkte, je 1 Punkt für jedes richtig eingeordnete Feld mit passender Textstelle. Teil b ergibt 4 Punkte, je 1 Punkt für jeden enthaltenen Baustein. Die Übung ist ab 10 von 16 Punkten bestanden.
 
-    **Häufige Fehler.** Studierende werten „Arbeitsweise“ in Definition B nicht als Methode. Methode und Arbeitsweise sind hier gleichbedeutend. Außerdem werten Studierende den „Austausch“ in Definition B als vollwertige Kollaboration. Austausch entspricht aber der Stufe Kommunikation aus Abschnitt 4. Er ist deshalb nur ein indirekter Hinweis auf Zusammenarbeit.
+    **Häufige Fehler.** Studierende werten „Arbeitsweise“ in Definition B nicht als Methode. Methode und Arbeitsweise sind hier gleichbedeutend. Außerdem werten Studierende den „Austausch“ in Definition B als vollwertige Kollaboration. Austausch entspricht aber der Stufe Kommunikation aus Abschnitt 5. Er ist deshalb nur ein indirekter Hinweis auf Zusammenarbeit.
