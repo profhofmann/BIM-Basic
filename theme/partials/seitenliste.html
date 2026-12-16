@@ -1,0 +1,38 @@
+{% macro nummer(p) %}{{ p.meta.seite_label if p.meta.seite_label else '%02d'|format(p.meta.seite) }}{% endmacro %}
+{% if m.kursform == 'kurz' %}
+{% if not fest %}<script>try{localStorage.setItem('bim-basic:kursform','kurz')}catch(e){}</script>{% endif %}
+<h2 id="themenseiten">Themenseiten nach Terminen</h2>
+<p>Die Zeiten sind Richtwerte. Präsenz meint die Zeit im Termin, Selbststudium die Zeit für das Lesen und die Quizze davor.</p>
+{% for termin in [1, 2, 3, 0] %}
+{% set ns = namespace(liste=[]) %}
+{% for p in themen %}{% set f = p.meta.foundation or {} %}{% if (termin == 0 and f.freiwillig) or (termin and not f.freiwillig and f.termin == termin) %}{% set ns.liste = ns.liste + [p] %}{% endif %}{% endfor %}
+{% if ns.liste %}
+<h3>{% if termin %}Termin {{ termin }}{% else %}Freiwillig{% endif %}</h3>
+<table class="seitenliste">
+<thead><tr><th>Seite</th><th>Thema</th><th>Präsenz</th><th>Selbststudium</th></tr></thead>
+<tbody>
+{% for p in ns.liste %}{% set f = p.meta.foundation %}<tr><td class="nr">{{ nummer(p) }}</td><td><a href="{{ p.url|url }}">{{ p.title|e }}</a>{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</td><td class="zeit" data-label="Präsenz">{% if f.praesenz %}{{ ca(f.praesenz) }}{% else %}–{% endif %}</td><td class="zeit" data-label="Selbststudium">{% if f.selbststudium %}{{ ca(f.selbststudium) }}{% else %}–{% endif %}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% endfor %}
+{% elif m.kursform == 'lang' %}
+{% if not fest %}<script>try{localStorage.setItem('bim-basic:kursform','lang')}catch(e){}</script>{% endif %}
+<h2 id="themenseiten">Themenseiten</h2>
+{% set ns = namespace(summe=0) %}
+<table class="seitenliste">
+<thead><tr><th>Seite</th><th>Thema</th><th>Umfang</th></tr></thead>
+<tbody>
+{% for p in themen %}{% set ns.summe = ns.summe + (p.meta.ue or 0) %}<tr><td class="nr">{{ nummer(p) }}</td><td><a href="{{ p.url|url }}">{{ p.title|e }}</a></td><td class="zeit">{{ p.meta.ue }} UE</td></tr>
+{% endfor %}
+<tr class="summe"><td></td><td>Summe der Themenseiten</td><td class="zeit">{{ ns.summe }} UE</td></tr>
+</tbody>
+</table>
+{% else %}
+<h2 id="themenseiten">Themenseiten</h2>
+<ol class="themenliste">
+{% for p in themen %}<li><span class="nr">{{ nummer(p) }}</span><a href="{{ p.url|url }}">{{ p.title|e }}</a></li>
+{% endfor %}
+</ol>
+{% endif %}

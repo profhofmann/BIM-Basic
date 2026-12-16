@@ -227,4 +227,28 @@
     punkte.forEach(function (p, i) { p.open = vorDruck[i]; });
     vorDruck = null;
   });
+
+  /* Kursform: Kurzform oder Langform, gemerkt im Browser */
+  (function () {
+    if (document.documentElement.hasAttribute('data-kursform-fest')) return;
+    var schluessel = 'bim-basic:kursform';
+    function setze(form) {
+      if (form) document.documentElement.setAttribute('data-kursform', form);
+      else document.documentElement.removeAttribute('data-kursform');
+      [].forEach.call(document.querySelectorAll('[data-kursform-wahl]'), function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-kursform-wahl') === form));
+      });
+    }
+    var form = null;
+    try { form = localStorage.getItem(schluessel); } catch (e) {}
+    setze(form);
+    [].forEach.call(document.querySelectorAll('[data-kursform-wahl]'), function (b) {
+      b.addEventListener('click', function () {
+        var neu = b.getAttribute('data-kursform-wahl');
+        if (document.documentElement.getAttribute('data-kursform') === neu) neu = null;
+        try { if (neu) localStorage.setItem(schluessel, neu); else localStorage.removeItem(schluessel); } catch (e) {}
+        setze(neu);
+      });
+    });
+  })();
 })();

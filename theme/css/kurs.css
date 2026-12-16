@@ -339,3 +339,34 @@ html.vortrag{font-size:clamp(17px,1.45vw,34px)}
   .blatt table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
 @media print{.abschnitt-inhalt>h3{break-after:avoid}}
+
+/* Kursform */
+html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nur="kurz"]{display:none}
+.kursform-wahl{display:inline-flex;border:1.5px solid var(--tinte)}
+.kursform-wahl button{font:500 .75rem/1 var(--mono);padding:.3rem .55rem;border:0;background:var(--papier);color:var(--tinte);cursor:pointer}
+.kursform-wahl button+button{border-left:1.5px solid var(--tinte)}
+.kursform-wahl button[aria-pressed="true"]{background:var(--tinte);color:var(--papier)}
+.kursform-wahl button:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.vortrag .kursform-wahl{display:none}
+@media print{.kursform-wahl{display:none}}
+.seitenliste{margin-top:.5rem}
+.seitenliste .nr,.themenliste .nr{font-family:var(--mono);color:var(--grau);white-space:nowrap}
+.seitenliste .zeit{font-family:var(--mono);font-size:.8125rem;white-space:nowrap}
+.seitenliste .hinweis{font-size:.8125rem;color:var(--grau)}
+.seitenliste tr.summe td{font-weight:600;border-top:2px solid var(--tinte)}
+.themenliste{list-style:none;padding:0!important;columns:2 22rem;column-gap:2.5rem}
+.themenliste li{display:flex;gap:.9rem;break-inside:avoid;padding:.4rem 0;border-bottom:1px solid var(--haarlinie);margin:0}
+.marke span.form{font:500 .75rem/1 var(--mono);color:var(--tinte);background:var(--marker);padding:.2rem .4rem;margin-left:.35rem;vertical-align:.25em;letter-spacing:0}
+.seitenliste{table-layout:fixed}
+.seitenliste th:first-child{width:3.5rem}
+.seitenliste th:nth-child(n+3){width:8.5rem}
+@media (max-width:700px){
+  .blatt table.seitenliste{display:block;overflow:visible}
+  .seitenliste thead{display:none}
+  .seitenliste tbody{display:block}
+  .seitenliste tr{display:grid;grid-template-columns:2.4rem minmax(0,1fr);column-gap:.6rem;padding:.6rem 0;border-bottom:1px solid var(--haarlinie)}
+  .seitenliste td{border:0;padding:0}
+  .seitenliste td.zeit{grid-column:2;margin-top:.15rem}
+  .seitenliste td.zeit[data-label]::before{content:attr(data-label) " ";color:var(--grau)}
+  .seitenliste tr.summe{border-top:2px solid var(--tinte)}
+}

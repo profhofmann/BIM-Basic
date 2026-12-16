@@ -119,3 +119,43 @@ def on_page_context(context, page, config, nav):
     context["ablauf_gesamt"] = sum(int(a.get("dauer", 0)) for a in ablauf)
     context["fuenf"] = fuenf
     return context
+
+
+KURSFORM_DATEI = {"kurz": "kurzform.md", "lang": "langform.md"}
+
+
+def on_files(files, config):
+    """Getrennte Kursform-Builds: Die Übersicht der Kursform wird zur Startseite.
+
+    In mkdocs-kurzform.yml und mkdocs-langform.yml steht extra.kursform.
+    Ohne diesen Wert entsteht die Gesamtfassung mit beiden Übersichten.
+    """
+    kursform = (config.get("extra") or {}).get("kursform")
+    if not kursform:
+        return files
+    if kursform not in KURSFORM_DATEI:
+        raise ValueError(f"extra.kursform muss kurz oder lang sein, nicht {kursform!r}")
+    weg = list(KURSFORM_DATEI.values()) + ["_vorlage.md"]
+    if kursform == "lang":
+        weg.append("projekt/foundation.md")
+    for name in weg:
+        datei = files.get_file_from_path(name)
+        if datei:
+            files.remove(datei)
+    return files
+
+
+def on_page_markdown(markdown, page, config, files):
+    kursform = (config.get("extra") or {}).get("kursform")
+    if kursform:
+        # Absätze mit {: .nur-kurz } oder {: .nur-lang } gehören nur in diese Kursform.
+        andere = "lang" if kursform == "kurz" else "kurz"
+        markdown = re.sub(r"(?m)(?:^(?!\s*$).*\n)+^\{: \.nur-" + andere + r" \}\s*$\n?", "", markdown)
+    if not kursform or page.file.src_uri != "index.md":
+        return markdown
+    from mkdocs.utils import meta as meta_lesen
+    pfad = os.path.join(config["docs_dir"], KURSFORM_DATEI[kursform])
+    with open(pfad, encoding="utf-8") as f:
+        text, kopf = meta_lesen.get_data(f.read())
+    page.meta.update(kopf)
+    return text

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de"{% if config.extra.kursform %} data-kursform="{{ config.extra.kursform }}" data-kursform-fest{% endif %}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,6 +11,8 @@
 </head>
 {% set m = page.meta if page else {} %}
 {% set ist_themenseite = m.seite is defined %}
+{% set fest = config.extra.kursform %}
+{% set formname = {"kurz": "Kurzform", "lang": "Langform"} %}
 {% set ist_start = page and page.is_homepage %}
 {% set themen = [] %}{% for p in nav.pages %}{% if p.meta and p.meta.seite is defined %}{% set _ = themen.append(p) %}{% endif %}{% endfor %}
 {% macro ca(minuten) %}ca. {{ [5, ((minuten|int) + 2) // 5 * 5]|max }} min{% endmacro %}
@@ -18,7 +20,7 @@
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
 <header class="kopf">
   <div class="kopf-innen">
-    <a class="marke" href="{{ 'index.html'|url }}">{{ config.extra.kurs|e }}<span aria-hidden="true">.</span></a>
+    <a class="marke" href="{{ 'index.html'|url }}">{{ config.extra.kurs|e }}<span aria-hidden="true">.</span>{% if fest %} <span class="form">{{ formname[fest] }}</span>{% endif %}</a>
     <nav class="teile" aria-label="Kursteile">
     {% for teil in config.extra.teile %}
       {% set ns = namespace(start=none) %}
@@ -33,14 +35,18 @@
 
 {% if ist_start %}
 <section class="buehne" aria-labelledby="buehne-titel">
-  <p class="etikett">{{ config.extra.untertitel|e }} · THWS</p>
+  <p class="etikett">{% if fest == 'kurz' %}Kurzform in drei Terminen · {% elif fest == 'lang' %}Langform über das Semester · {% endif %}{{ config.extra.untertitel|e }} · THWS</p>
   <h1 id="buehne-titel">Finden Sie den Fehler, <mark>bevor ihn die Baustelle findet.</mark></h1>
   <div class="buehne-raster">
     <div class="buehne-text">
       <p class="buehne-lead">Im Modell kostet eine Kollision einen Kommentar. Auf der Baustelle kostet sie eine Kernbohrung und einen Nachtrag. Der Kurs zeigt in {{ themen|length }} Themenseiten, wie ein Projekt seine Informationen plant und prüft.</p>
       <div class="knoepfe">
-        {% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite 01 öffnen <span aria-hidden="true">→</span></a>{% endif %}
-        <a class="knopf" href="#zwei-kursfassungen">Kursfassungen vergleichen</a>
+        {% if fest == 'kurz' %}<a class="knopf voll" href="#themenseiten">Zu den drei Terminen <span aria-hidden="true">↓</span></a>
+        <a class="knopf" href="{{ 'projekt/foundation.html'|url }}">Projektaufgabe</a>
+        {% elif fest == 'lang' %}{% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite 01 öffnen <span aria-hidden="true">→</span></a>{% endif %}
+        <a class="knopf" href="{{ 'projekt/index.html'|url }}">Projektaufgabe</a>
+        {% else %}<a class="knopf voll" href="{{ 'kurzform.html'|url }}">Kurzform: drei Termine <span aria-hidden="true">→</span></a>
+        <a class="knopf" href="{{ 'langform.html'|url }}">Langform: Semester <span aria-hidden="true">→</span></a>{% endif %}
       </div>
     </div>
     <figure class="kollision">
@@ -61,14 +67,15 @@
 <section class="titelfeld folie" aria-labelledby="seitentitel">
   <ul class="kenndaten" aria-label="Umfang">
     <li>Teil {{ m.teil|e }} {{ m.teil_titel|e }} · Seite {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} von {{ config.extra.seiten_gesamt }}</li>
-    <li>BIM 1 · {{ m.ue }} UE</li>
-    {% if m.foundation %}{% set f = m.foundation %}<li>Foundation · {% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
+    {% if fest != 'kurz' %}<li data-nur="lang">Langform · {{ m.ue }} UE</li>{% endif %}
+    {% if m.foundation and fest != 'lang' %}{% set f = m.foundation %}<li data-nur="kurz">Kurzform · {% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
+    {% if not fest %}<li class="kursform-wahl" role="group" aria-label="Kursform"><button type="button" data-kursform-wahl="kurz" aria-pressed="false">Kurzform</button><button type="button" data-kursform-wahl="lang" aria-pressed="false">Langform</button></li>{% endif %}
   </ul>
   <h1 id="seitentitel">{% if worte|length > 1 %}{{ worte[:-1]|join(' ')|e }} {% endif %}<mark>{{ worte[-1]|e }}</mark></h1>
   <div class="titel-raster">
     <div class="titel-text">
       {% if m.einleitung %}<p class="einleitung">{{ m.einleitung|e }}</p>{% endif %}
-      {% if m.foundation and m.foundation.hinweis %}<p class="hinweis">Foundation: {{ m.foundation.hinweis|e }}</p>{% endif %}
+      {% if m.foundation and m.foundation.hinweis and fest != 'lang' %}<p class="hinweis" data-nur="kurz">Kurzform: {{ m.foundation.hinweis|e }}</p>{% endif %}
       <div class="knoepfe">
         <button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button>
         <button type="button" class="knopf" data-alle-punkte aria-pressed="false">Alle Punkte aufklappen</button>
@@ -165,6 +172,7 @@
 {% else %}
 <div class="blatt"><div class="textblatt">
   {{ page.content }}
+  {% if m.kursform or ist_start %}{% include "partials/seitenliste.html" %}{% endif %}
 </div></div>
 {% endif %}
 

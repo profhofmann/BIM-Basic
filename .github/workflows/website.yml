@@ -26,10 +26,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: mkdocs build --strict
+      # Zwei getrennte Websites aus demselben Bestand: /kurzform/ und /langform/
+      - run: mkdocs build --strict -f mkdocs-kurzform.yml
+      - run: mkdocs build --strict -f mkdocs-langform.yml
+      - run: |
+          mkdir -p veroeffentlichen
+          cp -r site-kurzform veroeffentlichen/kurzform
+          cp -r site-langform veroeffentlichen/langform
+          cp werkzeug/pages-start.html veroeffentlichen/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: veroeffentlichen
 
   veroeffentlichen:
     needs: bauen

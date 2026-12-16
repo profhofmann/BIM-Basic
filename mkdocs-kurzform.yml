@@ -1,0 +1,6 @@
+# Kurzform (drei Termine). Bauen: mkdocs build -f mkdocs-kurzform.yml
+INHERIT: mkdocs.yml
+site_name: BIM Basic Kurzform
+site_dir: site-kurzform
+extra:
+  kursform: kurz

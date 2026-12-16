@@ -16,7 +16,9 @@ Der Kurs ist eine Website aus Markdown-Dateien. Jede Themenseite ist Skript und 
 
 ```text
 pip install -r requirements.txt
-mkdocs serve
+mkdocs serve                              # Gesamtfassung für Lehrende
+mkdocs serve -f mkdocs-kurzform.yml       # Kurzform (drei Termine)
+mkdocs serve -f mkdocs-langform.yml       # Langform (BIM 1, Semester)
 ```
 
 ## Schriften
@@ -25,8 +27,13 @@ IBM Plex Sans und IBM Plex Mono (SIL Open Font License 1.1, Bezug über Fontsour
 
 ## Website veröffentlichen
 
-Die GitHub Action `.github/workflows/website.yml` baut die Website bei jedem Push auf `main` oder `kurs-entwurf` und veröffentlicht sie über GitHub Pages. Die Studierenden öffnen die Website im Browser und brauchen kein GitHub-Konto. Einmalig ist unter Settings > Pages die Quelle „GitHub Actions“ einzustellen.
+Die GitHub Action `.github/workflows/website.yml` baut bei jedem Push auf `main` oder `kurs-entwurf` die Kurzform und die Langform und veröffentlicht sie über GitHub Pages unter `/kurzform/` und `/langform/`. Die Stammadresse zeigt nur einen Hinweis auf den Link der Lehrperson. Die Studierenden öffnen die Website im Browser und brauchen kein GitHub-Konto. Einmalig ist unter Settings > Pages die Quelle „GitHub Actions“ einzustellen.
 
-## Zwei Kursfassungen
+## Kurzform und Langform
 
-Jede Themenseite trägt im Front Matter `ue` (Umfang in BIM 1) und `foundation` (Termin, Präsenz- und Selbststudienminuten in der Foundation, oder `freiwillig: true`). Der Plankopf zeigt beide Angaben. Die Kursübersicht `docs/index.md` und die Projektaufgabe `docs/projekt/foundation.md` beschreiben die Foundation-Fassung.
+Aus demselben Bestand entstehen zwei getrennte Websites. Studierende sehen jeweils nur ihre Kursform.
+
+- Jede Themenseite trägt im Front Matter `ue` (Umfang in der Langform) und `foundation` (Termin, Präsenz- und Selbststudienminuten in der Kurzform, oder `freiwillig: true`).
+- `mkdocs-kurzform.yml` und `mkdocs-langform.yml` setzen `extra.kursform` auf `kurz` oder `lang`. Der Hook macht dann `docs/kurzform.md` oder `docs/langform.md` zur Startseite und lässt die andere Übersicht weg. Die Langform enthält `docs/projekt/foundation.md` nicht.
+- Ein Absatz mit der Zeile `{: .nur-kurz }` oder `{: .nur-lang }` direkt darunter erscheint nur in dieser Kursform.
+- Die Gesamtfassung (`mkdocs.yml`) zeigt beide Übersichten und auf jeder Themenseite einen Umschalter. Sie ist für Lehrende gedacht.
