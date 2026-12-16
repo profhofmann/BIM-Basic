@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="13" viewBox="0 0 530 384">
+<rect x="6" y="6" width="518" height="100" class="z-strich"/>
+<text x="16" y="26" class="z-fett">Bedingungen</text><text x="104" y="26" font-size="10.5" class="z-klein">bestimmen die Informationsbedarfstiefe, gehören nicht dazu</text>
+<g class="schritt"><rect x="16" y="40" width="118" height="54" rx="8" class="z-linie f-1"/><text x="75" y="63" text-anchor="middle" class="z-fett">Anwendungsziel</text><text x="75" y="82" text-anchor="middle" class="z-klein">warum?</text></g>
+<g class="schritt"><rect x="142" y="40" width="118" height="54" rx="8" class="z-linie f-1"/><text x="202" y="63" text-anchor="middle" class="z-fett">Meilenstein</text><text x="202" y="82" text-anchor="middle" class="z-klein">wann?</text></g>
+<g class="schritt"><rect x="269" y="40" width="118" height="54" rx="8" class="z-linie f-1"/><text x="328" y="63" text-anchor="middle" class="z-fett">Akteure</text><text x="328" y="82" text-anchor="middle" class="z-klein">wer?</text></g>
+<g class="schritt"><rect x="396" y="40" width="118" height="54" rx="8" class="z-linie f-1"/><text x="455" y="63" text-anchor="middle" class="z-fett">Objekt</text><text x="455" y="82" text-anchor="middle" class="z-klein">was?</text></g>
+<line x1="265.0" y1="106" x2="265.0" y2="124" class="z-linie"/><path d="M260.0 118 L265.0 126 L270.0 118" class="z-linie"/>
+<rect x="6" y="128" width="518" height="246" class="z-strich"/>
+<text x="16" y="148" class="z-fett">Informationsbedarfstiefe: wie?</text>
+<g class="schritt"><rect x="16" y="160" width="104" height="96" class="z-linie f-2"/><text x="68" y="213" text-anchor="middle" class="z-fett">Geometrie</text>
+<rect x="128" y="160" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="189" y="179" text-anchor="middle" class="z-fett">Detaillierung</text><text x="189" y="196" text-anchor="middle" font-size="10.5" class="z-klein">vereinfacht … detailliert</text>
+<rect x="256" y="160" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="317" y="179" text-anchor="middle" class="z-fett">Dimensionalität</text><text x="317" y="196" text-anchor="middle" font-size="10.5" class="z-klein">0D, 1D, 2D, 3D</text>
+<rect x="384" y="160" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="445" y="179" text-anchor="middle" class="z-fett">Lage</text><text x="445" y="196" text-anchor="middle" font-size="10.5" class="z-klein">absolut oder relativ</text>
+<rect x="128" y="212" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="189" y="231" text-anchor="middle" class="z-fett">Darstellung</text><text x="189" y="248" text-anchor="middle" font-size="10.5" class="z-klein">symbolisch … realistisch</text>
+<rect x="256" y="212" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="317" y="231" text-anchor="middle" class="z-fett">Param. Verhalten</text><text x="317" y="248" text-anchor="middle" font-size="10.5" class="z-klein">vollständig … keines</text>
+</g>
+<g class="schritt"><rect x="16" y="264" width="104" height="44" class="z-linie f-2"/><text x="68" y="291" text-anchor="middle" class="z-fett">Alphanumerik</text>
+<rect x="128" y="264" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="189" y="283" text-anchor="middle" class="z-fett">Identifikation</text><text x="189" y="300" text-anchor="middle" font-size="10.5" class="z-klein">Name, Typ, Klasse</text>
+<rect x="256" y="264" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="317" y="283" text-anchor="middle" class="z-fett">Informationsgehalt</text><text x="317" y="300" text-anchor="middle" font-size="10.5" class="z-klein">Liste der Merkmale</text>
+</g>
+<g class="schritt"><rect x="16" y="316" width="104" height="44" class="z-linie f-2"/><text x="68" y="343" text-anchor="middle" class="z-fett">Dokumentation</text>
+<rect x="128" y="316" width="122" height="44" rx="6" class="z-linie f-papier"/><text x="189" y="335" text-anchor="middle" class="z-fett">Satz Dokumente</text><text x="189" y="352" text-anchor="middle" font-size="10.5" class="z-klein">z. B. Bericht, Zeugnis</text>
+</g>
+</svg>

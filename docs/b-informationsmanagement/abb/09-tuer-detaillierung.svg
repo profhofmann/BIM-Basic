@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="13" viewBox="0 0 620 270">
+<g class="schritt">
+<rect x="40" y="20" width="70" height="140" class="z-strich"/>
+<text x="75" y="184" text-anchor="middle" font-size="12" class="z-fett">A: Öffnung</text>
+<text x="75" y="199" text-anchor="middle" font-size="12" class="z-fett">in der Wand</text>
+<text x="75" y="216" text-anchor="middle" font-size="11" class="z-klein">Tragwerksplanung</text></g>
+<g class="schritt">
+<rect x="190" y="20" width="70" height="140" class="z-linie f-1"/>
+<text x="225" y="184" text-anchor="middle" font-size="12" class="z-fett">B: Kasten</text>
+<text x="225" y="199" text-anchor="middle" font-size="12" class="z-fett">für das Türblatt</text>
+<text x="225" y="216" text-anchor="middle" font-size="11" class="z-klein">Betrieb</text></g>
+<g class="schritt">
+<rect x="340" y="20" width="70" height="140" class="z-linie f-1"/>
+<rect x="334" y="14" width="82" height="146" class="z-linie"/><line x1="330" y1="160" x2="420" y2="160" class="z-dick"/>
+<text x="375" y="184" text-anchor="middle" font-size="12" class="z-fett">C: mit Schwelle</text>
+<text x="375" y="199" text-anchor="middle" font-size="12" class="z-fett">und Bekleidung</text>
+<text x="375" y="216" text-anchor="middle" font-size="11" class="z-klein">Kollisionsprüfung</text></g>
+<g class="schritt">
+<rect x="490" y="20" width="70" height="140" class="z-linie f-1"/>
+<rect x="484" y="14" width="82" height="146" class="z-linie"/><line x1="480" y1="160" x2="570" y2="160" class="z-dick"/>
+<rect x="500" y="30" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="526" y="30" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="500" y="54" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="526" y="54" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="500" y="78" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="526" y="78" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="500" y="102" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="526" y="102" width="22" height="20" class="z-duenn f-papier"/>
+<rect x="548" y="94" width="9" height="4" class="f-tusche"/>
+<text x="525" y="184" text-anchor="middle" font-size="12" class="z-fett">D: mit Drücker</text>
+<text x="525" y="199" text-anchor="middle" font-size="12" class="z-fett">und Verglasung</text>
+<text x="525" y="216" text-anchor="middle" font-size="11" class="z-klein">Visualisierung</text></g>
+<line x1="20" y1="240" x2="590" y2="240" class="z-linie"/><path d="M582 234 L592 240 L582 246" class="z-linie"/>
+<text x="20" y="260" font-size="11" class="z-klein">vereinfacht</text><text x="590" y="260" text-anchor="end" font-size="11" class="z-klein">detailliert</text>
+</svg>

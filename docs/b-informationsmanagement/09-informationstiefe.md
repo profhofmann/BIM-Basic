@@ -7,11 +7,11 @@ ue: 3
 foundation: {termin: 2, praesenz: 60, selbststudium: 35, hinweis: "Übung 09 auf ca. 45 min gekürzt"}
 einleitung: >-
   Ein Bauteil braucht im Vorentwurf andere Informationen als in der Ausführungsplanung.
-  Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Zweck, Meilenstein und Akteur festlegen.
+  Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Anwendungsziel, Meilenstein und Akteur festlegen.
   Sie lernen, warum eine einzelne LOD-Zahl dafür nicht ausreicht.
 zeichnung: abb/09-log-stufen.svg
 lernziele:
-  - {lo: "3.1", text: "für ein Bauteil eine LOIN-Anforderung mit Zweck, Meilenstein, Akteuren und Lieferobjekt sowie Geometrie, Alphanumerik und Dokumentation formulieren."}
+  - {lo: "3.1", text: "für ein Bauteil eine LOIN-Anforderung mit Anwendungsziel, Meilenstein, Akteuren und Objekt sowie Geometrie, Alphanumerik und Dokumentation formulieren."}
   - {lo: "1.4", text: "die Begriffe LOIN, LOG, LOI und LOD voneinander abgrenzen."}
   - {lo: "1.4", text: "die Detaillierungsstufe der Geometrie (LOG) eines Bauteils anhand seiner Beschreibung bestimmen."}
   - {lo: "3.1", text: "die Inhalte einer Modellierungsrichtlinie benennen."}
@@ -25,7 +25,7 @@ quiz:
   - lo: "1.4"
     frage: Welche Aussage beschreibt LOIN zutreffend?
     antworten:
-      - {text: "LOIN legt fest, welche Informationen ein Akteur zu einem Meilenstein für einen Zweck benötigt.", richtig: true, rueck: "LOIN geht vom Bedarf aus und umfasst geometrische Informationen, alphanumerische Informationen und Dokumentation."}
+      - {text: "LOIN legt fest, welche Informationen ein Akteur zu einem Meilenstein für ein Anwendungsziel benötigt.", richtig: true, rueck: "LOIN geht vom Bedarf aus und umfasst geometrische Informationen, alphanumerische Informationen und Dokumentation."}
       - {text: "LOIN ist eine Skala von 100 bis 500 für die Modellgenauigkeit.", rueck: "Stufen von 100 bis 500 stammen aus der LOD-Spezifikation des BIMForum und aus Praxisleitfäden. LOIN arbeitet ohne feste Stufen."}
       - {text: "LOIN beschreibt ausschließlich die geometrische Detaillierung eines Bauteils.", rueck: "Die Geometrie ist nur ein Teil. LOIN umfasst zusätzlich alphanumerische Informationen und Dokumentation."}
   - lo: "1.4"
@@ -44,14 +44,14 @@ quiz:
     frage: Welche Rolle haben die Stufen 100 bis 500 für LOG und LOI innerhalb von LOIN?
     antworten:
       - {text: "Sie sind eine vereinfachende Hilfe, die den Zuwachs an Information im Projektverlauf zeigt.", richtig: true, rueck: "Die Ableitung des Informationsbedarfs aus den Anwendungsfällen bleibt die Grundlage der Vereinbarung."}
-      - {text: "Sie ersetzen die Festlegung von Zweck, Meilenstein, Akteur und Lieferobjekt.", rueck: "Diese Voraussetzungen klärt Schritt 1. Eine Stufenzahl kann sie nicht ersetzen."}
+      - {text: "Sie ersetzen die Festlegung von Anwendungsziel, Meilenstein, Akteur und Objekt.", rueck: "Diese Bedingungen klärt Schritt 1. Eine Stufenzahl kann sie nicht ersetzen."}
       - {text: "Sie sind in DIN EN ISO 7817-1 verbindlich festgelegt.", rueck: "Die Norm arbeitet ohne Stufenzahlen. Die Stufen stammen aus Praxisleitfäden und aus der LOD-Spezifikation."}
   - lo: "3.1"
     frage: Warum reicht die Vorgabe „Modell in LOD 300“ in einer AIA nicht aus?
     antworten:
-      - {text: "Die Vorgabe nennt weder Zweck noch Merkmale. Ein Bauteil benötigt für verschiedene Anwendungsfälle unterschiedliche Informationen.", richtig: true, rueck: "LOIN verlangt die Angabe je Anwendungsfall, Meilenstein und Bauteilklasse."}
+      - {text: "Die Vorgabe nennt weder Anwendungsziel noch Merkmale. Ein Bauteil benötigt für verschiedene Anwendungsfälle unterschiedliche Informationen.", richtig: true, rueck: "LOIN verlangt die Angabe je Anwendungsfall, Meilenstein und Bauteilklasse."}
       - {text: "LOD 300 ist in Deutschland nicht zulässig.", rueck: "Es gibt kein Verbot. Die Vorgabe ist nur zu ungenau, um prüfbar zu sein."}
-      - {text: "LOD 300 ist für jede Leistungsphase zu hoch.", rueck: "Die Höhe der Stufe ist nicht das Problem. Es fehlt die Bindung an Zweck und Merkmale."}
+      - {text: "LOD 300 ist für jede Leistungsphase zu hoch.", rueck: "Die Höhe der Stufe ist nicht das Problem. Es fehlt die Bindung an Anwendungsziel und Merkmale."}
   - lo: "3.1"
     frage: Welcher Inhalt gehört in eine Modellierungsrichtlinie?
     antworten:
@@ -59,14 +59,15 @@ quiz:
       - {text: "Das Honorar der Fachplaner.", rueck: "Das Honorar regelt der Vertrag."}
       - {text: "Die BIM-Ziele des Auftraggebers.", rueck: "BIM-Ziele stehen in der AIA. Die Modellierungsrichtlinie setzt sie technisch um."}
 begriffe:
-  - {begriff: LOIN, text: "Level of Information Need, deutsch Informationsbedarfstiefe. Beschreibung der Geometrie, Alphanumerik und Dokumentation, die ein Akteur zu einem Meilenstein für einen Zweck benötigt."}
-  - {begriff: Lieferobjekt, text: "Objekt aus der vereinbarten Gliederungsstruktur, für das Informationen geliefert werden, zum Beispiel eine Bauteilklasse oder ein Dokument."}
+  - {begriff: LOIN, text: "Level of Information Need, deutsch Informationsbedarfstiefe. Nach DIN EN ISO 7817-1, 3.5, eine Vorgabe, die Umfang und Tiefe der Information definiert."}
+  - {begriff: Anwendungsziel, text: "Zweck, für den eine Information bereitgestellt wird. Die Norm verwendet diesen Begriff. Im Kurs entspricht er dem Anwendungsfall."}
+  - {begriff: Gliederungsstruktur, text: "Aufteilung eines Projekts in Objekte, zum Beispiel in Bauteilklassen oder Räume. Sie legt fest, wofür eine LOIN-Angabe gilt."}
   - {begriff: LOD, text: "Level of Development. Stufenmodell des BIMForum von 100 bis 500, das Geometrie und Information zu einer Stufenzahl zusammenfasst."}
   - {begriff: LOG, text: "Level of Geometry. Praxisbezeichnung für die Geometrie-Komponente von LOIN, oft mit Detaillierungsstufen von 100 bis 500."}
   - {begriff: LOI, text: "Level of Information. Praxisbezeichnung für die Alphanumerik-Komponente von LOIN, also Merkmale mit Werten."}
   - {begriff: Modellierungsrichtlinie, text: "Projektdokument mit Regeln, wie Bauteile modelliert, benannt, klassifiziert und Geschossen zugeordnet werden."}
 quellen:
-  - {text: "DIN EN ISO 7817-1:2024-11: Bauwerksinformationsmodellierung – Informationsbedarfstiefe – Teil 1: Konzepte und Grundsätze (ersetzt DIN EN 17412-1:2021-06)", url: "https://www.dinmedia.de/de/norm/din-en-iso-7817-1/382382712"}
+  - {text: "DIN EN ISO 7817-1:2024-11: Bauwerksinformationsmodellierung – Informationsbedarfstiefe – Teil 1: Konzepte und Grundsätze (ISO 7817-1:2024), ersetzt DIN EN 17412-1:2021-06. Genutzt: Einleitung, Abschnitte 3.5, 5, 6 und 7, Bilder 1 und 8 als eigene Nachzeichnung", url: "https://www.dinmedia.de/de/norm/din-en-iso-7817-1/382382712"}
   - {text: "DIN Media: DIN EN 17412-1:2021-06, zurückgezogen, ersetzt durch DIN EN ISO 7817-1:2024-11", url: "https://www.dinmedia.de/en/standard/din-en-17412-1/327868247"}
   - {text: "BIMForum: Level of Development Specification 2013 (Nachdruck, mit Entstehungsgeschichte ab AIA E202-2008)", url: "https://bimforum.org/wp-content/uploads/2022/06/BIMForum_LOD_2013_reprint.pdf"}
   - {text: "Bauen digital Schweiz / buildingSMART Switzerland: Level of Information Need – Grundlagen, Januar 2024 (Kapitel 7 bis 9 und 14; bezieht sich auf die Vorgängernorm SN EN 17412-1:2020)"}
@@ -90,38 +91,45 @@ quellen:
 ## 1 LOIN: Informationsbedarfstiefe nach DIN EN ISO 7817-1 {data-zeit="10" data-art="Inhalt"}
 
 ??? punkt "LOIN geht vom Bedarf aus und nicht von einer Stufe."
-    LOIN steht für Level of Information Need, deutsch Informationsbedarfstiefe. Die Norm DIN EN ISO 7817-1:2024-11 beschreibt das Konzept und ersetzt DIN EN 17412-1:2021-06. LOIN fragt, welche Informationen ein Akteur für einen Zweck zu einem Meilenstein benötigt. Die Antwort ist eine Beschreibung von Inhalten und keine Stufenzahl.
+    LOIN steht für Level of Information Need, deutsch Informationsbedarfstiefe. Die Norm DIN EN ISO 7817-1:2024-11 beschreibt das Konzept und ersetzt DIN EN 17412-1:2021-06. Die Norm definiert die Informationsbedarfstiefe in Abschnitt 3.5 als Vorgabe, die Umfang und Tiefe der Information definiert. Ein erklärtes Ziel ist, die Bereitstellung von zu vielen Informationen zu verhindern. Die Antwort auf die Frage nach dem Bedarf ist eine Beschreibung von Inhalten und keine Stufenzahl.
 
-??? punkt "Schritt 1 klärt die Voraussetzungen: warum, wann, wer und was."
-    Die Methode der Norm arbeitet in zwei Schritten. Der erste Schritt legt vier Voraussetzungen fest. Der Zweck beantwortet die Frage nach dem Warum. Er ist der Anwendungsfall, zum Beispiel der Brandschutznachweis oder die Mengenermittlung für die Kostenschätzung. Der Meilenstein beantwortet die Frage nach dem Wann, zum Beispiel das Ende der Leistungsphase 4. Die Akteure beantworten die Frage nach dem Wer. Gemeint sind der Informationslieferant und der Informationsempfänger. Das Lieferobjekt beantwortet die Frage nach dem Was. Es ist ein Objekt aus der vereinbarten Gliederungsstruktur, zum Beispiel die Bauteilklasse Innentür.
+??? punkt "Schritt 1 klärt vier Bedingungen: warum, wann, wer und was."
+    ![Schema: Oben stehen die vier Bedingungen Anwendungsziel (warum), Meilenstein (wann), Akteure (wer) und Objekt (was). Ein Pfeil führt zur Informationsbedarfstiefe (wie) mit Geometrie, Alphanumerik und Dokumentation und ihren Aspekten.](abb/09-loin-bedingungen.svg "Eigene Darstellung nach DIN EN ISO 7817-1:2024-11, Bild 8 (Beziehungsdiagramm für die Informationsbedarfstiefe)"){.abb}
 
-    Die Voraussetzungen sind selbst kein Bestandteil von LOIN. Ohne sie lässt sich LOIN aber nicht festlegen. Die Publikation „Level of Information Need – Grundlagen“ fasst den Grundsatz in der Formel „so viel wie nötig und nicht so viel wie möglich“ zusammen.
+    Abschnitt 5 der Norm nennt vier Bedingungen, die Sie vor der Festlegung klären müssen. Das Anwendungsziel beantwortet die Frage nach dem Warum. Im Kurs entspricht es dem Anwendungsfall, zum Beispiel dem Brandschutznachweis. Der Meilenstein der Informationsbereitstellung beantwortet die Frage nach dem Wann, zum Beispiel das Ende der Leistungsphase 4. Die Akteure beantworten die Frage nach dem Wer. Gemeint sind der Informationsanbieter und der Informationsempfänger. Das Objekt beantwortet die Frage nach dem Was. Es stammt aus einer vereinbarten Gliederungsstruktur, zum Beispiel die Bauteilklasse Innentür.
+
+    Die Norm stellt klar, dass die Bedingungen die Informationsbedarfstiefe beeinflussen, aber nicht zu ihr gehören. Die Publikation „Level of Information Need – Grundlagen“ nennt sie Voraussetzungen und fasst den Grundsatz in der Formel „so viel wie nötig und nicht so viel wie möglich“ zusammen.
 
 ??? punkt "Schritt 2 beschreibt den Informationsumfang mit Geometrie, Alphanumerik und Dokumentation."
-    Erst wenn die Voraussetzungen feststehen, beschreibt LOIN, wie die Information geliefert wird. Die Geometrie wird über fünf voneinander unabhängige Aspekte festgelegt. Die Alphanumerik wird über Identifikation und Inhalt festgelegt. Die Dokumentation nennt die geforderten Dokumente. Die Tabelle folgt der Darstellung der Publikation von Bauen digital Schweiz und buildingSMART Switzerland.
+    Abschnitt 6 der Norm beschreibt, wie die Information geliefert wird. Die Geometrie wird über fünf voneinander unabhängige Aspekte festgelegt. Die Alphanumerik wird über Identifikation und Informationsgehalt festgelegt. Die Dokumentation nennt einen Satz erforderlicher Dokumente. Trifft ein Aspekt nicht zu, kann die Angabe „nicht zutreffend“ lauten.
 
     | Komponente | Aspekt | Wertebereich oder Beispiel |
     | --- | --- | --- |
-    | Geometrie | Detaillierung | vereinfacht bis detailliert, z. B. Tür als Öffnung in der Wand oder mit Zarge, Türblatt und Drücker |
-    | Geometrie | Dimension | 0D als Punkt, 1D als Linie, 2D als Fläche, 3D als Körper |
+    | Geometrie | Detaillierung | vereinfacht bis detailliert |
+    | Geometrie | Dimensionalität | 0D als Punkt, 1D als Linie, 2D als Fläche, 3D als Körper |
     | Geometrie | Lage | absolut zu einem Referenzpunkt oder relativ zu einem anderen Objekt |
     | Geometrie | Darstellung | symbolisch bis realistisch, z. B. Farbe je Brandabschnitt |
-    | Geometrie | Parametrik | keine bis vollständig veränderbar |
-    | Alphanumerik | Identifikation | Name, Typbezeichnung, Klassifikation, GUID |
-    | Alphanumerik | Inhalt | Merkmale mit Werten, z. B. tragend oder nicht tragend |
-    | Dokumentation | Dokumente | Art, Anzahl und Zeitpunkt, z. B. Abnahmeprotokoll oder Garantieschein |
+    | Geometrie | parametrisches Verhalten | vollständig, teilweise oder nicht verlangt |
+    | Alphanumerik | Identifikation | Name, Typbezeichnung, Klassifizierung, Nummerierung |
+    | Alphanumerik | Informationsgehalt | Liste der erforderlichen Merkmale, z. B. tragend oder nicht tragend |
+    | Dokumentation | Satz Dokumente | z. B. Bericht, Wartungshandbuch, Prüfbescheinigung |
 
-    Über IFC lassen sich heute vor allem Detaillierung, Dimension, Lage, Identifikation und Inhalt übertragen. Die Parametrik geht beim Austausch weitgehend verloren. Seite 11 behandelt diese Grenze des Formats.
+??? punkt "Die Detaillierung hängt vom Anwendungsziel ab und nicht nur vom Projektfortschritt."
+    ![Vier Türen nebeneinander auf einem Pfeil von vereinfacht nach detailliert: A Öffnung in der Wand für die Tragwerksplanung, B Kasten für das Türblatt im Betrieb, C mit Schwelle und Bekleidung für die Kollisionsprüfung, D mit Drücker und Verglasung für die Visualisierung.](abb/09-tuer-detaillierung.svg "Eigene Darstellung nach DIN EN ISO 7817-1:2024-11, Bild 1 (Kontinuum der Detaillierung einer Tür)"){.abb}
+
+    Die Norm zeigt die Detaillierung einer Tür als Kontinuum. Für die statische Berechnung genügt eine Öffnung in der Wand. Für die Kollisionsprüfung braucht die Tür Schwelle und Bekleidung. Am selben Meilenstein können deshalb für dasselbe Objekt verschiedene Detaillierungen nötig sein. Eine Stufenzahl, die mit dem Projektfortschritt steigt, bildet diesen Unterschied nicht ab.
+
+    Über IFC lassen sich heute vor allem Detaillierung, Dimensionalität, Lage, Identifikation und Informationsgehalt übertragen. Das parametrische Verhalten geht beim Austausch weitgehend verloren. Seite 11 behandelt diese Grenze des Formats.
 
 ??? punkt "Aus einer LOIN-Angabe lässt sich eine prüfbare Anforderung ableiten."
-    Die Tabelle verbindet beide Schritte in einer LOIN-Angabe für eine Innentür im Klassentrakt der Grundschule. Die Merkmale mit Wertebereich werden auf Seite 12 zu einer maschinenlesbaren Prüfregel im Format IDS. Eine reine Stufenzahl lässt sich dagegen nicht automatisch prüfen.
+    Die Tabelle verbindet beide Schritte in einer LOIN-Angabe für eine Innentür im Klassentrakt der Grundschule. Die Merkmale mit Wertebereich werden auf Seite 12 zu einer maschinenlesbaren Prüfregel im Format IDS. Abschnitt 7 der Norm nennt genau diesen Fall als Beispiel für die Verifizierung: das Vorhandensein der Feuerwiderstandsfähigkeit an jeder Brandschutztür. Eine reine Stufenzahl lässt sich dagegen nicht automatisch prüfen.
 
     | Angabe | Innentür im Brandabschnitt |
     | --- | --- |
-    | Zweck | Brandschutznachweis |
+    | Anwendungsziel | Brandschutznachweis |
     | Meilenstein | Ende Leistungsphase 4 |
     | Akteure | Objektplanung liefert, Brandschutzplanung empfängt |
-    | Lieferobjekt | Bauteilklasse Innentür (IfcDoor) |
+    | Objekt | Bauteilklasse Innentür (IfcDoor) |
     | Geometrie | 3D, Lage absolut, Öffnungsmaß festgelegt, Darstellung vereinfacht |
     | Alphanumerik | Identifikation über Raumnummer und Türnummer, Merkmale FireRating (z. B. T30), SelfClosing und IsExternal aus Pset_DoorCommon |
     | Dokumentation | keine zu diesem Meilenstein |
@@ -138,17 +146,17 @@ quellen:
     | 2013 | PAS 1192-2 der British Standards Institution | Trennt die geometrische Detaillierung vom Informationsumfang des Modells <span class="pruefen">zu prüfen</span> |
     | 2018 | Swiss BIM LOIN-Definition (LOD), Version 07/2018, Bauen digital Schweiz | Schweizer Verständigungspapier mit Stufen für Geometrie und Information |
     | 2018 | ISO 19650-1:2018 | Führt den Begriff Level of Information Need in das Informationsmanagement ein |
-    | 2020 | EN 17412-1:2020, deutsch DIN EN 17412-1:2021-06 | Erste Norm mit der Methode für LOIN: Voraussetzungen und Informationsumfang statt Stufenzahl |
+    | 2020 | EN 17412-1:2020, deutsch DIN EN 17412-1:2021-06 | Erste Norm mit der Methode für LOIN: Bedingungen und Informationsumfang statt Stufenzahl |
     | 2024 | ISO 7817-1:2024, deutsch DIN EN ISO 7817-1:2024-11 | Überführt die Methode in die internationale Normung und ersetzt DIN EN 17412-1:2021-06 |
     | 2024 | LOIN Grundlagen und LOIN Hochbau Anwendung, Bauen digital Schweiz und buildingSMART Switzerland | Ordnen LOG und LOI als Hilfsbegriffe unter LOIN ein und lösen das Papier von 2018 ab |
 
     Die Zeitleiste erklärt, warum in AIA und BAP noch alle drei Begriffswelten nebeneinander vorkommen. Ältere Vorlagen verwenden LOD-Stufen. Neuere Vorlagen verweisen auf LOIN, behalten aber oft die Stufen als Hilfe.
 
 ??? punkt "In der Praxis bezeichnen LOG und LOI die Geometrie- und die Alphanumerik-Komponente von LOIN."
-    LOG steht für Level of Geometry, LOI für Level of Information. Die Publikationen von Bauen digital Schweiz und buildingSMART Switzerland ordnen beide Begriffe unter LOIN ein. Der Auftraggeber definiert seinen Bedarf als LOIN in den Ausschreibungsunterlagen. Der Auftragnehmer beschreibt seine Lieferung mit LOG für die Geometrie, LOI für die Alphanumerik und DOC für die Dokumente. LOG, LOI und DOC beziehen sich dabei immer auf die Aspekte aus Schritt 2 und werden unabhängig voneinander festgelegt.
+    LOG steht für Level of Geometry, LOI für Level of Information. Die Publikationen von Bauen digital Schweiz und buildingSMART Switzerland ordnen beide Begriffe unter LOIN ein. Der Auftraggeber definiert seinen Bedarf als LOIN in den Ausschreibungsunterlagen. Der Auftragnehmer beschreibt seine Lieferung mit LOG für die Geometrie, LOI für die Alphanumerik und DOC für die Dokumente. LOG, LOI und DOC beziehen sich dabei immer auf die Komponenten aus Schritt 2 und werden unabhängig voneinander festgelegt.
 
-??? punkt "Die Erläuterungen zur Norm raten davon ab, LOG, LOI und Stufenzahlen in Projekten zu vereinbaren."
-    Die Publikation „Level of Information Need – Grundlagen“ verweist auf die Erläuterungen der Norm. Danach liefern die Kürzel LOG und LOI mit den Stufen 100 bis 500 keine widerspruchsfreie und verbindliche Definition. Die Publikation verwendet die Begriffe trotzdem, weil sie in der Praxis die Verständigung erleichtern. <span class="pruefen">Wortlaut der Normerläuterung zu prüfen</span>
+??? punkt "Die Norm rät von Kürzeln ab, weil sie das Konzept zu stark vereinfachen."
+    Die Einleitung von DIN EN ISO 7817-1 begründet die Norm mit international kollidierenden Begriffen und Konzepten. Sie empfiehlt deshalb, für die Informationsbedarfstiefe kein Akronym zu verwenden. Begriffe wie Detaillierungsgrad und Grad der Geometrie erwähnt die Norm nur als gängige Praxis, deren Aspekte in der Geometrie-Komponente aufgehen. Die Publikation „Level of Information Need – Grundlagen“ berichtet, dass die Erläuterung zur Vorgängernorm davon abrät, LOG und LOI mit den Stufen 100 bis 500 in Projekten zu vereinbaren. Die Publikation verwendet die Begriffe trotzdem, weil sie in der Praxis die Verständigung erleichtern. Dieser Kurs verwendet das Kürzel LOIN aus demselben Grund.
 
 ??? punkt "Die Stufen 100 bis 500 sind eine vereinfachende Hilfe und ersetzen die Ableitung aus dem Anwendungsfall nicht."
     Die Publikation „Level of Information Need – Hochbau – Anwendung“ ordnet LOG und LOI die Stufen 100 bis 500 untergeordnet zu. Die Stufen zeigen, wie die Information im Projektverlauf zunimmt. Die Publikation betont, dass diese Vereinfachung nicht die Grundlage der Vereinbarung zwischen den Beteiligten bilden soll. Grundlage bleibt der Informationsbedarf, den Sie aus den vereinbarten Anwendungsfällen ableiten.
@@ -205,7 +213,7 @@ quellen:
     Ein hoch detailliertes Bauteil erweckt den Eindruck einer festgelegten Planung. Wenn der Wandaufbau noch offen ist, sollte die Wand keine Schichten zeigen. Andernfalls übernehmen Beteiligte Annahmen als feste Planung.
 
 ??? punkt "Die Unsicherheit eines Bauteils kennzeichnen Sie im Modell als Merkmal."
-    Manche Projekte verwenden dafür ein Merkmal „Planungsstand“ mit den Werten „Annahme“ und „abgestimmt“. Der Empfänger erkennt damit, welchen Werten er vertrauen kann. Die Regel gehört in die Modellierungsrichtlinie.
+    DIN EN ISO 7817-1 verlangt in Abschnitt 6.1, dass Status, Toleranz, Genauigkeit und Zuverlässigkeit über Metadaten verwaltet werden. Manche Projekte verwenden dafür ein Merkmal „Planungsstand“ mit den Werten „Annahme“ und „abgestimmt“. Der Empfänger erkennt damit, welchen Werten er vertrauen kann. Die Regel gehört in die Modellierungsrichtlinie.
 
 ??? punkt praxis "Praxisproblem: Die AIA verlangt LOD 300, der BAP übernimmt die Zahl ohne Merkmalliste."
     **Befund.** Zum Ende der Leistungsphase 3 importiert die Kostenplanung das Modell in NOVA AVA. Die Wände tragen keine Kostengruppe nach DIN 276, und die Zuordnung zu Kostenelementen scheitert. Das Büro verweist darauf, dass das Modell LOD 300 erfüllt.
@@ -234,7 +242,7 @@ Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly od
 | --- | --- | --- |
 | a | Bestimmen Sie für die acht Bauteilbeschreibungen die Detaillierungsstufe der Geometrie (LOG) nach den Stufen des BIMForum. | Acht Zuordnungen mit Stufe |
 | b | Begründen Sie bei Bauteil 7, warum die Stufe nicht höher liegt. | Ein Satz mit dem fehlenden Inhalt |
-| c | Legen Sie in Plannerly für die Bauteilklasse Innentür eine LOIN-Anforderung für den Zweck Brandschutznachweis zum Meilenstein „Ende Leistungsphase 4“ an. | Ein Eintrag mit Zweck, Meilenstein, Akteuren, Geometrie und drei Merkmalen |
+| c | Legen Sie in Plannerly für die Bauteilklasse Innentür eine LOIN-Anforderung für das Anwendungsziel Brandschutznachweis zum Meilenstein „Ende Leistungsphase 4“ an. | Ein Eintrag mit Anwendungsziel, Meilenstein, Akteuren, Geometrie und drei Merkmalen |
 | d | Nennen Sie ein Merkmal aus Teil c, das eine LOD-Angabe nicht festlegt. | Ein Merkmal mit Begründung |
 
 ??? punkt loesung "Musterlösung"
@@ -257,7 +265,7 @@ Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly od
 
     | Angabe | Inhalt |
     | --- | --- |
-    | Zweck | Brandschutznachweis |
+    | Anwendungsziel | Brandschutznachweis |
     | Meilenstein | Ende Leistungsphase 4 |
     | Akteure | Objektplanung liefert, Brandschutzplanung empfängt |
     | Geometrie | Lage und lichtes Öffnungsmaß festgelegt, Darstellung vereinfacht |
@@ -265,6 +273,6 @@ Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly od
 
     **Teil d.** Das Merkmal FireRating legt eine LOD-Angabe nicht fest. Die LOD-Stufe sagt nur, dass Informationen vorhanden sein sollen, aber nicht, welche.
 
-    **Bewertung.** Teil a ergibt 8 Punkte, je richtige Zuordnung 1 Punkt. Teil b ergibt 1 Punkt. Teil c ergibt 5 Punkte, je 1 Punkt für Zweck, Meilenstein, Akteure, Geometrie und Merkmale. Teil d ergibt 1 Punkt. Die Übung ist ab 9 von 15 Punkten bestanden.
+    **Bewertung.** Teil a ergibt 8 Punkte, je richtige Zuordnung 1 Punkt. Teil b ergibt 1 Punkt. Teil c ergibt 5 Punkte, je 1 Punkt für Anwendungsziel, Meilenstein, Akteure, Geometrie und Merkmale. Teil d ergibt 1 Punkt. Die Übung ist ab 9 von 15 Punkten bestanden.
 
     **Häufiger Fehler in Teil a.** Studierende stufen Bauteil 1 als LOG 400 ein, weil die Dicke exakt ist. Die exakte Dicke allein ergibt LOG 300. Für LOG 400 fehlen Schichten und Anschlüsse.
