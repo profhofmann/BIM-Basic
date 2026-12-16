@@ -149,6 +149,10 @@ quellen:
 
     Die Zuordnung ist ein Beispiel. Viele Anwendungsfälle erstrecken sich über mehrere Leistungsphasen.
 
+    ![Die Übersicht aus BIM4INFRA2020 ordnet 20 Anwendungsfälle den Leistungsphasen nach HOAI und dem Betrieb zu.](bilder/05-bim4infra-anwendungsfaelle.png)
+
+    Quelle: BIM4INFRA2020, Handreichungen und Leitfäden, Teil 6: Steckbriefe der wichtigsten BIM-Anwendungsfälle, Abschnitt 3 Übersicht der Anwendungsfälle. <span class="pruefen">Jahr und Seite zu prüfen</span>
+
 ??? punkt "Die Zahl der Anwendungsfälle und der Kreis der Beteiligten bestimmen den Umfang der BIM-Anwendung."
     Little BIM bezeichnet BIM innerhalb einer Disziplin, zum Beispiel ein Architekturbüro, das aus dem eigenen Modell Pläne ableitet. Big BIM bezeichnet BIM über Disziplinen und Phasen hinweg, zum Beispiel eine gemeinsame Kollisionsprüfung aller Fachplanungen. Für den Einstieg empfiehlt Deck 060, mit wenigen Anwendungsfällen zu beginnen, die einen klaren Nutzen zeigen.
 
@@ -199,6 +203,10 @@ quellen:
 
 ??? punkt "Das UCM folgt der Methode Information Delivery Manual (IDM) nach ISO 29481-1."
     Ein IDM beschreibt, wer wem welche Information wann liefert. Die Prozessdefinition wird als Prozesskarte dargestellt. Aus den Austauschanforderungen entsteht eine IDS, mit der sich ein IFC-Modell automatisch prüfen lässt. Seite 12 behandelt IDS.
+
+    ![Die Prozesskarte zeigt den Anwendungsfall Gebäudehülle in BPMN-Notation. Jede Bahn steht für eine Rolle, jedes Dokumentsymbol für eine Informationslieferung.](bilder/05-prozesskarte-gebaeudehuelle.png)
+
+    Quelle: buildingSMART Switzerland, Prozesskarte Use Case Gebäudehülle. <span class="pruefen">Titel und Jahr zu prüfen</span>
 
 ??? punkt "Der Nutzen liegt in der Wiederverwendung."
     Ein Auftraggeber muss einen Anwendungsfall nicht neu beschreiben, wenn ein geprüfter Eintrag vorliegt. Planungsbüros finden dieselbe Struktur in verschiedenen Projekten wieder. Die Qualität der Einträge ist unterschiedlich. Prüfen Sie vor der Übernahme, ob Status, Herkunft und Detaillierung zum eigenen Projekt passen.

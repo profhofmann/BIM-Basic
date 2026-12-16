@@ -92,6 +92,10 @@ quellen:
 ??? punkt "Voraussetzung ist eine BIM-Strategie des Auftraggebers."
     Der Satz „Wir würden gern auch mal BIM machen“ reicht nicht aus (Deck 060). Der Auftraggeber muss wissen, welche Ziele er verfolgt und welche Anwendungsfälle er einsetzen will. Für den Einstieg empfiehlt sich ein Pilotprojekt mit wenigen Anwendungsfällen.
 
+    ![Der BIM-Referenzprozess ordnet AIA und BAP den Phasen des Projekts zu.](bilder/06-referenzprozess-stufenplan.jpg)
+
+    Quelle: Stufenplan BIM, schematische Darstellung des BIM-Referenzprozesses, planen-bauen 4.0 GmbH.
+
 ## 2 Die Hierarchie der Informationsanforderungen {data-zeit="20" data-art="Inhalt"}
 
 ??? punkt "ISO 19650-1 unterscheidet vier Arten von Informationsanforderungen."
@@ -120,6 +124,10 @@ quellen:
 ??? punkt "Die AIA sind das Lastenheft des Auftraggebers und werden Vertragsbestandteil."
     Die AIA enthalten Ziel-, Struktur- und Inhaltsvorgaben (Deck 060). Sie entsprechen in der Systematik der ISO 19650 weitgehend den EIR. Die AIA beschreiben, was geliefert wird. Wie das Projektteam liefert, beschreibt der BAP (Seite 07).
 
+    ![Deckblatt der AIA-Vorlage der DEGES für die Objektplanung, Version 2.00.](bilder/06-aia-deges.png)
+
+    Auch Auftraggeber der Infrastruktur veröffentlichen AIA-Vorlagen. Quelle: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH, BIM-Auftraggeber-Informationsanforderungen (AIA) für Objektplanung, Version 2.00. <span class="pruefen">Jahr zu prüfen</span>
+
 ??? punkt "Die Muster-AIA des Bundes zeigt einen typischen Aufbau."
     | Kapitel | Inhalt |
     | --- | --- |
@@ -133,6 +141,10 @@ quellen:
     | 9 | Technologien, Datenschutz und Datensicherheit |
 
     Quelle: Arbeitshilfe Muster-AIA, BIM für Bundesbauten. Die Muster-AIA nummeriert 21 Anwendungsfälle von 000 bis 200, zum Beispiel 050 Koordination der Fachgewerke und 100 Mengen- und Kostenermittlung.
+
+    ![Deckblatt der Arbeitshilfe Muster-AIA aus dem BIM-Handbuch für Bundesbauten.](bilder/06-muster-aia-bund.jpg)
+
+    Quelle: BIM-Handbuch, Arbeitshilfe Muster-AIA, BIM für Bundesbauten, herausgegeben von Bundesministerien und Bundesbau. <span class="pruefen">Ausgabe und Jahr zu prüfen</span>
 
 ??? punkt "Gute AIA lassen den Auftragnehmern Methodenfreiheit."
     Die AIA legen das Ergebnis fest, nicht das Werkzeug. „Alle digitalen Liefergegenstände sind in neutralen (nichtproprietären) Datenaustauschformaten zu übergeben“ ist eine Anforderung an das Ergebnis (Muster-AIA, Kapitel 4). Die Vorgabe einer bestimmten Modellierungssoftware schränkt den Wettbewerb ein.

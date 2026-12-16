@@ -171,8 +171,16 @@ quellen:
 ??? punkt "Der Bund führt BIM für Bundesbauten und Bundesfernstraßen schrittweise ein."
     Für den Hochbau gilt der Masterplan BIM für Bundesbauten von 2021. Für die Infrastruktur gilt der Masterplan BIM Bundesfernstraßen. Beide Pläne legen Stufen fest, nach denen BIM verbindlich wird. <span class="pruefen">zu prüfen: aktueller Stand der Verbindlichkeit 2026</span>
 
+    ![Der Zeitstrahl des Masterplans zeigt drei Level. Level I gilt ab 2023 für alle Baumaßnahmen, Level II und III folgen zuerst für sehr große Baumaßnahmen.](bilder/13-masterplan-level.png)
+
+    Quelle: Masterplan BIM für Bundesbauten, Erläuterungsbericht, Bundesministerium des Innern, für Bau und Heimat und Bundesministerium der Verteidigung. <span class="pruefen">Jahreszahlen der Level am Original prüfen</span>
+
 ??? punkt "Der Bund stellt Arbeitshilfen bereit, die Büros direkt verwenden können."
     Zu den Arbeitshilfen gehören Steckbriefe für Anwendungsfälle und Rollen sowie Muster für AIA. BIM Deutschland bündelt diese Unterlagen als Zentrum für die Digitalisierung des Bauwesens. Ein Büro, das sich auf Bundesprojekte bewirbt, sollte diese Muster kennen.
+
+    ![Deckblätter der Steckbriefe der wichtigsten BIM-Anwendungsfälle aus BIM4INFRA2020 und der Broschüre Basiswissen zu Auftraggeber-Informationsanforderungen von buildingSMART Deutschland.](bilder/13-arbeitshilfen-bim4infra-bsd.jpg)
+
+    Quelle: BIM4INFRA2020, Teil 6: Steckbriefe der wichtigsten BIM-Anwendungsfälle; buildingSMART Deutschland, Basiswissen zu Auftraggeber-Informationsanforderungen (AIA). <span class="pruefen">Jahr zu prüfen</span>
 
 ??? punkt "Länder und Kommunen verlangen BIM bisher uneinheitlich."
     Einzelne Länder und große Städte haben eigene Leitfäden und Muster-AIA. Kleinere Kommunen verlangen BIM selten. Die Anforderung steht in jedem Fall in den Vergabeunterlagen des einzelnen Projekts. <span class="pruefen">zu prüfen: Stand in Bayern</span>

@@ -137,7 +137,7 @@ quellen:
 
     ![Der Dialog für die IFC-Exporteinstellung in Autodesk Revit. Auf der Registerkarte Allgemein stehen IFC-Version, Austauschanforderung und Koordinatenbasis.](bilder/11-revit-ifc-export.png)
 
-    Das Feld Koordinatenbasis entscheidet über die Lage des Modells. Das Praxisproblem weiter unten zeigt die Folgen einer falschen Wahl.
+    Das Feld Koordinatenbasis entscheidet über die Lage des Modells. Das Praxisproblem weiter unten zeigt die Folgen einer falschen Wahl. Bildschirmfoto: Autodesk Revit, Dialog IFC-Export.
 
 ??? punkt "Die Zuordnung von Kategorien zu IFC-Klassen wird in einer Tabelle gepflegt."
     Revit führt dafür eine Zuordnungstabelle für Kategorien. Einzelne Bauteile ordnen Sie über den Parameter IfcExportAs einer anderen Klasse zu. Das Proxy-Problem aus dem Einstieg lösen Sie an dieser Stelle.

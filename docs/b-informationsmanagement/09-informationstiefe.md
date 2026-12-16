@@ -107,6 +107,10 @@ quellen:
 ??? punkt "Jede LOIN-Angabe nennt Zweck, Meilenstein, Beteiligte und Objekt."
     Der Zweck ist der Anwendungsfall, zum Beispiel die Kostenermittlung in NOVA AVA. Der Meilenstein ist ein Zeitpunkt, zum Beispiel das Ende der Leistungsphase 3. Die Beteiligten sind der Liefernde und der Empfangende der Information. Das Objekt ist die Bauteilklasse, zum Beispiel Innentür.
 
+    ![Die Tabelle legt für jedes Objekt der Architektur LoG und LoI je Projektphase fest. Für die Fassade sind im Bauprojekt LoG 300 und LoI 400 markiert.](bilder/09-log-loi-matrix.png)
+
+    Die Tabelle trennt LoG und LoI, statt eine LOD-Zahl zu vergeben. Sie kann zu Projektbeginn als Teil der AIA festgelegt werden. Quelle: Verständigungspapier der Verbände Bauen digital Schweiz und buildingSMART Switzerland. <span class="pruefen">Titel und Jahr zu prüfen</span>
+
 ??? punkt "LOIN unterscheidet geometrische Informationen, alphanumerische Informationen und Dokumentation."
     Die geometrischen Informationen umfassen Detaillierung, Dimensionalität, Lage, Erscheinung und parametrisches Verhalten. Die alphanumerischen Informationen umfassen Identifikation und Merkmale. Die Dokumentation umfasst zugehörige Dokumente wie Datenblätter oder Prüfzeugnisse.
 

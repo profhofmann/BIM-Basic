@@ -126,6 +126,10 @@ quellen:
 ??? punkt "Rollen beschreiben Aufgaben und Befugnisse, keine Personen."
     Eine Person kann mehrere Rollen ausfüllen. Eine Rolle kann im Laufe des Projekts auf eine andere Person übergehen. Deshalb stehen in der Verantwortlichkeitsmatrix Rollen und keine Namen.
 
+    ![Das Organigramm zeigt Auftraggeber, BIM-Management, Projektsteuerung, Objektplanung mit BIM-Gesamtkoordination, Fachplanung und ausführende Firmen mit ihren Koordinationsbeziehungen.](bilder/07-organigramm-rollen.png)
+
+    Quelle: Eschenbruch, BIM-Leistungsbilder, Kapellmann Rechtsanwälte. <span class="pruefen">Titel und Jahr zu prüfen</span>
+
 ??? punkt "Die Muster-AIA des Bundes unterscheidet fünf BIM-Rollen."
     | Rolle | Seite | Aufgabe |
     | --- | --- | --- |
