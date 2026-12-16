@@ -209,6 +209,10 @@ def on_files(files, config):
     weg = list(KURSFORM_DATEI.values()) + ["_vorlage.md"]
     if kursform == "lang":
         weg.append("projekt/foundation.md")
+    if kursform == "kurz":
+        # Die Kurzform hat nur die begleitende Übung (projekt/foundation.md).
+        weg += ["projekt/index.md", "projekt/bewertung.md"]
+        weg += [f.src_uri for f in files if re.match(r"projekt/m\d-.*\.md$", f.src_uri)]
     for name in weg:
         datei = files.get_file_from_path(name)
         if datei:
