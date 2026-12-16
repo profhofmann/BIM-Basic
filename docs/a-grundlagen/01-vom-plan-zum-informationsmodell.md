@@ -67,6 +67,7 @@ quiz:
       - {text: "Daten", rueck: "Der Faktor Daten betrifft die Informationen im Modell. Die Frage betrifft Abläufe."}
       - {text: "Keiner, Software genügt für die Einführung", rueck: "Blatt 8.1 bezieht die Basiskenntnisse auf alle fünf Faktoren."}
 begriffe:
+  - {begriff: Kollaboration, text: "Höchste Stufe der Zusammenarbeit. Die Beteiligten entwickeln Lösungen von Anfang an gemeinsam und digital gestützt. Sie setzt Kommunikation, Koordination und Kooperation voraus."}
   - {begriff: "BIM-Faktoren", text: "Fünf Bereiche nach VDI/BS-MT 2552 Blatt 8.1, die ein Projekt oder Unternehmen für BIM gestalten muss: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen."}
   - {begriff: CAD, text: "Computer-Aided Design. Rechnergestütztes Zeichnen und Konstruieren."}
   - {begriff: Bauwerksinformationsmodell, text: "Digitales Abbild eines Bauwerks aus Objekten mit Eigenschaften. Kurz: Modell."}
@@ -78,6 +79,8 @@ begriffe:
   - {begriff: BIM-Koordination, text: "Rolle, die Fachmodelle zusammenführt und prüft."}
 quellen:
   - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01 Building Information Modeling, Qualifikationen, Basiskenntnisse, Abschnitt 5 (fünf BIM-Faktoren)"}
+  - {text: "Deck 020 Basiswissen Koordination, Version 02.0 (Folie 7 Definition Kollaboration, Folie 19 Pyramide der Zusammenarbeit)"}
+  - {text: "DB Netz AG: Kollaboratives Arbeiten als Qualitätskriterium von BIM", url: "https://www1.deutschebahn.com/db-netz-bim/Standards/Kollaboratives-Arbeiten-als-Qualitaetskriterium-von-BIM-5536964", pruefen: "Erreichbarkeit der Seite zu prüfen"}
   - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18, Lernziele mit den fünf BIM-Faktoren in abweichender Benennung; Folien 47 und 48, Herleitung Tätigkeit, Modell, Methode)"}
   - {text: "VDI 2552 Blatt 2: Building Information Modeling, Begriffe", pruefen: "Ausgabestand und Wortlaut zu prüfen"}
   - {text: "DIN SPEC 91400: Building Information Modeling, Klassifikation nach STLB-Bau", pruefen: "Titel und Wortlaut zu prüfen"}
@@ -194,7 +197,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Maßgeblich sind die Faktoren nach Blatt 8.1.
 
-## 4 Warum Bauprojekte Zusammenarbeit benötigen {data-zeit="40" data-art="Inhalt"}
+## 4 Zusammenarbeit in Bauprojekten {data-zeit="40" data-art="Inhalt"}
 
 ??? punkt "Ein Bauprojekt wird von einer Projektorganisation auf Zeit umgesetzt."
     Bauherr, Architektur, Tragwerksplanung, TGA-Planung und ausführende Firmen gehören verschiedenen Unternehmen an. Sie arbeiten nur für die Dauer des Projekts zusammen. Jede Fachplanung baut auf Informationen der anderen auf.
@@ -203,6 +206,20 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
     In vielen Projekten werden Pläne als PDF per E-Mail verschickt und Abstimmungen per Messenger getroffen. Welcher Planstand gilt, steht dann in Postfächern und Chatverläufen. Bei fünf Beteiligten entstehen zehn Verbindungen.
 
     ![Fünf Projektbeteiligte, jeder ist mit jedem direkt verbunden. Es entstehen zehn Verbindungen.](abb/01-uebergaben.svg){.abb}
+
+??? punkt "Zusammenarbeit lässt sich in vier Stufen beschreiben: Kommunikation, Koordination, Kooperation und Kollaboration."
+    ![Pyramide mit vier Stufen. Unten Kommunikation, darüber Koordination, darüber Kooperation, an der Spitze Kollaboration.](abb/01-zusammenarbeit-stufen.svg "Eigene Darstellung nach DB Netz AG, Kollaboratives Arbeiten als Qualitätskriterium von BIM, und Deck 020, Folie 19"){.abb}
+
+    Jede Stufe setzt die darunterliegenden voraus. Die Tabelle erläutert die Stufen am Lüftungsschacht aus dem Beispiel unten.
+
+    | Stufe | Was die Beteiligten tun | Beispiel Lüftungsschacht |
+    | --- | --- | --- |
+    | Kommunikation | Sie tauschen Informationen aus. Jede Fachplanung arbeitet für sich. | Die TGA-Planung verschickt den geänderten Plan als PDF per E-Mail. |
+    | Koordination | Sie stimmen ihre Teilergebnisse zu festen Zeitpunkten ab. | Die BIM-Koordination prüft die Fachmodelle wöchentlich auf Kollisionen. |
+    | Kooperation | Sie verfolgen ein gemeinsames Ziel und teilen die Aufgaben auf. Jede Partei verantwortet ihren Teil. | TGA-Planung und Tragwerksplanung legen fest, wer Durchbrüche plant und wer sie freigibt. |
+    | Kollaboration | Sie entwickeln Lösungen von Anfang an gemeinsam und digital gestützt. | Beide Fachplanungen legen die Schachtlage gemeinsam am Koordinationsmodell fest, bevor sie modellieren. |
+
+    Die Deutsche Bahn beschreibt Kollaboration im BIM-Kontext als „synchronisierte, digital gestützte und koordinierte Zusammenarbeit, bei der die Beteiligten von Anfang an versuchen, gemeinsam Lösungen und Ziele zu entwickeln“. <span class="pruefen">Wortlaut nach Deck 020, Folie 7; Quelle online zu prüfen</span> Für Kollaboration sind Regeln zur Modellierung und zum Datenaustausch nötig. Diese Regeln stehen in Modellierungsrichtlinie, AIA und BAP.
 
 ??? punkt "BIM setzt eine gemeinsame, abgestimmte Datengrundlage voraus."
     Alle Beteiligten liefern ihre Informationen an eine gemeinsame Stelle und rufen sie dort ab. Die Regeln dafür legen Auftraggeber und Auftragnehmer fest. Die Seiten 06 bis 08 behandeln diese Regeln.
