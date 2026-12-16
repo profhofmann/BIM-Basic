@@ -370,3 +370,6 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
   .seitenliste td.zeit[data-label]::before{content:attr(data-label) " ";color:var(--grau)}
   .seitenliste tr.summe{border-top:2px solid var(--tinte)}
 }
+
+/* Fließtext trennt auch auf breiten Bildschirmen, damit lange Fachwörter keine Lücken am Zeilenende reißen */
+.blatt p,.blatt li,.blatt td,.blatt dd,.blatt blockquote,.einleitung{hyphens:auto;-webkit-hyphens:auto}
