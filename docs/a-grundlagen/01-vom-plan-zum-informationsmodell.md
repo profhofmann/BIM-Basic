@@ -78,7 +78,7 @@ begriffe:
   - {begriff: BIM-Koordination, text: "Rolle, die Fachmodelle zusammenführt und prüft."}
 quellen:
   - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01 Building Information Modeling, Qualifikationen, Basiskenntnisse, Abschnitt 5 (fünf BIM-Faktoren)"}
-  - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18, Lernziele mit den fünf BIM-Faktoren in abweichender Benennung)"}
+  - {text: "Deck 010 Einführungsvorlesung, Version 02.3 (Folie 18, Lernziele mit den fünf BIM-Faktoren in abweichender Benennung; Folien 47 und 48, Herleitung Tätigkeit, Modell, Methode)"}
   - {text: "VDI 2552 Blatt 2: Building Information Modeling, Begriffe", pruefen: "Ausgabestand und Wortlaut zu prüfen"}
   - {text: "DIN SPEC 91400: Building Information Modeling, Klassifikation nach STLB-Bau", pruefen: "Titel und Wortlaut zu prüfen"}
   - {text: "McKinsey Global Institute (2017): Reinventing Construction. A Route to Higher Productivity", pruefen: "Zahlen zu prüfen"}
@@ -158,15 +158,23 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
 ## 3 Was BIM ist {data-zeit="30" data-art="Inhalt"}
 
-??? punkt "BIM steht für Building Information Modeling."
-    Wörtlich übersetzt bezeichnet der Begriff eine Tätigkeit: die Bauwerksinformationsmodellierung. Das Ergebnis dieser Tätigkeit ist das Bauwerksinformationsmodell. Der Kurs spricht von Bauwerken, weil BIM auch für Brücken und Straßen angewendet wird.
+??? punkt "BIM steht für Building Information Modeling. Gemeint ist weder die Tätigkeit noch das Modell, sondern eine Methode."
+    Die wörtliche Übersetzung führt in die Irre. Die Tabelle zeigt drei Lesarten der Abkürzung. Nur die dritte trifft, was die Normen und Richtlinien unter BIM verstehen.
+
+    | Lesart | Übersetzung | Was damit gemeint wäre | Warum sie nicht genügt |
+    | --- | --- | --- | --- |
+    | Tätigkeit | Bauwerks-Informations-Modellierung | das Modellieren am Rechner | Modellieren allein ist Arbeit in einer Software. Zusammenarbeit und Nutzung der Daten fehlen. |
+    | Gegenstand | Bauwerks-Informations-Modell | die Datei mit dem 3D-Modell | Ein Modell ist ein Ergebnis. Es sagt nicht, wer es wann wofür nutzt. |
+    | Methode | Building Information Method | ein Vorgehen für Planung, Bau und Betrieb auf Grundlage eines gemeinsamen Modells | Diese Lesart umfasst Tätigkeit, Modell, Beteiligte und Prozesse. |
+
+    Die Bezeichnung „Building Information Method“ ist keine offizielle Langform. Sie ist eine Merkhilfe aus der Vorlesung und fasst zusammen, was die Definitionen gemeinsam haben. Der Kurs spricht außerdem von Bauwerken und nicht von Gebäuden, weil BIM auch für Brücken und Straßen angewendet wird.
 
 ??? punkt "VDI 2552 Blatt 2 definiert BIM als Methodik."
     > „<mark>Methodik</mark> zur Planung, zur Ausführung und zum Betrieb von Bauwerken mit einem <mark>kollaborativen Ansatz</mark> auf Grundlage eines <mark>digitalen Bauwerks-Informations-Modells</mark> zur <mark>gemeinschaftlichen Nutzung</mark>.“
 
     <span class="pruefen">Wortlaut nach Deck 010, am Normtext zu prüfen</span>
 
-    Die Definition enthält vier Merkmale. BIM ist ein Vorgehen. Die Beteiligten arbeiten zusammen. Grundlage ist ein digitales Modell. Alle Beteiligten nutzen dieses Modell gemeinsam.
+    Die Definition bestätigt die dritte Lesart. Sie enthält vier Merkmale. BIM ist ein Vorgehen. Die Beteiligten arbeiten zusammen. Grundlage ist ein digitales Modell. Alle Beteiligten nutzen dieses Modell gemeinsam.
 
 ??? punkt "BIM ist eine Methode. Software ist ihr Werkzeug."
     Die Richtlinie verwendet das Wort Methodik. Der Kurs spricht kurz von der BIM-Methode. Wer BIM einführt, verändert Abläufe und Zuständigkeiten im Projekt. Die Beschaffung einer Software reicht dafür nicht aus.
