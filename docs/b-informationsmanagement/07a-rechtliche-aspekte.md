@@ -5,7 +5,7 @@ teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 7
 seite_label: "07a"
 ue: 2
-foundation: {termin: 2, praesenz: 20, selbststudium: 30, hinweis: "Vortrag mit Fallbeispiel in Präsenz, Übung 07a und Quiz im Selbststudium"}
+foundation: {termin: 2, praesenz: 20, selbststudium: 35, hinweis: "Vortrag mit Fallbeispiel in Präsenz, Übung 07a und Quiz im Selbststudium"}
 einleitung: >-
   Ein BIM-Projekt verändert, was ein Planungsbüro liefert und wofür es einsteht. Diese Einheit zeigt, wie Vergütung,
   Vergabe, Haftung, Urheberrecht und Vertragsgestaltung mit BIM zusammenhängen. Die Seite ersetzt keine Rechtsberatung.
@@ -80,6 +80,13 @@ quellen:
 
 ??? punkt "BIM verändert die Leistungen, die die HOAI beschreibt."
     Viele Grundleistungen bleiben inhaltlich bestehen, zum Beispiel das Erstellen von Plänen und Kostenermittlungen. Mit BIM entstehen diese Ergebnisse aus dem Modell. Hinzu kommen Leistungen ohne Gegenstück in der HOAI, zum Beispiel die BIM-Gesamtkoordination, die Kollisionsprüfung oder die Lieferung von Merkmalen für den Betrieb. Die Arbeitshilfe des Bundes zur Vertragsgestaltung stellt fest, dass die BIM-Aufgaben überwiegend durch die Leistungsbilder abgedeckt sind, dort aber nicht ausdrücklich genannt werden.
+
+??? punkt "Drei der sechs Thesen aus Seite 01 betreffen Leistungsbilder und Vergütung."
+    Deck 010, Folie 51, formuliert die Thesen 4 bis 6:
+
+    4. Die BIM-Methode enthält neue, zusätzliche Leistungen, zum Beispiel die BIM-Koordination des Planungsteams für eine kollisionsfreie Planung. Diese Leistungen weichen von den geltenden, traditionellen Leistungsbildern ab. Sie schaffen einen erheblichen Mehrwert im Projekt und erhöhen die Einflussnahme derjenigen Partei, die diese Aufgabe übernimmt.
+    5. Die BIM-Methode erzwingt eine neue Bewertung der Aufwandsverteilung zwischen den Fachdisziplinen im Planungsteam und zwischen den Leistungsphasen im Projektverlauf.
+    6. Die Anwendung der BIM-Methode erfordert neue Vertrags- und Vergütungsregelungen. Planungsleistungen nach der BIM-Methode sind im Gerüst der HOAI nicht abgebildet.
 
 ??? punkt "Der Aufwand verschiebt sich in frühere Leistungsphasen."
     Im Modell werden Entscheidungen früher getroffen als in 2D-Plänen. Die Vorplanung und die Entwurfsplanung werden dadurch aufwendiger. Die Prozentsätze der HOAI für die Leistungsphasen bilden diese Verschiebung nicht ab. Ein Büro, das BIM-Leistungen anbietet, sollte den Mehraufwand je Leistungsphase kalkulieren und im Vertrag vereinbaren.

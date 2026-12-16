@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 8
 ue: 3
-foundation: {termin: 2, praesenz: 70, selbststudium: 40, hinweis: "Übung 08 in Dalux vollständig, Informationssicherheit als Lektüre"}
+foundation: {termin: 2, praesenz: 70, selbststudium: 65, hinweis: "Übung 08 in Dalux vollständig, Informationssicherheit als Lektüre"}
 einleitung: >-
   Die gemeinsame Datenumgebung (CDE) ist die vereinbarte Quelle für alle Informationscontainer eines Projekts. Über Status,
   Revision und Freigabe regelt sie, welcher Stand gilt. Diese Seite zeigt den Statusablauf nach ISO 19650, die Prüfung vor
@@ -79,7 +79,9 @@ quellen:
   - {text: "Dalux Support: How to set up File flows, abgerufen am 10.12.2026", url: "https://support.dalux.com/hc/en-us/articles/4633913437340-How-to-set-up-File-flows"}
   - {text: "Dalux Support: Status metadata for files, abgerufen am 10.12.2026", url: "https://support.dalux.com/hc/en-us/articles/8130293824028-Status-metadata-for-files"}
   - {text: "BIM 2: Dalux-Anleitung Einrichtung Lehrende -09.0- und Arbeitsanweisung Lageprüfung -03.0- (Fehlerbild „Gemeinsam genutzte Koordinaten“)"}
-  - {text: "Deck 035 (Folien 20, 24, 25), Deck 020 (Folien 10 bis 13, 32), Deck 130 (Folie 24)"}
+  - {text: "Deck 035 (Folien 20, 24, 25), Deck 020 (Folien 10 bis 13, 32), Deck 130 (Folien 24, 25)"}
+  - {text: "BIM 2, Vorlesung 02 (Folien 21 bis 32: Informationscontainer, Benennung, Version, Revision, Status, Dalux, Kommunikationswege)"}
+  - {text: "DIN EN ISO 19650-1:2019-08, Abschnitt 3.3.12 Informationscontainer"}
 ---
 
 ## Einstieg: Das Modell kam per Mail {data-zeit="0" data-art="Einstieg"}
@@ -94,6 +96,26 @@ quellen:
 
 ??? punkt "Eine CDE ist die vereinbarte Quelle für alle Informationscontainer eines Projekts."
     Die CDE besteht aus einem Ablauf und einer technischen Lösung. Der Ablauf legt fest, wie Container gesammelt, geprüft, freigegeben und verteilt werden. Die technische Lösung ist eine Software wie Dalux, Autodesk Construction Cloud oder ein öffentliches Portal. Eine Dateiablage auf einem Server ohne Status und Freigabe ist keine CDE.
+
+??? punkt "Die CDE ist zuverlässige und maßgebende Datenquelle für alle Beteiligten."
+    Deck 020, Folie 32, definiert die CDE (Common Data Environment, Kollaborationsplattform) als gemeinsame zentrale Datenumgebung. Sie ist die zuverlässige und maßgebende Datenquelle für alle Beteiligten. Sie ist ein System zur Koordination, Sammlung und Bereitstellung von Daten sowie zu deren Organisation und Auswertung bis hin zur Archivierung.
+
+    Deck 035, Folie 20, nennt das Kernprinzip nach ISO 19650-2 „Single Source of Truth“: Jede Disziplin erzeugt Information in eigener Verantwortung, aber nach gemeinsamen Regeln. Die CDE ist kein Ablageordner, sondern ein kontrolliertes System mit Status. Damit ist jederzeit nachvollziehbar, welche Information in Arbeit, geteilt, veröffentlicht oder archiviert ist. Das reduziert Fehlanwendungen und schafft Prüfbarkeit.
+
+??? punkt "Dateiablage ist nicht gleich Datenraum."
+    Deck 130, Folien 24 und 25: Beim Datenaustausch mit CDE werden die Daten zentral auf einem Server gehalten, und jede Software kann darauf zugreifen. Jede Disziplin arbeitet mit dem eigenen Werkzeug am selben Datenbestand. Die Lösung ist eine zentralisierte Datenhaltung.
+
+    Initiativen für offene und öffentliche CDE sind openCDE von buildingSMART, ARKO der Bayerischen Architektenkammer und die planen-bauen 4.0 GmbH. Als Zukunft nennt die Folie KI-Anwendungen, die über RAG (Retrieval-Augmented Generation) und MCP-Server (Model Context Protocol) auf die Daten zugreifen (Seite 13). Die Folie schreibt „RAC“; gemeint ist vermutlich RAG.
+
+??? punkt "Ein Informationscontainer ist in der Praxis im Prinzip eine Datei."
+    DIN EN ISO 19650-1:2019-08, Abschnitt 3.3.12, definiert den Informationscontainer als „benannte persistente Zusammenstellung von Informationen, die innerhalb einer Datei, eines Systems oder einer Anwendungsspeicherhierarchie abrufbar sind“. BIM 2, Vorlesung 02, Folie 22, erläutert:
+
+    - Strukturierte Container sind zum Beispiel ein Fachmodell (IFC), eine Tabelle oder eine BCF-Datei.
+    - Unstrukturierte Container sind zum Beispiel ein Plan (PDF), ein Bericht, ein Protokoll oder ein Foto.
+    - Eine E-Mail ist zunächst kein Container der CDE. Ihr Inhalt muss erst überführt werden.
+    - PIM und AIM bestehen aus Informationscontainern.
+    - Der Lieferplan plant Container: wer, was, bis wann.
+    - Die CDE verwaltet Container mit Kennung, Status, Revision und Klassifikation.
 
 ??? punkt "Die CDE liefert eine einzige verbindliche Quelle für jeden Stand."
     Jeder Beteiligte findet den aktuellen, freigegebenen Stand an derselben Stelle. Ältere Stände bleiben nachvollziehbar. Entscheidungen werden mit dem Container dokumentiert, auf den sie sich beziehen.
@@ -112,6 +134,24 @@ quellen:
 ??? punkt "Die CDE regelt auch unstrukturierte Informationen."
     Protokolle, Schriftverkehr und Fotos gehören ebenfalls in die CDE. Der BAP legt fest, welcher Kommunikationsweg für welche Information gilt. Modellbezogene Themen werden als BCF-Thema am Bauteil erfasst, vertragliche Themen schriftlich an den Auftraggeber.
 
+    BIM 2, Vorlesung 02, Folie 31, prüft an fünf Anlässen, welcher Kanal gilt und wer die Information wohin überführt:
+
+    - Der Bauherr entscheidet am Telefon, dass ein Raum entfällt.
+    - Der Vermesser schickt ein Foto vom Bachufer über einen Messenger.
+    - Die Brandschutzplanung schickt eine Stellungnahme als PDF per E-Mail.
+    - Die Tragwerksplanung hat eine Rückfrage zu einem Bauteil im Modell.
+    - Eine Lieferung verschiebt sich um eine Woche.
+
+??? punkt "Unstrukturierte Information wird in vier Schritten überführt."
+    BIM 2, Vorlesung 02, Folie 32. Auch Informationen außerhalb der CDE sind Projektinformationen.
+
+    1. Erfassen: den Eingang dokumentieren, also wer, wann, was und über welchen Kanal.
+    2. Prüfen: Herkunft, Stand und Aktualität, Zuständigkeit und Vertragsgrundlage.
+    3. Überführen: als Container mit Status, als Issue, als Protokollpunkt oder in die Klärungsliste.
+    4. Rückmelden: den Absender sachlich informieren und den Kanal für das nächste Mal klären.
+
+    E-Mails lassen sich mit KI in Issues oder Klärungspunkte überführen. Das Ergebnis ist immer zu prüfen. Antworten an Projektbeteiligte bleiben sachlich und enthalten keine unbeabsichtigten Zusagen.
+
 ## 2 Status, Revision und Freigabe {data-zeit="25" data-art="Inhalt"}
 
 ??? punkt "ISO 19650 unterscheidet vier Status: in Bearbeitung, geteilt, veröffentlicht und archiviert."
@@ -129,6 +169,69 @@ quellen:
 
 ??? punkt "Die Revision kennzeichnet den Bearbeitungsstand."
     Eine neue Revision entsteht bei jeder Änderung eines geteilten oder veröffentlichten Containers. Häufig wird zwischen vorläufigen Revisionen (P01, P02) und Vertragsständen (C01) unterschieden <span class="pruefen">Kennzeichnung nach nationalem Anhang zu prüfen</span>. Revision und Status stehen als Metadaten am Container, nicht im Dateinamen.
+
+??? punkt "Die Benennung nach ISO 19650 setzt sich aus Feldern zusammen, nicht aus Freitext."
+    BIM 2, Vorlesung 02, Folie 23, zeigt eine beispielhafte Feldstruktur nach dem britischen Nationalen Anhang:
+
+    | Feld | Frage | Beispiel |
+    | --- | --- | --- |
+    | Projekt | Welches Projekt? | PRJ |
+    | Urheber | Welches Büro? | ABC |
+    | Volumen / Bauwerk | Welcher Teil? | BG |
+    | Ebene / Ort | Wo? | EG |
+    | Typ | Was für eine Information? | M3 |
+    | Disziplin | Welches Fach? | A |
+    | Nummer | Welche? | 0001 |
+
+    Ergebnis: `PRJ-ABC-BG-EG-M3-A-0001.ifc`. Prüffragen an jede Namenskonvention:
+
+    - Ist jeder Container eindeutig, auch in drei Monaten und für Dritte?
+    - Was ändert sich mit jeder neuen Fassung? Gehört das in den Namen oder in die Metadaten?
+    - Passt die Konvention zu AIA, Projekthandbuch und zu dem, was die CDE technisch kann?
+
+??? punkt "Im Namen steht, was sich über die Lebensdauer des Containers nicht ändert."
+    BIM 2, Vorlesung 02, Folie 24, zeigt die Felder in größeren Projekten:
+
+    | Situation | Lösung im Namen | Beispiel |
+    | --- | --- | --- |
+    | Mehrere Bauwerke | Feld Volumen / Bauwerk; ZZ für bauwerksübergreifend, XX für ohne Bezug | BG Betriebsgebäude, HA Halle, BR Brücke |
+    | Bauabschnitte | eigenes Feld oder im Volumen kodiert, nur wenn der Abschnitt über die Laufzeit gleich bleibt | BA1, BA2 |
+    | Geschosse, Orte | Feld Ebene / Ort; ZZ für mehrere Geschosse | UG, EG, 01, DA, ZZ |
+    | Linienbauwerke | Ort über Strecke und Kilometrierung statt Geschoss | Strecke 3432, km 8570 |
+    | Teilmodelle eines Fachs | Disziplin plus Nummernkreis oder Unterdisziplin | TGA: 0100 Lüftung, 0200 Heizung |
+    | Leistungsphase | eher Metadatum als Namensteil, denn sie ändert sich, der Container bleibt | LPH 3 als Metadatum |
+
+    Folie 25 zeigt als Praxisbeispiel die Dateinamenskonvention aus dem Musterdokument AIA der DB InfraGO AG (Geschäftsbereich Fahrweg, Version 6.0, Kapitel 4.4, Tabelle 4) mit elf Feldern: Projekt, Örtlichkeit 1, Örtlichkeit 2, Ersteller, Gewerk oder Fachmodell, Dokumentart, Leistungsphase, Zustand, Anlagenbetreiber, Freitext und laufende Nummer, zum Beispiel `ABS_3432_8570_AG_LST_2D_3_T_DBN_XYZ_001`. Die Versionsnummer erzeugt dort das System. Sie steht nicht im Dateinamen, ist aber in der CDE und beim Export als Eigenschaft der Datei erkennbar. Die laufende Nummer pflegt der Nutzer.
+
+??? punkt "Version, Revision und Status bedeuten Unterschiedliches."
+    BIM 2, Vorlesung 02, Folie 26:
+
+    | Begriff | Bedeutung | Ausgelöst durch | Beispiel |
+    | --- | --- | --- | --- |
+    | Version | technische Speicherhistorie, jede Speicherung | das System | SharePoint 1.0, 2.0 … |
+    | Revision | bewusst geteilter oder freigegebener Stand | Ersteller nach Prüfung | P01, P02 … (vorläufig), C01 … (vertraglich) |
+    | Status / Eignung | wofür die Information verwendet werden darf | Prüfer oder Freigebender | zur Koordination, zur Information, freigegeben |
+
+    Eine neue Version entsteht beim Speichern. Eine neue Revision entsteht durch eine Entscheidung.
+
+??? punkt "Die Version gehört nur dort in den Dateinamen, wo kein System die Versionen führt."
+    BIM 2, Vorlesung 02, Folie 27:
+
+    | Ablage | Wer führt die Version? | Dateiname | Beispiel |
+    | --- | --- | --- | --- |
+    | Büroablage ohne Versionsverwaltung (Laufwerk, Dropbox) | der Nutzer | Version und Datum im Namen; neue Version ist neue Datei | `Raumbuch -03.0- 08.10.26 CH.xlsx` |
+    | SharePoint oder OneDrive (Arbeitsstand im eigenen Büro) | das System (Versionsverlauf) | gleichbleibender Name als Kennung des Containers | `PRJ-ABC-BG-EG-M3-A-0001.ifc` |
+    | CDE, zum Beispiel Dalux | das System; Revision und Status als Metadaten | gleichbleibender Name; gleicher Name im gleichen Ordner ergibt eine neue Version | `PRJ-ABC-BG-EG-M3-A-0001.ifc` |
+    | Download, Sicherung, Übergabe | niemand, die Metadaten gehen verloren | Revision und Status beim Export ergänzen oder Metadatenliste mitliefern | `PRJ-ABC-BG-EG-M3-A-0001_P02_S1.ifc` mit `Metadaten.xlsx` |
+
+??? punkt "In Dalux sind Ordner, Dateibereich und Metadaten drei unabhängige Merkmale einer Datei."
+    BIM 2, Vorlesung 02, Folien 28 und 29:
+
+    - Ordner: fachliche Gliederung nach Fach, Dokumentart oder Bauwerk. Frage: Was ist das, wohin gehört es?
+    - Dateibereich: Files, Shared und Published. Frage: In welchem Freigabezustand? Der Wechsel erfolgt durch Freigabe, nicht durch Verschieben.
+    - Metadaten: Status, Disziplin, Revision und weitere. Sie werden aus der Benennungsvorlage befüllt und sind filterbar und auswertbar.
+
+    Beim Hochladen erzeugt ein gleicher Name im gleichen Ordner automatisch eine neue Version derselben Datei. Bei geändertem Namen entsteht eine neue Version nur durch manuelle Zuordnung. Je Ordner lässt sich eine Benennungsvorlage mit Feldern und Trennzeichen einstellen. Ist sie als Pflicht eingestellt, werden nicht konforme Dateien beim Hochladen abgewiesen. Der Download liefert nur die neueste Version, mit Ordnerstruktur und einer Excel-Liste der Metadaten. Ältere Versionen lassen sich einzeln über den Versionsverlauf oder mit Dalux Sync (Windows) sichern. Ob Revision oder Status in den Dateinamen übernommen werden, ist nicht dokumentiert und im Projekt zu testen.
 
 ??? punkt "In Dalux bilden File flows den Freigabeablauf ab."
     Ein File flow führt eine Datei in festgelegten Schritten zum Bereich Shared files oder Published files. Jeder Schritt hat eine freigebende Rolle und optional eine Frist. Einrichten können den Ablauf Projektadministratoren. Ein Status kann einen File flow auslösen oder als Ergebnis gesetzt werden (Dalux Support, abgerufen am 10.12.2026).
