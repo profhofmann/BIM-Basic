@@ -13,12 +13,13 @@ lernziele:
   - lo: "4.5"
     text: Aufbau und Nutzen des Use Case Management von buildingSMART beschreiben.
   - text: ein BIM-Ziel mit einem messbaren KPI formulieren.
+  - text: Kataloge von Anwendungsfällen unterscheiden und die harmonisierte Liste von BIM Deutschland erläutern.
   - text: aus einem BIM-Ziel einen Anwendungsfall ableiten und ihn mit Zeitpunkt, Beteiligten und benötigten Informationen beschreiben.
   - text: die BIM-Dimensionen 4D bis 7D den zugehörigen Anwendungsfällen zuordnen und ihre Aussagekraft beurteilen.
 ablauf:
   - {start: 0, dauer: 10, titel: "Einstieg: Der Bauträger will 5D"}
-  - {start: 10, dauer: 30, titel: "Vom Organisationsziel zum KPI"}
-  - {start: 40, dauer: 30, titel: "Anwendungsfälle"}
+  - {start: 10, dauer: 25, titel: "Vom Organisationsziel zum KPI"}
+  - {start: 35, dauer: 35, titel: "Anwendungsfälle und ihre Kataloge"}
   - {start: 70, dauer: 20, titel: "BIM-Dimensionen einordnen"}
   - {start: 90, dauer: 20, titel: "Use Case Management von buildingSMART"}
   - {start: 110, dauer: 10, titel: "Werkzeuge je Anwendungsfall"}
@@ -47,6 +48,12 @@ quiz:
       - {text: "Als spezifischen Prozess, der mit der BIM-Methode ein oder mehrere BIM-Ziele erreicht", richtig: true, rueck: "Der Anwendungsfall beschreibt das Wie, das Ziel den Nutzen."}
       - {text: "Als Leistungsphase nach HOAI", rueck: "Anwendungsfälle sind keine Leistungsphasen, sie können sich aber auf Leistungsphasen beziehen."}
       - {text: "Als Dimension eines Modells", rueck: "Dimensionen sind Marketingbegriffe ohne normative Definition."}
+  - frage: Was bezeichnet die harmonisierte Liste der Anwendungsfälle von BIM Deutschland?
+    antworten:
+      - {text: "Eine einheitliche Benennung und Nummerierung von 21 Anwendungsfällen für den öffentlichen Bau des Bundes", richtig: true, rueck: "Die Liste vereinheitlicht Titel und Nummern. Den Inhalt konkretisieren die Auftraggeber der einzelnen Bereiche."}
+      - {text: "Eine Norm, die für jedes Bauprojekt in Deutschland verbindlich ist", rueck: "Die Liste ist eine Empfehlung von BIM Deutschland und keine Norm."}
+      - {text: "Eine Liste der Software, die für jeden Anwendungsfall zugelassen ist", rueck: "Die Liste nennt keine Software."}
+      - {text: "Die Einträge im Use Case Management von buildingSMART", rueck: "Das UCM ist eine eigene, internationale Plattform."}
   - lo: "4.5"
     frage: Welche Kernelemente enthält ein vollständiger Eintrag im Use Case Management von buildingSMART?
     antworten:
@@ -67,17 +74,25 @@ begriffe:
   - {begriff: "Anwendungsfall", text: "Spezifischer Prozess, der mit der BIM-Methode ein oder mehrere BIM-Ziele erreicht (sinngemäß VDI 2552 Blatt 2). Synonym in der Richtlinie: BIM-Anwendung."}
   - {begriff: "Little BIM / Big BIM", text: "Little BIM: BIM innerhalb einer Disziplin oder eines Büros. Big BIM: BIM über Disziplinen und Projektphasen hinweg."}
   - {begriff: "IDM", text: "Information Delivery Manual nach ISO 29481-1. Methode, mit der Prozesse und Austauschanforderungen eines Anwendungsfalls beschrieben werden."}
+  - {begriff: "Harmonisierte Liste der Anwendungsfälle", text: "Liste von BIM Deutschland mit einheitlicher Benennung und Nummerierung von 21 Anwendungsfällen (000 bis 200) für Bundeshochbau, Bundesfernstraßen, Bundeswasserstraßen und Eisenbahn."}
+  - {begriff: "Mustersteckbrief", text: "Einheitliche Vorlage von BIM Deutschland, mit der ein Anwendungsfall beschrieben wird."}
   - {begriff: "UCM", text: "Use Case Management. Plattform von buildingSMART zur strukturierten Beschreibung und Veröffentlichung von Anwendungsfällen."}
 quellen:
   - {text: "VDI/BS-MT 2552 Blatt 8.1:2019-01, Abschnitt 5.8 Überblick BIM-Werkzeuge in lokalen und vernetzten Systemen"}
   - {text: "VDI 2552 Blatt 2:2022-08 Begriffe, Definition BIM-Anwendung", pruefen: "zu prüfen"}
   - {text: "VDI/DIN EE 2552 Blatt 12.1:2022-10 Struktur zur Beschreibung von BIM-Anwendungsfällen (Entwurf)", url: "https://vdi.de/richtlinien/details/vdidin-ee-2552-blatt-121-building-information-modeling-structural-description-of-bim-use-cases"}
   - {text: "VDI/DIN EE 2552 Blatt 12.2:2024-03 Metadaten zur Identifikation von BIM-Anwendungsfällen (Entwurf)", url: "https://www.dinmedia.de/de/technische-regel/vdi-din-ee-2552-blatt-12-2/375473668"}
+  - {text: "BIM Deutschland: Standard-Anwendungsfälle. Mustersteckbrief, Nomenklatur und harmonisierte Liste der Anwendungsfälle, Version 2.1, 15.02.2022", url: "https://bim.brandenburg.de/sixcms/media.php/9/20220216_BIM_D_AP22_AWF_V2.pdf"}
+  - {text: "BIM für Bundesbauten: BIM-Handbuch, Arbeitshilfe Anwendungsfallsteckbriefe 2.0, 07/2024", url: "https://fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/2024-07_BIM_AH_AwF-Steckbriefe_2.0.pdf"}
+  - {text: "BIM4INFRA2020: Handreichungen und Leitfäden, Teil 6 Steckbriefe der wichtigsten BIM-Anwendungsfälle, Stand April 2019"}
+  - {text: "Next Generation BIM (bSD Verlag 2025), Kapitel 8 Anwendungsfälle zur Datenanreicherung, Abschnitt 8.2 und Tabelle 16"}
+  - {text: "BIMcert-Handbuch 2024, Grundlagenwissen openBIM, Abschnitt 3.9 UCM"}
   - {text: "buildingSMART: Use Case Management, Beschreibung der Kernelemente, abgerufen am 10.12.2026", url: "https://ucm.buildingsmart.org/en/use-case-management"}
   - {text: "ISO 29481-1 Information Delivery Manual, Ausgabestand", pruefen: "zu prüfen"}
   - {text: "Leitfaden zur Strukturierung und zum Aufbau von BIM-Anwendungen, Bergische Universität Wuppertal", url: "https://dpbb.uni-wuppertal.de/fileadmin/architektur/ib/DPBB/Download-Bereich/BIM-Anwendungen/Leitfaden_zur_Strukturierung_und_Aufbau_von_BIM-Anwendung.pdf"}
   - {text: "Zuordnung der Dimensionen 6D bis 10D: zwei bis drei Beispiele aus Herstellermaterial sammeln und verlinken", pruefen: "zu prüfen"}
   - {text: "Deck 140 Anwendungsfälle und Dimensionen (Folien 5 bis 8, 11, 12, 16) und Deck 060 (Folie 15)"}
+  - {text: "BIM 1, Vorlesung 03 Anwendungsfälle (Folien 9, 15, 16)"}
 ---
 
 ## Einstieg: Der Bauträger will 5D {data-zeit="0" data-art="Einstieg"}
@@ -119,10 +134,55 @@ quellen:
 ??? punkt "Ein KPI ohne Datenquelle lässt sich nicht messen."
     Der KPI „90 % der Kollisionen geschlossen“ setzt voraus, dass Kollisionen als BCF-Themen mit Status erfasst werden. Werden Kollisionen per E-Mail gemeldet, fehlt die Datenquelle. Die Wahl des KPI bestimmt damit auch, wie das Projekt kommuniziert.
 
-## 2 Anwendungsfälle {data-zeit="40" data-art="Inhalt"}
+## 2 Anwendungsfälle und ihre Kataloge {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "VDI 2552 Blatt 2 beschreibt eine BIM-Anwendung als spezifischen Prozess, der mit der BIM-Methode BIM-Ziele erreicht."
     Eine solche BIM-Anwendung heißt in AIA und BAP meist Anwendungsfall. Anwendungsfälle werden vertraglich vereinbart und in den AIA festgehalten. Für jeden Anwendungsfall legen AIA und BAP Ziel, Verantwortlichkeiten und Übergabezeitpunkte fest <span class="pruefen">Wortlaut VDI 2552 Blatt 2 zu prüfen</span>.
+
+??? punkt "Anwendungsfälle sind aus der Projektpraxis entstanden und wurden zunächst uneinheitlich beschrieben."
+    Projekte haben ähnliche Anwendungsfälle wie Koordination, Mengenermittlung oder Übergabe an den Betrieb unter verschiedenen Namen und mit verschiedenem Inhalt beschrieben. Daraus entstanden Probleme bei Begriffen, bei der Abgrenzung von Leistungen, bei den Informationsanforderungen und bei der Vergleichbarkeit. Aus diesem Bedarf entstanden Kataloge, die Anwendungsfälle einheitlich benennen und beschreiben (BIM 1, Vorlesung 03, Folie 9).
+
+??? punkt "Mehrere Stellen führen Kataloge von Anwendungsfällen mit unterschiedlichem Zweck."
+    | Katalog | Herausgeber | Geltungsbereich | Inhalt |
+    | --- | --- | --- | --- |
+    | Steckbriefe der wichtigsten BIM-Anwendungsfälle (2019) | BIM4INFRA2020 im Auftrag des Bundesverkehrsministeriums | Infrastruktur des Bundes | 20 Anwendungsfälle mit Steckbrief |
+    | Harmonisierte Liste der Anwendungsfälle mit Mustersteckbrief (Version 2.1, 2022) | BIM Deutschland, nationales Zentrum für die Digitalisierung des Bauwesens | Bundeshochbau, Bundesfernstraßen, Bundeswasserstraßen, Eisenbahn | 21 Anwendungsfälle mit einheitlicher Nummer und eine Vorlage für den Steckbrief |
+    | Anwendungsfallsteckbriefe 2.0 (2024) | BIM für Bundesbauten (Bundesverteidigungsministerium und Bundesanstalt für Immobilienaufgaben) | Bundesbauten | 19 Anwendungsfälle in drei Einführungsstufen, Nummern nach der harmonisierten Liste |
+    | Use Case Management (UCM) | buildingSMART International, Betrieb durch das Chapter für Deutschland, Österreich und die Schweiz | international, offen für alle | Einträge nach der Methode IDM mit Prozesskarte und Austauschanforderungen (Abschnitt 4) |
+    | VDI/DIN EE 2552 Blatt 12.1 und 12.2 | VDI und DIN | Empfehlung für alle Projekte | Keine Liste. Blatt 12.1 legt die Struktur einer Beschreibung fest, Blatt 12.2 die Metadaten für die Suche in Sammlungen wie BIM-Portal und UCM. |
+
+    Ein Katalog ersetzt nicht die Festlegung im Projekt. Die Arbeitshilfe für Bundesbauten stellt ausdrücklich fest, dass Steckbriefe allein noch keine Grundlage einer Beauftragung sind. Den genauen Inhalt eines Anwendungsfalls legen AIA und BAP fest.
+
+??? punkt "Die harmonisierte Liste von BIM Deutschland vereinheitlicht Namen und Nummern der Anwendungsfälle."
+    „Harmonisiert“ heißt hier: Mehrere Bundesbereiche haben ihre eigenen Listen zu einer gemeinsamen Liste zusammengeführt. Die Liste baut auf BIM4INFRA2020 und BIM4RAIL auf. Sie legt Titel, Nummer und Reihenfolge fest. Den Inhalt eines Anwendungsfalls konkretisieren die Auftraggeber der einzelnen Bereiche. Die Nummern finden Sie deshalb in vielen öffentlichen AIA wieder, zum Beispiel „AwF 050“.
+
+    | Nr. | Anwendungsfall | Nr. | Anwendungsfall |
+    | --- | --- | --- | --- |
+    | 000 | Grundsätzliches | 110 | Leistungsverzeichnis, Ausschreibung, Vergabe |
+    | 010 | Bestandserfassung und -modellierung | 120 | Terminplanung der Ausführung |
+    | 020 | Bedarfsplanung | 130 | Logistikplanung |
+    | 030 | Planungsvarianten bzw. Erstellung haushaltsbegründender Unterlagen | 140 | Baufortschrittskontrolle |
+    | 040 | Visualisierung | 150 | Änderungs- und Nachtragsmanagement |
+    | 050 | Koordination der Fachgewerke | 160 | Abrechnung von Bauleistungen |
+    | 060 | Planungsfortschrittskontrolle und Qualitätsprüfung | 170 | Abnahme- und Mängelmanagement |
+    | 070 | Bemessung und Nachweisführung | 180 | Inbetriebnahmemanagement |
+    | 080 | Ableitung von Planunterlagen | 190 | Projekt- und Bauwerksdokumentation |
+    | 090 | Genehmigungsprozess | 200 | Nutzung für Betrieb und Erhaltung |
+    | 100 | Mengen- und Kostenermittlung | | |
+
+    Quelle: BIM Deutschland, Standard-Anwendungsfälle, Version 2.1 vom 15.02.2022, Tabelle 30. Das Dokument bezeichnet sich als Zwischenergebnis. <span class="pruefen">Neuere Fassung im BIM-Portal zu prüfen</span>
+
+??? punkt "Anwendungsfälle unterscheiden sich darin, wie weit sie in der Praxis verbreitet sind."
+    Einige Anwendungsfälle sind in der Praxis etabliert, zum Beispiel Kollisionsprüfung und Mengenermittlung. Andere halten gerade Einzug, zum Beispiel die Variantenuntersuchung. Wieder andere sind Gegenstand der Forschung, zum Beispiel die Einbindung von Sensoren (IoT), die Gebäudeökobilanz und der Rückbau (Next Generation BIM, Abschnitt 8.2). Für ein Projekt ohne BIM-Erfahrung eignen sich etablierte Anwendungsfälle, weil Werkzeuge, Prüfregeln und Erfahrungswerte vorliegen.
+
+??? punkt "Anwendungsfälle lassen sich nach ihrem Schwerpunkt in drei Gruppen ordnen."
+    | Gruppe | Beispiele |
+    | --- | --- |
+    | Planungs- und entscheidungsbezogen | Variantenuntersuchung, Visualisierung, Energiesimulation, Kostenberechnung |
+    | Abwicklungs- und produktionsbezogen | Kollisionsprüfung, Terminplanung, Logistikplanung, Baufortschrittskontrolle, Änderungsmanagement |
+    | Betriebs- und lebenszyklusbezogen | Dokumentation, BIM-basierte Leistungserbringung, IoT und Smart Building, Rückbau und Materialverwertung |
+
+    Quelle: BIM 1, Vorlesung 03, Folie 15.
 
 ??? punkt "Ein Anwendungsfall wird mit Zweck, Zeitpunkt, Beteiligten und benötigten Informationen beschrieben."
     VDI/DIN EE 2552 Blatt 12.1 schlägt eine Struktur für diese Beschreibung vor. Blatt 12.2 ergänzt Metadaten, mit denen sich Anwendungsfälle identifizieren und wiederfinden lassen. Beide Blätter liegen als Entwurf vor.
@@ -154,6 +214,14 @@ quellen:
     ![Die Übersicht aus BIM4INFRA2020 ordnet 20 Anwendungsfälle den Leistungsphasen nach HOAI und dem Betrieb zu.](bilder/05-bim4infra-anwendungsfaelle.png)
 
     Quelle: BIM4INFRA2020, Handreichungen und Leitfäden, Teil 6: Steckbriefe der wichtigsten BIM-Anwendungsfälle, Abschnitt 3 Übersicht der Anwendungsfälle. <span class="pruefen">Jahr und Seite zu prüfen</span>
+
+??? punkt "Die Übungen und die Projektaufgabe folgen zwei Anwendungsfällen aus der harmonisierten Liste."
+    | Anwendungsfall in den Übungen | Bezug zur harmonisierten Liste | Ziel | Seiten und Abgaben |
+    | --- | --- | --- | --- |
+    | Koordination mit modellbasierter Qualitätsprüfung | 050 Koordination der Fachgewerke und 060 Planungsfortschrittskontrolle und Qualitätsprüfung | Kollisionen und Modellfehler vor der Ausführung erkennen und mit Verantwortlichen lösen | Seiten 02, 03, 11, 12; Abgaben A2 und A3 |
+    | Übergabe und Abnahme von Informationsmodellen | 060 (Abnahme der Leistung an Meilensteinen) und 190 Projekt- und Bauwerksdokumentation | Ein Informationsmodell nach Prüfung gegen die AIA annehmen oder zurückweisen | Seiten 06, 08, 12; Abgabe A3 |
+
+    Beide Anwendungsfälle sind etabliert und lassen sich mit den Werkzeugen der Übungen vollständig durchführen. Die Zuordnung zu den Nummern ist eine eigene Ableitung. Die harmonisierte Liste beschreibt in 060 die Abnahme der Planungsleistung. 170 Abnahme- und Mängelmanagement betrifft dagegen die Abnahme der Bauleistung.
 
 ??? punkt "Die Zahl der Anwendungsfälle und der Kreis der Beteiligten bestimmen den Umfang der BIM-Anwendung."
     Little BIM bezeichnet BIM innerhalb einer Disziplin, zum Beispiel ein Architekturbüro, das aus dem eigenen Modell Pläne ableitet. Big BIM bezeichnet BIM über Disziplinen und Phasen hinweg, zum Beispiel eine gemeinsame Kollisionsprüfung aller Fachplanungen. Für den Einstieg empfiehlt Deck 060, mit wenigen Anwendungsfällen zu beginnen, die einen klaren Nutzen zeigen.
