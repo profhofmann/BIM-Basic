@@ -30,6 +30,8 @@
       {% if ns.start %}<a href="{{ ns.start.url|url }}"{% if aktiv %} class="aktiv" aria-current="true"{% endif %}><span class="kennung">{{ teil.kennung|e }}</span>{{ teil.titel|e }}</a>
       {% else %}<span class="leer" title="Noch keine Seite"><span class="kennung">{{ teil.kennung|e }}</span>{{ teil.titel|e }}</span>{% endif %}
     {% endfor %}
+    {% set projekt_url = 'projekt/foundation.html' if fest == 'kurz' else 'projekt/index.html' %}
+    <a class="projekt-link{% if page and page.file.src_uri.startswith('projekt/') %} aktiv{% endif %}" href="{{ projekt_url|url }}"{% if page and page.file.src_uri.startswith('projekt/') %} aria-current="true"{% endif %}><span class="kennung">P</span>Projektaufgabe</a>
     </nav>
   </div>
 </header>
@@ -44,9 +46,9 @@
       <div class="knoepfe">
         {% set person_knopf %}<a class="knopf" href="{{ 'zur-person.html'|url }}">Zur Person</a>{% endset %}
         {% if fest == 'kurz' %}<a class="knopf voll" href="#themenseiten">Zu den drei Terminen <span aria-hidden="true">↓</span></a>
-        <a class="knopf" href="{{ 'projekt/foundation.html'|url }}">Projektaufgabe</a>
+        <a class="knopf" href="{{ 'projekt/foundation.html'|url }}">Begleitende Projektaufgabe <span aria-hidden="true">→</span></a>
         {% elif fest == 'lang' %}{% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite {{ themen[0].meta.nr }} öffnen <span aria-hidden="true">→</span></a>{% endif %}
-        <a class="knopf" href="{{ 'projekt/index.html'|url }}">Projektaufgabe</a>
+        <a class="knopf" href="{{ 'projekt/index.html'|url }}">Begleitende Projektaufgabe <span aria-hidden="true">→</span></a>
         {% else %}<a class="knopf voll" href="{{ 'kurzform.html'|url }}">Kurzform: drei Termine <span aria-hidden="true">→</span></a>
         <a class="knopf" href="{{ 'langform.html'|url }}">Langform: Semester <span aria-hidden="true">→</span></a>{% endif %}
         {{ person_knopf }}
