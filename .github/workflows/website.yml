@@ -2,6 +2,7 @@ name: Website veröffentlichen
 
 # Baut die Kurswebsite mit MkDocs und veröffentlicht sie über GitHub Pages.
 # Einmalig nötig: Settings > Pages > Build and deployment > Source: GitHub Actions.
+# Auf kurs-entwurf wird nur gebaut (Prüfung). Veröffentlicht wird nur von main.
 
 on:
   push:
@@ -40,6 +41,7 @@ jobs:
 
   veroeffentlichen:
     needs: bauen
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
