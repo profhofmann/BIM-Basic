@@ -409,3 +409,8 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
   .person-liste{padding:1.25rem}
   .zeitleiste li{grid-template-columns:4rem minmax(0,1fr)}
 }
+
+/* Hinweis statt Musterlösung (öffentliche Fassung) */
+.blatt p.loesung-hinweis{display:flex;align-items:center;gap:.6rem;margin:1.25rem 0 0;padding:.7rem 1rem;border:1px dashed var(--grau);background:var(--hauch);font:500 .875rem/1.4 var(--mono);color:var(--grau);hyphens:manual}
+.blatt p.loesung-hinweis::before{content:"";flex:none;width:.7rem;height:.7rem;border:2px solid var(--grau);border-radius:50%}
+.vortrag .blatt p.loesung-hinweis,.druck p.loesung-hinweis{display:none}
