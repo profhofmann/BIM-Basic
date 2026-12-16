@@ -57,9 +57,14 @@ def _punkte(inhalt):
     return inhalt
 
 
-def _zeit(wert):
-    # Keine Startminuten auf der Seite (Vorgabe: keine minutengenauen Zeitangaben).
-    return ""
+def fuenf(minuten):
+    """Rundet eine Minutenangabe auf das 5-Minuten-Raster."""
+    return int((int(minuten) + 2) // 5 * 5)
+
+
+def _dauer(text):
+    """Minutenangaben in freiem Text auf ca.-Angaben im 5-Minuten-Raster setzen."""
+    return re.sub(r"(?:ca\.\s*)?(\d+)\s*min\b", lambda t: f"ca. {max(5, fuenf(t.group(1)))} min", text)
 
 
 def _abschnitte(inhalt):
@@ -77,11 +82,12 @@ def _abschnitte(inhalt):
         zeit = attribute.get("data-zeit", "")
         art = attribute.get("data-art", "")
         dauer = attribute.get("data-dauer", "")
+        # Keine Startminuten anzeigen: Zeiten nur als Dauer im 5-Minuten-Raster.
         rand = ""
         if art:
             rand += f'<span class="randtext">{art}</span>'
         if dauer:
-            rand += f'<span class="randtext">{dauer}</span>'
+            rand += f'<span class="randtext">{_dauer(dauer)}</span>'
         if "uebung" in klassen:
             rumpf = f'<div class="uebung-rumpf">{rumpf}</div>'
         ausgabe.append(
@@ -111,4 +117,5 @@ def on_page_context(context, page, config, nav):
         context["zeichnung_svg"] = _svg_lesen(pfad)
     ablauf = page.meta.get("ablauf") or []
     context["ablauf_gesamt"] = sum(int(a.get("dauer", 0)) for a in ablauf)
+    context["fuenf"] = fuenf
     return context

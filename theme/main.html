@@ -5,75 +5,117 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page and page.title and not page.is_homepage %}{{ page.title|striptags|e }} · {% endif %}{{ config.site_name|e }}</title>
 {% if config.site_description %}<meta name="description" content="{{ config.site_description|e }}">{% endif %}
-<link rel="stylesheet" href="{{ 'css/planblatt.css'|url }}">
+<link rel="preload" href="{{ 'fonts/ibm-plex-sans-latin-700-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ 'fonts/ibm-plex-sans-latin-400-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ 'css/kurs.css'|url }}">
 </head>
 {% set m = page.meta if page else {} %}
 {% set ist_themenseite = m.seite is defined %}
-<body class="{{ 'themenseite' if ist_themenseite else 'textseite' }}"{% if config.extra.punkte_offen %} data-punkte-offen="1"{% endif %}>
+{% set ist_start = page and page.is_homepage %}
+{% set themen = [] %}{% for p in nav.pages %}{% if p.meta and p.meta.seite is defined %}{% set _ = themen.append(p) %}{% endif %}{% endfor %}
+{% macro ca(minuten) %}ca. {{ [5, ((minuten|int) + 2) // 5 * 5]|max }} min{% endmacro %}
+<body class="{{ 'startseite' if ist_start else ('themenseite' if ist_themenseite else 'textseite') }}"{% if config.extra.punkte_offen %} data-punkte-offen="1"{% endif %}>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
 <header class="kopf">
-  <a class="marke" href="{{ 'index.html'|url }}">{{ config.extra.kurs|e }}</a>
-  <nav class="teile" aria-label="Kursteile">
-  {% for teil in config.extra.teile %}
-    {% set ns = namespace(start=none) %}
-    {% for p in nav.pages %}{% if ns.start is none and p.file.src_uri.startswith(teil.ordner) %}{% set ns.start = p %}{% endif %}{% endfor %}
-    {% set aktiv = page and page.file.src_uri.startswith(teil.ordner) %}
-    {% if ns.start %}<a href="{{ ns.start.url|url }}"{% if aktiv %} class="aktiv" aria-current="true"{% endif %}>{{ teil.kennung|e }} {{ teil.titel|e }}</a>
-    {% else %}<span class="leer" title="Noch keine Seite">{{ teil.kennung|e }} {{ teil.titel|e }}</span>{% endif %}
-  {% endfor %}
-  </nav>
+  <div class="kopf-innen">
+    <a class="marke" href="{{ 'index.html'|url }}">{{ config.extra.kurs|e }}<span aria-hidden="true">.</span></a>
+    <nav class="teile" aria-label="Kursteile">
+    {% for teil in config.extra.teile %}
+      {% set ns = namespace(start=none) %}
+      {% for p in nav.pages %}{% if ns.start is none and p.file.src_uri.startswith(teil.ordner) %}{% set ns.start = p %}{% endif %}{% endfor %}
+      {% set aktiv = page and page.file.src_uri.startswith(teil.ordner) %}
+      {% if ns.start %}<a href="{{ ns.start.url|url }}"{% if aktiv %} class="aktiv" aria-current="true"{% endif %}><span class="kennung">{{ teil.kennung|e }}</span>{{ teil.titel|e }}</a>
+      {% else %}<span class="leer" title="Noch keine Seite"><span class="kennung">{{ teil.kennung|e }}</span>{{ teil.titel|e }}</span>{% endif %}
+    {% endfor %}
+    </nav>
+  </div>
 </header>
 
-<main id="inhalt" class="rahmen">
-{% if ist_themenseite %}
-<div class="blatt"><div class="blatt-innen">
-
-  <section class="titelfeld folie" aria-labelledby="seitentitel">
-    <div class="titel">
-      <p class="ort">Teil {{ m.teil|e }} {{ m.teil_titel|e }}, Seite {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }}</p>
-      <h1 id="seitentitel">{{ page.title|e }}</h1>
-      {% if m.einleitung %}<p class="einleitung">{{ m.einleitung|e }}</p>{% endif %}
-      {% if zeichnung_svg %}<figure class="zeichnung">{{ zeichnung_svg }}</figure>{% endif %}
+{% if ist_start %}
+<section class="buehne" aria-labelledby="buehne-titel">
+  <p class="etikett">{{ config.extra.untertitel|e }} · THWS</p>
+  <h1 id="buehne-titel">Finden Sie den Fehler, <mark>bevor ihn die Baustelle findet.</mark></h1>
+  <div class="buehne-raster">
+    <div class="buehne-text">
+      <p class="buehne-lead">Im Modell kostet eine Kollision einen Kommentar. Auf der Baustelle kostet sie eine Kernbohrung und einen Nachtrag. Der Kurs zeigt in {{ themen|length }} Themenseiten, wie ein Projekt seine Informationen plant und prüft.</p>
+      <div class="knoepfe">
+        {% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite 01 öffnen <span aria-hidden="true">→</span></a>{% endif %}
+        <a class="knopf" href="#zwei-kursfassungen">Kursfassungen vergleichen</a>
+      </div>
     </div>
-    <aside class="plankopf" aria-label="Plankopf">
-      <dl class="felder">
-        <div><dt>Kursteil</dt><dd>{{ m.teil|e }} {{ m.teil_titel|e }}</dd></div>
-        <div><dt>Seite</dt><dd>{{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} von {{ config.extra.seiten_gesamt }}</dd></div>
-        <div><dt>Umfang BIM 1</dt><dd>{{ m.ue }} UE, {{ m.ue * 45 }} min</dd></div>
-        <div><dt>Lernziele bSI</dt><dd>{% set los = (m.lernziele or [])|selectattr('lo')|map(attribute='lo')|unique|list %}{% if los %}LO {{ los|join(', ')|e }}{% else %}ohne{% endif %}</dd></div>
-        {% if m.foundation %}{% set f = m.foundation %}<div class="breit"><dt>Foundation</dt><dd>{% if f.freiwillig %}freiwillig, ca. {{ f.selbststudium }} min Selbststudium{% else %}Termin {{ f.termin }}, ca. {{ f.praesenz }} min Präsenz, ca. {{ f.selbststudium }} min Selbststudium{% endif %}{% if f.hinweis %}<br><span class="hinweis">{{ f.hinweis|e }}</span>{% endif %}</dd></div>{% endif %}
-      </dl>
-      {% if m.lernziele %}
-      <div class="feld">
-        <h2>Nach dieser Einheit können Sie</h2>
-        <ol class="lernziele">
-          {% for z in m.lernziele %}<li>{{ z.text|e }}{% if z.lo %} <span class="lo">LO {{ z.lo|e }}</span>{% endif %}</li>{% endfor %}
-        </ol>
+    <figure class="kollision">
+      <figcaption class="fenster-kopf"><span>Koordinationsmodell · ARC + TWP + TGA</span><span class="warn">1 Kollision</span></figcaption>
+      {% include "partials/startbild.html" %}
+      <div class="bcf" aria-hidden="true">
+        <p class="bcf-kopf"><span>BCF · Thema 001</span><span class="warn">offen</span></p>
+        <p class="bcf-titel">Lüftungskanal schneidet Unterzug in Achse C</p>
+        <p class="bcf-fuss">Zugewiesen an: Sie</p>
       </div>
-      {% endif %}
-      {% if m.ablauf %}
-      <div class="feld">
-        <h2>Ablauf, ca. {{ ablauf_gesamt }} min</h2>
-        <div class="massstab" aria-hidden="true">
-          {% for a in m.ablauf %}<span class="{{ 'uebung' if a.art == 'uebung' else ('voll' if loop.index is odd else 'hohl') }}" style="flex: {{ a.dauer }}"></span>{% endfor %}
-        </div>
-        <ol class="ablauf">
-          {% for a in m.ablauf %}<li{% if a.art == 'uebung' %} class="uebung"{% endif %}>{{ a.titel|e }}{% if a.dauer %} <span class="t">ca. {{ a.dauer }} min</span>{% endif %}</li>{% endfor %}
-        </ol>
-      </div>
-      {% endif %}
-      <div class="feld knoepfe">
-        <button type="button" class="knopf voll" data-vortrag-start>Vortrag starten</button>
+    </figure>
+  </div>
+</section>
+{% endif %}
+
+{% if ist_themenseite %}
+{% set worte = page.title.split(' ') %}
+<section class="titelfeld folie" aria-labelledby="seitentitel">
+  <ul class="kenndaten" aria-label="Umfang">
+    <li>Teil {{ m.teil|e }} {{ m.teil_titel|e }} · Seite {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} von {{ config.extra.seiten_gesamt }}</li>
+    <li>BIM 1 · {{ m.ue }} UE</li>
+    {% if m.foundation %}{% set f = m.foundation %}<li>Foundation · {% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
+  </ul>
+  <h1 id="seitentitel">{% if worte|length > 1 %}{{ worte[:-1]|join(' ')|e }} {% endif %}<mark>{{ worte[-1]|e }}</mark></h1>
+  <div class="titel-raster">
+    <div class="titel-text">
+      {% if m.einleitung %}<p class="einleitung">{{ m.einleitung|e }}</p>{% endif %}
+      {% if m.foundation and m.foundation.hinweis %}<p class="hinweis">Foundation: {{ m.foundation.hinweis|e }}</p>{% endif %}
+      <div class="knoepfe">
+        <button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button>
         <button type="button" class="knopf" data-alle-punkte aria-pressed="false">Alle Punkte aufklappen</button>
         {% for u in m.unterlagen or [] %}<a class="knopf" href="{{ u.datei|e }}">{{ u.titel|e }}</a>{% endfor %}
       </div>
-    </aside>
-  </section>
+    </div>
+    {% if m.lernziele %}
+    <div class="pruefregeln" data-pruefregeln="{{ page.file.src_uri|e }}">
+      <p class="fenster-kopf"><span>Lernziele als Prüfregeln</span><span data-pruef-stand>{{ m.lernziele|length }} Regeln</span></p>
+      <p class="pr-titel">Nach dieser Einheit können Sie</p>
+      <ul>
+        {% for z in m.lernziele %}<li><label><input type="checkbox"><span>{{ z.text|e }}{% if z.lo %} <span class="lo">LO {{ z.lo|e }}</span>{% endif %}</span></label></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+  {% if zeichnung_svg %}<figure class="zeichnung">{{ zeichnung_svg }}</figure>{% endif %}
+</section>
+{% endif %}
+
+<div class="seite{% if ist_themenseite %} mit-leiste{% endif %}">
+{% if ist_themenseite %}
+<nav class="leiste" aria-label="Ablauf dieser Seite">
+  {% if m.ablauf %}
+  <p class="leiste-titel">Ablauf, {{ ca(ablauf_gesamt) }}</p>
+  <div class="massstab" aria-hidden="true">{% for a in m.ablauf %}<span{% if a.art == 'uebung' %} class="uebung"{% endif %} style="flex: {{ a.dauer }}"></span>{% endfor %}</div>
+  <ol class="ablauf">
+    {% for a in m.ablauf %}<li{% if a.art == 'uebung' %} class="uebung"{% endif %}><span>{{ a.titel|e }}</span><span class="d">{{ ca(a.dauer) }}</span></li>{% endfor %}
+  </ol>
+  {% endif %}
+  <p class="leiste-titel">Abschnitte</p>
+  <ol class="sprungmarken">
+    {% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.title|striptags }}</a></li>{% endfor %}
+    {% if m.quiz %}<li><a href="#quiz">Kontrollfragen</a></li>{% endif %}
+    {% if m.begriffe %}<li><a href="#legende">Begriffe</a></li>{% endif %}
+  </ol>
+</nav>
+{% endif %}
+
+<main id="inhalt" class="rahmen">
+{% if ist_themenseite %}
+<div class="blatt">
 
   {{ page.content }}
 
   {% if m.quiz %}
-  <section class="abschnitt folie quiz" aria-labelledby="quiz" data-zeit="{{ m.quiz_zeit if m.quiz_zeit is defined else '' }}" data-art="Quiz">
+  <section class="abschnitt folie quiz" aria-labelledby="quiz" data-art="Quiz">
     <div class="rand"><span class="randtext">Quiz</span></div>
     <div class="abschnitt-inhalt">
       <h2 id="quiz">Kontrollfragen</h2>
@@ -81,7 +123,7 @@
       {% for f in m.quiz %}
       {% set fi = loop.index %}
       <fieldset class="frage schritt einzeln">
-        <legend><span class="fragenr">Frage {{ fi }} von {{ m.quiz|length }}{% if f.lo %} <span class="lo">LO {{ f.lo|e }}</span>{% endif %}</span> {{ f.frage|e }}</legend>
+        <legend><span class="fragenr">Frage {{ fi }} von {{ m.quiz|length }}{% if f.lo %} · <span class="lo">LO {{ f.lo|e }}</span>{% endif %}</span> {{ f.frage|e }}</legend>
         <div class="antworten">
           {% for a in f.antworten %}
           <button type="button" class="antwort" data-richtig="{{ '1' if a.richtig else '0' }}" data-rueck="{{ (a.rueck or '')|e }}"><span class="buchstabe">{{ 'ABCDEF'[loop.index0] }}</span><span>{{ a.text|e }}</span></button>
@@ -119,18 +161,21 @@
   </section>
   {% endif %}
 
-</div></div>
+</div>
 {% else %}
-<div class="blatt"><div class="blatt-innen textblatt">
+<div class="blatt"><div class="textblatt">
   {{ page.content }}
 </div></div>
 {% endif %}
 
 <nav class="blaettern" aria-label="Seitenwechsel">
-  {% if page and page.previous_page %}<a href="{{ page.previous_page.url|url }}">Zurück: {{ page.previous_page.title|e }}</a>{% else %}<span></span>{% endif %}
-  {% if page and page.next_page %}<a href="{{ page.next_page.url|url }}">Weiter: {{ page.next_page.title|e }}</a>{% endif %}
+  {% if page and page.previous_page %}<a href="{{ page.previous_page.url|url }}"><span class="richtung">← Zurück</span>{{ page.previous_page.title|e }}</a>{% else %}<span></span>{% endif %}
+  {% if page and page.next_page %}<a class="vor" href="{{ page.next_page.url|url }}"><span class="richtung">Weiter →</span>{{ page.next_page.title|e }}</a>{% endif %}
 </nav>
 </main>
+</div>
+
+<footer class="fuss"><p>{{ config.site_name|e }} · {{ config.extra.untertitel|e }} · {{ config.site_author|e }}</p></footer>
 
 {% if ist_themenseite %}
 <div class="vortragsleiste" role="toolbar" aria-label="Vortragssteuerung" hidden>
@@ -143,6 +188,6 @@
   </span>
 </div>
 {% endif %}
-<script src="{{ 'js/planblatt.js'|url }}"></script>
+<script src="{{ 'js/kurs.js'|url }}"></script>
 </body>
 </html>

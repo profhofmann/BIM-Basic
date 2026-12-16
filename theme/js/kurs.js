@@ -1,4 +1,4 @@
-/* Planblatt: Punkte auf- und zuklappen, Vortragsmodus, Quiz, Druckansichten. */
+/* BIM Basic: Prüfregeln, Abschnittsleiste, Punkte auf- und zuklappen, Vortragsmodus, Quiz, Druckansichten. */
 (function () {
   'use strict';
   var wurzel = document.documentElement;
@@ -8,6 +8,46 @@
   var stand = leiste && leiste.querySelector('.vl-stand');
   var alleKnopf = document.querySelector('[data-alle-punkte]');
   var modus = false, vollbild = false, f = 0, k = -1, merkOffen = [];
+
+
+  /* ---------- Lernziele als Prüfregeln: Haken bleiben im Browser gespeichert ---------- */
+  var regeln = document.querySelector('[data-pruefregeln]');
+  if (regeln) {
+    var schluessel = 'bim-basic:' + regeln.getAttribute('data-pruefregeln');
+    var kaesten = [].slice.call(regeln.querySelectorAll('input[type=checkbox]'));
+    var anzeige = regeln.querySelector('[data-pruef-stand]');
+    var gespeichert = [];
+    try { gespeichert = JSON.parse(localStorage.getItem(schluessel) || '[]'); } catch (fehler) { gespeichert = []; }
+    var melde = function () {
+      var erfuellt = kaesten.filter(function (c) { return c.checked; }).length;
+      anzeige.textContent = erfuellt + ' von ' + kaesten.length + ' erfüllt';
+      regeln.classList.toggle('alle', erfuellt === kaesten.length);
+    };
+    kaesten.forEach(function (c, i) {
+      c.checked = gespeichert[i] === 1;
+      c.addEventListener('change', function () {
+        try { localStorage.setItem(schluessel, JSON.stringify(kaesten.map(function (x) { return x.checked ? 1 : 0; }))); } catch (fehler) { /* Speicher nicht verfügbar */ }
+        melde();
+      });
+    });
+    melde();
+  }
+
+  /* ---------- Leiste: aktuellen Abschnitt markieren ---------- */
+  var marken = [].slice.call(document.querySelectorAll('.sprungmarken a'));
+  if (marken.length && 'IntersectionObserver' in window) {
+    var nachId = {};
+    marken.forEach(function (a) { nachId[a.getAttribute('href').slice(1)] = a; });
+    var beobachter = new IntersectionObserver(function (eintraege) {
+      eintraege.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var ziel = nachId[e.target.id];
+        if (!ziel) return;
+        marken.forEach(function (a) { a.classList.toggle('aktiv', a === ziel); });
+      });
+    }, { rootMargin: '-15% 0px -70% 0px' });
+    Object.keys(nachId).forEach(function (id) { var el = document.getElementById(id); if (el) beobachter.observe(el); });
+  }
 
   /* ---------- Lesen: Punkte auf- und zuklappen ---------- */
   function allePunkte(offen, mitLoesung) {
