@@ -4,7 +4,7 @@ teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 4
 ue: 2
-foundation: {termin: 1, praesenz: 25, selbststudium: 45, hinweis: "Impuls in Präsenz, Übung 04 gekürzt als Hausarbeit, Quiz im Selbststudium"}
+foundation: {termin: 1, praesenz: 25, selbststudium: 55, hinweis: "Impuls in Präsenz, Übung 04 gekürzt als Hausarbeit, Quiz im Selbststudium"}
 einleitung: >-
   Normen und Richtlinien legen fest, wie Informationen in einem BIM-Projekt angefordert, erzeugt, geprüft und übergeben werden.
   Diese Seite ordnet ISO 19650, VDI 2552 und DIN EN ISO 7817-1 ein und zeigt, welches Dokument welche Frage regelt.
@@ -12,15 +12,15 @@ lernziele:
   - lo: "1.3"
     text: die sechs Teile der Normenreihe ISO 19650 und ihren Gegenstand benennen.
   - lo: "1.5"
-    text: die Reifegradstufen des Informationsmanagements nach ISO 19650-1 beschreiben.
+    text: die Reifestadien von BIM (Stage 0 bis 3) beschreiben und ISO 19650 einordnen.
   - lo: "2.3"
     text: ISO 19650 und VDI 2552 als Mittel gegen unzureichendes Informationsmanagement einordnen.
 ablauf:
   - {start: 0, dauer: 5, titel: "Einstieg: Was fordert die Ausschreibung?"}
-  - {start: 5, dauer: 10, titel: "Normungsebenen und Verbindlichkeit"}
-  - {start: 15, dauer: 15, titel: "Die Normenreihe ISO 19650"}
-  - {start: 30, dauer: 10, titel: "Die Richtlinienreihe VDI 2552"}
-  - {start: 40, dauer: 10, titel: "Reifegrad des Informationsmanagements"}
+  - {start: 5, dauer: 5, titel: "Normungsebenen und Verbindlichkeit"}
+  - {start: 10, dauer: 25, titel: "Die Normenreihe ISO 19650"}
+  - {start: 35, dauer: 10, titel: "Die Richtlinienreihe VDI 2552"}
+  - {start: 45, dauer: 5, titel: "Reifestadien von BIM"}
   - {start: 50, dauer: 25, titel: "Übung 04", art: uebung}
   - {start: 75, dauer: 15, titel: "Quiz"}
 unterlagen:
@@ -110,7 +110,22 @@ quellen:
 
     **Abhilfe.** Der Vertrag nennt Teil und Ausgabestand, zum Beispiel DIN EN ISO 19650-2:2019-08, und verweist auf die AIA, die die Anforderungen konkretisieren. Auf Entwürfe wird nur verwiesen, wenn die Parteien das ausdrücklich vereinbaren.
 
-## 2 Die Normenreihe ISO 19650 {data-zeit="15" data-art="Inhalt"}
+## 2 Die Normenreihe ISO 19650 {data-zeit="10" data-art="Inhalt"}
+
+??? punkt "ISO 19650 ist das Rahmenwerk für das Informationsmanagement mit BIM."
+    ISO 19650 ist eine internationale Normenreihe für das Informationsmanagement mit BIM. Ihr Fokus liegt auf Organisation, Prozessen und Informationsflüssen. Sie gilt für Hochbau und Infrastruktur über den gesamten Lebenszyklus (Deck 035, Folie 7).
+
+    BIM braucht verbindliche Regeln für Informationsbedarf, Prozesse und Verantwortung. Ziel der Norm sind zuverlässige, prüfbare und wiederverwendbare Informationen. Die Norm ist softwareneutral, lebenszyklusorientiert und für kleine wie große Projekte anwendbar (Deck 035, Folie 9).
+
+    | ISO 19650 ist | ISO 19650 ist nicht |
+    | --- | --- |
+    | ein Rahmenwerk für Informationsmanagement mit Rollen, Prozessen, Informationscontainern und CDE | eine Modellierungsrichtlinie |
+    | | ein Softwarestandard |
+    | | ein Ersatz für LOD- oder LOI-Angaben |
+
+    Das Ergebnis sind zwei verlässliche Informationsmodelle: das PIM für das Projekt und das AIM für den Betrieb (Deck 035, Folie 10).
+
+    ![Ablauf nach ISO 19650: Aus den Zielen der Organisation (OIR) folgen Anforderungen für den Betrieb (AIR) und für das Projekt (PIR). Daraus entstehen die Austauschanforderungen (EIR, in Deutschland AIA) mit dem Informationsbedarf je Objekt. Im Projekt entsteht das PIM in der CDE. Bei der Übergabe wird es Grundlage des AIM. Darunter die Zuordnung der Teile 1 bis 6.](abb/04-iso19650-ueberblick.svg "Eigene Darstellung nach Deck 035, Folien 12, 13 und 15"){.abb .breit}
 
 ??? punkt "ISO 19650 besteht aus sechs veröffentlichten Teilen."
     | Teil | Gegenstand | Deutsche Ausgabe |
@@ -125,13 +140,38 @@ quellen:
     Die Ausgabestände sind dem Inhaltsverzeichnis von DIN Media entnommen (Stand 10.12.2026). Eine Neufassung von Teil 1 liegt als Entwurf DIN EN ISO 19650-1:2026-04 vor.
 
 ??? punkt "Teil 1 legt Begriffe und Grundsätze fest, auf die alle anderen Teile aufbauen."
-    Teil 1 definiert Informationsmodell, Informationscontainer, PIM und AIM (Seite 02). Er beschreibt die Hierarchie der Informationsanforderungen (Seite 06) und die gemeinsame Datenumgebung (Seite 08). Teil 1 enthält keine Prozessschritte.
+    Teil 1 ist die Grundlage der gesamten Normenreihe. Er enthält drei Kernideen (Deck 035, Folie 12):
+
+    1. Die Informationsanforderungen bilden eine Kaskade von OIR über AIR und PIR bis zu den EIR. Die EIR sind das zentrale, vertragliche Dokument des Auftraggebers. In Deutschland heißen sie AIA (Seite 06).
+    2. Informationen liegen in Informationscontainern mit Metadaten und Status in der CDE (Seite 08).
+    3. PIM und AIM sind die zentralen Ergebnisse. Teil 1 enthält keine Prozessschritte.
+
+??? punkt "Das PIM ist mehr als das 3D-Modell, das AIM wird im Betrieb fortgeschrieben."
+    Das PIM (Projektinformationsmodell) ist die strukturierte Gesamtheit aller Informationen, die für Planung, Bau und Inbetriebnahme erforderlich sind und erzeugt werden. Ein 3D-Modell ist nur ein möglicher Bestandteil des PIM. Zum PIM gehören auch 2D-Pläne, Listen, Protokolle, Termin- und Kostendaten. Nicht jedes PIM ist nur ein Modell, aber jedes Modell kann Teil eines PIM sein (Deck 035, Folie 5).
+
+    Mit dem Projektabschluss folgt eine kontrollierte Übergabe. Geprüfte Informationen werden übernommen und bilden die Grundlage des AIM (Asset-Informationsmodell) für den Betrieb. Das AIM ist kein Endstand. Es wird im Betrieb fortgeschrieben (Deck 035, Folie 15). Seite 02 vertieft PIM und AIM.
+
+??? punkt "Wie viel Information ein Container enthalten muss, beschreibt der Informationsbedarf (LOIN)."
+    ISO 19650 verwendet den Begriff Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. Die EIR legen den Informationsbedarf je Austausch fest. Wie dieser Bedarf beschrieben wird, regelt DIN EN ISO 7817-1:2024-11. Seite 09 behandelt LOIN ausführlich.
 
 ??? punkt "Teil 2 beschreibt die Prozessschritte der Lieferphase von der Bewertung des Bedarfs bis zum Projektabschluss."
-    Die Schritte reichen von der Festlegung der Anforderungen über Ausschreibung, Beauftragung und Mobilisierung bis zur gemeinsamen Erzeugung der Informationen und zur Übergabe. Für jeden Schritt nennt Teil 2 die verantwortliche Partei. Die Seiten 06 und 07 greifen diese Schritte auf.
+    Teil 2 gilt für die Projektphase mit Planung, Bau und Inbetriebnahme. Er ist die normative Grundlage für AIA und BAP (Deck 035, Folie 16). Der Prozess lässt sich in vier Abschnitte gliedern (Deck 035, Folie 17):
+
+    | Abschnitt | Inhalt |
+    | --- | --- |
+    | Bedarf und Anforderungen festlegen | Informationsbedarf des Auftraggebers |
+    | Ausschreibung und Angebot | EIR, BAP vor der Beauftragung |
+    | Beauftragung und Mobilisierung | BAP nach der Beauftragung, CDE, Rollen |
+    | Kollaborative Informationserstellung | Erstellung, Prüfung, Übergabe |
+
+    Die Norm selbst beschreibt acht Aktivitäten: Bewertung und Bedarf, Ausschreibung, Angebot, Beauftragung, Mobilisierung, kollaborative Erstellung von Informationen, Übergabe des Informationsmodells und Projektabschluss. <span class="pruefen">Deutsche Bezeichnungen am Normtext DIN EN ISO 19650-2, Abschnitt 5, zu prüfen</span> Für jeden Schritt nennt Teil 2 die verantwortliche Partei.
+
+    In der Mobilisierung legt das Team Rollen, Verantwortlichkeiten und Funktionen des Informationsmanagements fest. Es legt außerdem Struktur, Status, Benennung, Freigaben und Revisionen in der CDE fest sowie Methoden und Prüfregeln zur Qualitätssicherung (Deck 035, Folie 18).
+
+    Bei der kollaborativen Erstellung erzeugt jede Disziplin Informationen in eigener Verantwortung, aber nach gemeinsamen Regeln. Die CDE ist die einzige verbindliche Quelle (Single Source of Truth). Sie ist kein Ablageordner, sondern ein kontrolliertes System mit Status: Informationscontainer mit Status statt „Dateien versenden“ (Deck 035, Folie 20). Die Seiten 06 und 07 greifen diese Schritte auf.
 
 ??? punkt "Abschnitt 5.1.9 von Teil 2 verlangt, dass das Projektteam seine Kompetenz und Befähigung nachweist."
-    Das Team muss zeigen, dass es die Anforderungen fachlich und organisatorisch erfüllen kann. Abschnitt 5.1.9 ist die Grundlage für Kompetenzabfragen in Vergaben, für Rollenbeschreibungen und für nachvollziehbare Qualifikationskriterien. Es geht dabei nicht nur um Softwarekenntnis. Es geht um die Fähigkeit, den Informationsprozess einzuhalten. Die Mobilisierung ist der Start des Systems. Dort entscheidet sich der Projekterfolg (Deck 035, Folien 18 und 19).
+    <span class="pruefen">Abschnittsnummer am Normtext zu prüfen</span> Das Team muss zeigen, dass es die Anforderungen fachlich und organisatorisch erfüllen kann. Abschnitt 5.1.9 ist die Grundlage für Kompetenzabfragen in Vergaben, für Rollenbeschreibungen und für nachvollziehbare Qualifikationskriterien. Es geht dabei nicht nur um Softwarekenntnis. Es geht um die Fähigkeit, den Informationsprozess einzuhalten. Die Mobilisierung ist der Start des Systems. Dort entscheidet sich der Projekterfolg (Deck 035, Folien 18 und 19).
 
 ??? punkt "Teil 3 überträgt die Logik auf die Betriebsphase."
     Projekte sind phasenorientiert, der Betrieb ist ereignisorientiert. Informationsbedarfe entstehen durch Wartungszyklen, Störungen, Umbauten, Inspektionen oder Compliance-Anforderungen. Das AIM ist im Betrieb die zentrale Informationsbasis. Es wird fortgeschrieben und muss organisatorisch gepflegt werden, mit Verantwortlichkeiten und Prozessen (Deck 035, Folien 21 und 22).
@@ -147,7 +187,7 @@ quellen:
 ??? punkt "Teil 5 und Teil 6 behandeln besondere Arten von Informationen."
     Teil 5 behandelt Informationen, deren Veröffentlichung die Sicherheit eines Bauwerks oder seiner Nutzer gefährdet, zum Beispiel Lagepläne von Sicherheitseinrichtungen. Teil 6 behandelt Informationen zu Gesundheit und Arbeitssicherheit über den Lebenszyklus, zum Beispiel Gefährdungen bei Wartungsarbeiten.
 
-## 3 Die Richtlinienreihe VDI 2552 {data-zeit="30" data-art="Inhalt"}
+## 3 Die Richtlinienreihe VDI 2552 {data-zeit="35" data-art="Inhalt"}
 
 ??? punkt "VDI 2552 gliedert BIM in Blätter, die jeweils ein Thema für die deutsche Praxis regeln."
     | Blatt | Thema | Ausgabe |
@@ -176,7 +216,7 @@ quellen:
 ??? punkt "DIN EN ISO 7817-1 legt fest, wie die Informationstiefe beschrieben wird."
     Die Norm beschreibt die Methode für den Level of Information Need (LOIN), deutsch Informationsbedarfstiefe. LOIN beschreibt Geometrie, alphanumerische Information und Dokumentation getrennt. Die Ausgabe DIN EN ISO 7817-1:2024-11 ersetzt DIN EN 17412-1:2021-06. Ältere AIA und Fachartikel nennen deshalb noch die alte Nummer. Seite 09 behandelt LOIN ausführlich und zeigt die Entwicklung von den LOD-Stufen bis zur heutigen Norm.
 
-## 4 Reifestadien von BIM {data-zeit="40" data-art="Inhalt"}
+## 4 Reifestadien von BIM {data-zeit="45" data-art="Inhalt"}
 
 ??? punkt "Der Reifegrad von BIM wird in vier Stadien beschrieben, Stage 0 bis Stage 3."
     | Stadium | Kennzeichen |

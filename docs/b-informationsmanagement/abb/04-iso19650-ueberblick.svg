@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" font-size="14">
+<rect class="z-linie f-papier" x="10" y="40" width="150" height="80"/>
+<text class="z-fett" x="85.0" y="66" text-anchor="middle">OIR</text>
+<text class="z-klein" x="85.0" y="86" text-anchor="middle">Ziele der</text>
+<text class="z-klein" x="85.0" y="104" text-anchor="middle">Organisation</text>
+<g class="schritt">
+<line class="z-linie" x1="160" y1="80" x2="180" y2="80"/><line class="z-linie" x1="180" y1="40" x2="180" y2="120"/><line class="z-linie" x1="180" y1="40" x2="192" y2="40"/><polygon class="f-tusche" points="200,40 190,35 190,45"/><line class="z-linie" x1="180" y1="120" x2="192" y2="120"/><polygon class="f-tusche" points="200,120 190,115 190,125"/>
+<rect class="z-linie f-papier" x="200" y="10" width="150" height="60"/>
+<text class="z-fett" x="275.0" y="36" text-anchor="middle">AIR</text>
+<text class="z-klein" x="275.0" y="56" text-anchor="middle">Betrieb des Assets</text>
+<rect class="z-linie f-papier" x="200" y="90" width="150" height="60"/>
+<text class="z-fett" x="275.0" y="116" text-anchor="middle">PIR</text>
+<text class="z-klein" x="275.0" y="136" text-anchor="middle">Projektentscheidungen</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="350" y1="40" x2="382" y2="40"/><polygon class="f-tusche" points="390,40 380,35 380,45"/>
+<line class="z-linie" x1="350" y1="120" x2="382" y2="120"/><polygon class="f-tusche" points="390,120 380,115 380,125"/>
+<rect class="z-linie f-papier" x="390" y="40" width="150" height="80"/>
+<text class="z-fett" x="465.0" y="66" text-anchor="middle">EIR (AIA)</text>
+<text class="z-klein" x="465.0" y="86" text-anchor="middle">je Austausch,</text>
+<text class="z-klein" x="465.0" y="104" text-anchor="middle">mit LOIN je Objekt</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="540" y1="80" x2="572" y2="80"/><polygon class="f-tusche" points="580,80 570,75 570,85"/>
+<rect class="z-dick f-rot-hell" x="580" y="40" width="170" height="80"/>
+<text class="z-fett" x="665.0" y="66" text-anchor="middle">PIM in der CDE</text>
+<text class="z-klein" x="665.0" y="86" text-anchor="middle">Container mit Status:</text>
+<text class="z-klein" x="665.0" y="104" text-anchor="middle">geteilt, veröffentlicht</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="750" y1="80" x2="782" y2="80"/><polygon class="f-tusche" points="790,80 780,75 780,85"/>
+<rect class="z-linie f-papier" x="790" y="40" width="160" height="80"/>
+<text class="z-fett" x="870.0" y="66" text-anchor="middle">AIM</text>
+<text class="z-klein" x="870.0" y="86" text-anchor="middle">Betrieb, wird</text>
+<text class="z-klein" x="870.0" y="104" text-anchor="middle">fortgeschrieben</text>
+<text class="z-klein" x="770" y="140" text-anchor="middle">Übergabe</text></g>
+<line class="z-hilfs" x1="10" y1="185" x2="950" y2="185"/>
+<text class="z-klein" x="105" y="210" text-anchor="middle">Teil 1: Begriffe, Kaskade</text>
+<text class="z-klein" x="470" y="210" text-anchor="middle">Teil 2: Projektphase, Teil 4: Austausch</text>
+<text class="z-klein" x="870" y="210" text-anchor="middle">Teil 3: Betrieb</text>
+<text class="z-klein" x="480" y="250" text-anchor="middle">Teil 5 (Sicherheit) und Teil 6 (Gesundheit und Sicherheit) gelten über alle Schritte</text>
+</svg>
