@@ -17,6 +17,7 @@ import re
 H2 = re.compile(r"<h2\b([^>]*)>(.*?)</h2>", re.S)
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 IMG = re.compile(r"<p>\s*(<img\b[^>]*>)\s*</p>|(<img\b[^>]*>)", re.S)
+BILDREIHE = re.compile(r'<p class="bildreihe">(.*?)</p>', re.S)
 SVG_KOPF = re.compile(r"<\?xml.*?\?>|<!DOCTYPE.*?>", re.S)
 
 
@@ -31,6 +32,12 @@ def _abbildungen(inhalt, seitenordner):
         attribute = dict(ATTR.findall(tag))
         quelle = attribute.get("src", "")
         klassen = attribute.get("class", "").split()
+        if "zeitbild" in klassen:
+            # Foto mit Jahreszahl: ![Beschreibung](bilder/x.jpg "1961"){.zeitbild}
+            jahr = attribute.get("title", "")
+            bild = re.sub(r'\s(?:title|class)="[^"]*"', "", tag)
+            bild = bild.replace("<img", '<img loading="lazy"', 1)
+            return f'<figure class="zeitbild">{bild}<figcaption>{jahr}</figcaption></figure>'
         if "abb" not in klassen or not quelle.endswith(".svg"):
             return treffer.group(0)
         pfad = os.path.normpath(os.path.join(seitenordner, quelle))
@@ -43,7 +50,9 @@ def _abbildungen(inhalt, seitenordner):
         legende = f"<figcaption>{titel}</figcaption>" if titel else ""
         return f'<figure class="{" ".join(klassen)}">{svg}{legende}</figure>'
 
-    return IMG.sub(ersetze, inhalt)
+    inhalt = IMG.sub(ersetze, inhalt)
+    # Ein Absatz mit {: .bildreihe } wird zur Bildreihe (figure darf nicht in p stehen).
+    return BILDREIHE.sub(lambda t: f'<div class="bildreihe">{t.group(1)}</div>', inhalt)
 
 
 def _punkte(inhalt):

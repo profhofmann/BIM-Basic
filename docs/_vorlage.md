@@ -18,6 +18,7 @@ Musterseite ist `docs/a-grundlagen/01-vom-plan-zum-informationsmodell.md`.
 ## Dateien und Ordner
 
 - Themenseiten heißen `NN-kurztitel.md` und liegen im Ordner ihres Kursteils: `a-grundlagen`, `b-informationsmanagement`, `c-openbim`, `d-organisation`, `e-anwendungen`, `f-pruefung`.
+- Fotoreihe mit Jahreszahlen: Bilder liegen im Ordner `bilder` des Kursteils. Mehrere Bilder der Form `![Beschreibung](bilder/01-rechner-1961.jpg "1961"){.zeitbild}` stehen in einem Absatz, darunter folgt die Zeile `{: .bildreihe }`. Der Titel in Anführungszeichen erscheint als Bildunterschrift. Für jedes Foto muss die Quelle und das Nutzungsrecht geklärt sein, weil die Website öffentlich ist.
 - Angezeigt wird die Nummer Teil.Seite.Abschnitt, zum Beispiel B.1.3. Die Seiten zählen je Teil neu. Der Hook bildet die Nummer aus `teil`, `seite` und `seite_label`. Im Quelltext bleiben die laufenden Nummern stehen: „Seite 05“, „Seiten 06 und 07“, „Übung 07a“ und „## 2 Titel“ werden beim Bauen umgeschrieben. Verweise auf Folien, Decks, AwF oder Abgaben bleiben unverändert.
 - Die Navigation entsteht aus den Dateinamen. In `mkdocs.yml` wird kein `nav`-Abschnitt gepflegt.
 - Zeichnungen liegen als SVG im Ordner `abb/` neben der Seite, Screenshots im Ordner `bilder/`, Dateien zum Herunterladen im Ordner `unterlagen/`.
