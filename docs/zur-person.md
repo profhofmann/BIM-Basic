@@ -1,7 +1,8 @@
 ---
 title: Zur Person
 person:
-  name: Prof. M.Eng. Dipl.-Ing. Christian Hofmann
+  titel: "Prof. M.Eng. Dipl.-Ing."
+  name: "Christian Hofmann"
   beruf: Architekt
   bild: bilder/hofmann.jpg
   bild_alt: Christian Hofmann lehnt an einem Treppengeländer in einem hellen Gebäude mit großen Glasflächen.

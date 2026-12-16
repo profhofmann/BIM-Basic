@@ -436,3 +436,5 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
 .vortrag .bildreihe{grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
 @media (max-width:700px){.bildreihe{grid-template-columns:repeat(2,1fr);gap:.6rem}}
 @media (prefers-reduced-motion:no-preference){.blatt figure.zeitbild img{transition:filter .2s}}
+.person-text h1 .zeile{display:block;white-space:nowrap}
+@media (max-width:700px){.person-text h1 .zeile{white-space:normal}}
