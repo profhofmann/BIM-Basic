@@ -14,7 +14,7 @@ lernziele:
   - lo: "alle"
     text: Fragen im Format der Foundation-Prüfung zu allen fünf Modulen des Lernzielkatalogs beantworten.
   - lo: "alle"
-    text: aus dem Ergebnis der Probeprüfung je Modul die Seiten des Kurses ableiten, die Sie wiederholen.
+    text: aus dem Ergebnis der Probeprüfung je Modul die Themenseiten ableiten, die Sie wiederholen.
 ablauf:
   - start: 0
     dauer: 15
@@ -287,7 +287,7 @@ quellen:
 ??? punkt "Die Foundation-Prüfung prüft die Lernziele des LOF und nicht die Bedienung von Software."
     Der Lernzielkatalog LOF-bSI-Basis-D gliedert die Lernziele in fünf Module. Jede Frage bezieht sich auf ein Lernziel. Die Übungen mit Revit, Solibri, Dalux, Plannerly und NOVA AVA vertiefen die Lernziele, werden in der Prüfung aber nicht abgefragt.
 
-    | Modul | Thema | Seiten im Kurs |
+    | Modul | Thema | Themenseiten |
     | --- | --- | --- |
     | 1 | Grundlagen, Begriffe, ISO 19650 | 01, 02, 04 |
     | 2 | Nutzen und Zusammenarbeit | 01, 03, 04 |
@@ -311,7 +311,7 @@ quellen:
 | --- | --- | --- |
 | a | Beantworten Sie die 20 Fragen der Probeprüfung ohne Unterlagen. Notieren Sie vor der Rückmeldung zu jeder Frage, wie sicher Sie sind (sicher, unsicher). | 20 Antworten mit Sicherheitsangabe |
 | b | Ermitteln Sie Ihre Punktzahl je Modul. Tragen Sie die Werte in den Auswertungsbogen ein. | Fünf Punktzahlen und eine Gesamtpunktzahl |
-| c | Nennen Sie für jedes Modul mit weniger als 70 % richtigen Antworten die Seiten des Kurses, die Sie wiederholen. | Liste der Module mit zugehörigen Seiten |
+| c | Nennen Sie für jedes Modul mit weniger als 70 % richtigen Antworten die Themenseiten, die Sie wiederholen. | Liste der Module mit zugehörigen Seiten |
 
 ??? punkt loesung "Musterlösung"
     **Teil a.** Lösungsschlüssel. Die richtige Antwort ist in jeder Frage die erste Antwort im Front Matter. Die Website mischt die Reihenfolge bei der Anzeige <span class="pruefen">zu prüfen</span>, Funktion der Vorlage.
@@ -345,4 +345,4 @@ quellen:
     | Geteilt und veröffentlicht | Abstimmung gegenüber angenommener Stand | 08 |
 
 ??? punkt "Die Projektaufgabe verbindet die Lernziele mit einem durchgehenden Fall."
-    Die Projektaufgabe des Kurses wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von der Bearbeitung der Projektaufgabe.
+    Die Projektaufgabe wendet AIA, BAP, Modellprüfung und Kostenermittlung an einem Projekt an. Wer in der Probeprüfung in Modul 3 schwach abschneidet, profitiert besonders von der Bearbeitung der Projektaufgabe.

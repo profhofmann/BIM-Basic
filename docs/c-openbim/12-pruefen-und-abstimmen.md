@@ -132,7 +132,7 @@ quellen:
 ??? punkt "Der bSDD löst das Problem unterschiedlicher Merkmalnamen."
     Verweisen AIA, IDS und Modell auf dieselbe Kennung im bSDD, ist die Bedeutung eines Merkmals eindeutig. Eine IDS kann statt eines frei gewählten Namens auf eine bSDD-Kennung verweisen. Autorenprogramme können Merkmale direkt aus dem bSDD übernehmen.
 
-??? punkt "Im Kurs nutzen Sie den bSDD zum Nachschlagen."
+??? punkt "In den Übungen nutzen Sie den bSDD zum Nachschlagen."
     Sie suchen auf der Website des bSDD nach einem Merkmal wie ThermalTransmittance. Sie lesen Definition, Einheit und Datentyp ab. Diese Angaben übernehmen Sie in Ihre Anforderung.
 
 ## 3 BCF: Befunde übergeben {data-zeit="50" data-art="Inhalt"}

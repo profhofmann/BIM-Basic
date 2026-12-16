@@ -79,7 +79,7 @@ quellen:
     In Deutschland ist das der buildingSMART Deutschland e. V. Das Chapter organisiert Fachgruppen, übersetzt Dokumente und vertritt deutsche Anforderungen in der internationalen Arbeit. Der deutsche Lernzielkatalog für die Foundation-Prüfung entsteht in seinem Umfeld.
 
 ??? punkt "buildingSMART entwickelt Standards für Daten, Prozesse und Begriffe."
-    Die Tabelle zeigt die Standards, die in diesem Kurs vorkommen. IFC und IDM sind zusätzlich als ISO-Normen veröffentlicht.
+    Die Tabelle zeigt die Standards, die auf den Themenseiten vorkommen. IFC und IDM sind zusätzlich als ISO-Normen veröffentlicht.
 
     | Standard | Zweck | Seite |
     | --- | --- | --- |

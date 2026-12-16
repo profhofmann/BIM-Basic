@@ -69,7 +69,7 @@ quiz:
 begriffe:
   - {begriff: "BIM-Faktoren", text: "Fünf Bereiche nach VDI/BS-MT 2552 Blatt 8.1, die ein Projekt oder Unternehmen für BIM gestalten muss: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen."}
   - {begriff: CAD, text: "Computer-Aided Design. Rechnergestütztes Zeichnen und Konstruieren."}
-  - {begriff: Bauwerksinformationsmodell, text: "Digitales Abbild eines Bauwerks aus Objekten mit Eigenschaften. Kurzform im Kurs: Modell."}
+  - {begriff: Bauwerksinformationsmodell, text: "Digitales Abbild eines Bauwerks aus Objekten mit Eigenschaften. Kurz: Modell."}
   - {begriff: Objekt, text: "Bauteil oder Raum im Modell, den die Software als solchen erkennt."}
   - {begriff: Eigenschaft, text: "Information an einem Objekt, zum Beispiel Material oder Dicke."}
   - {begriff: TGA, text: "Technische Gebäudeausrüstung, zum Beispiel Heizung, Lüftung und Elektro."}
@@ -167,7 +167,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
     | Gegenstand | Bauwerks-Informations-Modell | die Datei mit dem 3D-Modell | Ein Modell ist ein Ergebnis. Es sagt nicht, wer es wann wofür nutzt. |
     | Methode | Building Information Method | ein Vorgehen für Planung, Bau und Betrieb auf Grundlage eines gemeinsamen Modells | Diese Lesart umfasst Tätigkeit, Modell, Beteiligte und Prozesse. |
 
-    Die Bezeichnung „Building Information Method“ ist keine offizielle Langform. Sie ist eine Merkhilfe aus der Vorlesung und fasst zusammen, was die Definitionen gemeinsam haben. Der Kurs spricht außerdem von Bauwerken und nicht von Gebäuden, weil BIM auch für Brücken und Straßen angewendet wird.
+    Die Bezeichnung „Building Information Method“ ist keine offizielle Langform. Sie ist eine Merkhilfe aus der Vorlesung und fasst zusammen, was die Definitionen gemeinsam haben. Das deutsche Wort Bauwerk ist genauer als Gebäude, weil BIM auch für Brücken und Straßen angewendet wird.
 
 ??? punkt "VDI 2552 Blatt 2 definiert BIM als Methodik."
     > „<mark>Methodik</mark> zur Planung, zur Ausführung und zum Betrieb von Bauwerken mit einem <mark>kollaborativen Ansatz</mark> auf Grundlage eines <mark>digitalen Bauwerks-Informations-Modells</mark> zur <mark>gemeinschaftlichen Nutzung</mark>.“
@@ -177,7 +177,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
     Die Definition bestätigt die dritte Lesart. Sie enthält vier Merkmale. BIM ist ein Vorgehen. Die Beteiligten arbeiten zusammen. Grundlage ist ein digitales Modell. Alle Beteiligten nutzen dieses Modell gemeinsam.
 
 ??? punkt "BIM ist eine Methode. Software ist ihr Werkzeug."
-    Die Richtlinie verwendet das Wort Methodik. Der Kurs spricht kurz von der BIM-Methode. Wer BIM einführt, verändert Abläufe und Zuständigkeiten im Projekt. Die Beschaffung einer Software reicht dafür nicht aus.
+    Die Richtlinie verwendet das Wort Methodik, gleichbedeutend mit BIM-Methode. Wer BIM einführt, verändert Abläufe und Zuständigkeiten im Projekt. Die Beschaffung einer Software reicht dafür nicht aus.
 
 ??? punkt "VDI/BS-MT 2552 Blatt 8.1 beschreibt BIM als System aus fünf BIM-Faktoren."
     Die Richtlinie legt fest, welche Basiskenntnisse eine Person für die Arbeit mit BIM benötigt. Sie bezieht alle Basiskenntnisse auf fünf BIM-Faktoren: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen. Die Faktoren wirken aufeinander und auf das Umfeld eines Projekts. Ein BIM-Faktor ist damit ein Bereich, den ein Projekt oder ein Unternehmen gestalten muss, damit die Methode funktioniert.
@@ -192,7 +192,7 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     Fehlt ein Faktor, wirkt sich das auf die anderen aus. Ein Büro mit guter Software, aber ohne festgelegte Abläufe liefert Modelle, die niemand prüft. Seite 13 verwendet die fünf Faktoren als Gliederung für die Einführung von BIM im Unternehmen.
 
-    In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Dieser Kurs verwendet die Faktoren nach Blatt 8.1.
+    In Schulungsunterlagen und Prüfungsvorbereitungen finden Sie abweichende Aufzählungen mit anderen Namen oder sechs Faktoren. Maßgeblich sind die Faktoren nach Blatt 8.1.
 
 ## 4 Warum Bauprojekte Zusammenarbeit benötigen {data-zeit="40" data-art="Inhalt"}
 

@@ -152,7 +152,7 @@ quellen:
 
     Stand nach dem Inhaltsverzeichnis von DIN Media vom 10.12.2026. Zu Blatt 4 und Blatt 8.1 liegen 2026 neue Entwürfe vor.
 
-??? punkt "Blatt 10 ist für den Kurs das wichtigste Blatt, weil es Aufbau und Inhalt von AIA und BAP beschreibt."
+??? punkt "Blatt 10 beschreibt Aufbau und Inhalt von AIA und BAP."
     Die AIA beschreiben, welche Informationen der Auftraggeber benötigt. Der BAP beschreibt, wie das Projektteam diese Informationen liefert. Die Seiten 06 und 07 bauen auf Blatt 10 auf.
 
 ??? punkt "Die Blätter 11 und 12 verbinden Anwendungsfälle mit konkreten Austauschanforderungen."

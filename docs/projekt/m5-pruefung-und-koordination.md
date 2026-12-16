@@ -16,7 +16,7 @@ Ihre Gruppe arbeitet als BIM-Gesamtkoordination des Auftragnehmers. Sie prüfen 
 
 - Ihr Architekturmodell in Revision P01
 - Fachmodelle TWP und TGA im Ordner 00_Eingang
-- Prüfregeln des Kurses als IDS-Datei [gs-grundanforderungen.ids](unterlagen/gs-grundanforderungen.ids)
+- Prüfregeln der Projektaufgabe als IDS-Datei [gs-grundanforderungen.ids](unterlagen/gs-grundanforderungen.ids)
 - Scope-Tabelle der AIA, die Ihre Gruppe als Auftragnehmer erfüllt
 
 Die IDS-Datei enthält sechs Grundanforderungen des Lehrprojekts: Prüfwürfel vorhanden, Raumnummer, Nutzungsart nach DIN 277, Feuerwiderstand der Außenwände, Geschosszuordnung der Wände und Basismenge NetSideArea der Wände. Die Anforderungen Ihrer AIA prüfen Sie zusätzlich in Plannerly.

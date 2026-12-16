@@ -122,7 +122,7 @@ quellen:
 ## 2 Anwendungsfälle {data-zeit="40" data-art="Inhalt"}
 
 ??? punkt "VDI 2552 Blatt 2 beschreibt eine BIM-Anwendung als spezifischen Prozess, der mit der BIM-Methode BIM-Ziele erreicht."
-    Der Kurs verwendet dafür den Begriff Anwendungsfall. Anwendungsfälle werden vertraglich vereinbart und in den AIA festgehalten. Für jeden Anwendungsfall legen AIA und BAP Ziel, Verantwortlichkeiten und Übergabezeitpunkte fest <span class="pruefen">Wortlaut VDI 2552 Blatt 2 zu prüfen</span>.
+    Eine solche BIM-Anwendung heißt in AIA und BAP meist Anwendungsfall. Anwendungsfälle werden vertraglich vereinbart und in den AIA festgehalten. Für jeden Anwendungsfall legen AIA und BAP Ziel, Verantwortlichkeiten und Übergabezeitpunkte fest <span class="pruefen">Wortlaut VDI 2552 Blatt 2 zu prüfen</span>.
 
 ??? punkt "Ein Anwendungsfall wird mit Zweck, Zeitpunkt, Beteiligten und benötigten Informationen beschrieben."
     VDI/DIN EE 2552 Blatt 12.1 schlägt eine Struktur für diese Beschreibung vor. Blatt 12.2 ergänzt Metadaten, mit denen sich Anwendungsfälle identifizieren und wiederfinden lassen. Beide Blätter liegen als Entwurf vor.
@@ -222,9 +222,9 @@ quellen:
     Ein Büro wählt zuerst die Anwendungsfälle aus, die es anbieten will. Danach prüft es, welche Software, welche Hardware und welche gemeinsame Datenumgebung diese Anwendungsfälle erfordern. VDI/BS-MT 2552 Blatt 8.1 gliedert den Überblick über BIM-Werkzeuge deshalb nach Anwendungsfällen. Wer mit dem Kauf einer Software beginnt, richtet seine Abläufe nach dem Werkzeug aus.
 
 ??? punkt "Für jeden Anwendungsfall wird eine bestimmte Werkzeugklasse benötigt."
-    Eine Werkzeugklasse fasst Programme mit derselben Aufgabe zusammen. Die Tabelle nennt die Klassen, die Sie in diesem Kurs verwenden. Die Produktnamen sind Beispiele und keine Empfehlung.
+    Eine Werkzeugklasse fasst Programme mit derselben Aufgabe zusammen. Die Tabelle nennt die Klassen, die Sie in den Übungen verwenden. Die Produktnamen sind Beispiele und keine Empfehlung.
 
-    | Werkzeugklasse | Aufgabe | Anwendungsfall, Beispiel | Produkt im Kurs |
+    | Werkzeugklasse | Aufgabe | Anwendungsfall, Beispiel | Produkt in den Übungen |
     | --- | --- | --- | --- |
     | Autorensoftware | Modell erstellen und Pläne ableiten | Planableitung, Mengenermittlung | Revit; im Büro auch Archicad, Vectorworks oder Allplan |
     | Viewer | Modelle ansehen, messen und kommentieren | Modellbasierte Besprechung, Baustellenbegehung | Dalux-Viewer |
