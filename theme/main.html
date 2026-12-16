@@ -11,12 +11,13 @@
 </head>
 {% set m = page.meta if page else {} %}
 {% set ist_themenseite = m.seite is defined %}
+{% set ist_person = m.person is defined %}
 {% set fest = config.extra.kursform %}
 {% set formname = {"kurz": "Kurzform", "lang": "Langform"} %}
 {% set ist_start = page and page.is_homepage %}
 {% set themen = [] %}{% for p in nav.pages %}{% if p.meta and p.meta.seite is defined %}{% set _ = themen.append(p) %}{% endif %}{% endfor %}
 {% macro ca(minuten) %}ca. {{ [5, ((minuten|int) + 2) // 5 * 5]|max }} min{% endmacro %}
-<body class="{{ 'startseite' if ist_start else ('themenseite' if ist_themenseite else 'textseite') }}"{% if config.extra.punkte_offen %} data-punkte-offen="1"{% endif %}>
+<body class="{{ 'startseite' if ist_start else ('themenseite' if ist_themenseite else ('personenseite' if ist_person else 'textseite')) }}"{% if config.extra.punkte_offen %} data-punkte-offen="1"{% endif %}>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
 <header class="kopf">
   <div class="kopf-innen">
@@ -41,12 +42,14 @@
     <div class="buehne-text">
       <p class="buehne-lead">Im Modell kostet eine Kollision einen Kommentar. Auf der Baustelle kostet sie eine Kernbohrung und einen Nachtrag. Der Kurs zeigt in {{ themen|length }} Themenseiten, wie ein Projekt seine Informationen plant und prüft.</p>
       <div class="knoepfe">
+        {% set person_knopf %}<a class="knopf" href="{{ 'zur-person.html'|url }}">Zur Person</a>{% endset %}
         {% if fest == 'kurz' %}<a class="knopf voll" href="#themenseiten">Zu den drei Terminen <span aria-hidden="true">↓</span></a>
         <a class="knopf" href="{{ 'projekt/foundation.html'|url }}">Projektaufgabe</a>
         {% elif fest == 'lang' %}{% if themen %}<a class="knopf voll" href="{{ themen[0].url|url }}">Seite 01 öffnen <span aria-hidden="true">→</span></a>{% endif %}
         <a class="knopf" href="{{ 'projekt/index.html'|url }}">Projektaufgabe</a>
         {% else %}<a class="knopf voll" href="{{ 'kurzform.html'|url }}">Kurzform: drei Termine <span aria-hidden="true">→</span></a>
         <a class="knopf" href="{{ 'langform.html'|url }}">Langform: Semester <span aria-hidden="true">→</span></a>{% endif %}
+        {{ person_knopf }}
       </div>
     </div>
     <figure class="kollision">
@@ -169,6 +172,26 @@
   {% endif %}
 
 </div>
+{% elif ist_person %}{% set pz = m.person %}
+<div class="blatt person-blatt">
+  <section class="person-kopf folie" aria-labelledby="person-name">
+    <figure class="person-bild"><img src="{{ pz.bild|url }}" alt="{{ pz.bild_alt|e }}" width="720" height="960"></figure>
+    <div class="person-text">
+      <p class="etikett">Ihr Dozent</p>
+      <h1 id="person-name">{{ pz.name|e }}<span class="beruf">{{ pz.beruf|e }}</span></h1>
+      <ul class="funktionen">{% for f in pz.funktionen %}<li>{{ f|e }}</li>{% endfor %}</ul>
+      <div class="knoepfe"><button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button></div>
+    </div>
+  </section>
+  <section class="person-liste folie" aria-labelledby="werdegang">
+    <h2 id="werdegang">Werdegang</h2>
+    <ol class="zeitleiste">{% for w in pz.werdegang %}<li class="schritt"><span class="jahr">{{ w.jahr|e }}</span><span>{{ w.text|e }}</span></li>{% endfor %}</ol>
+  </section>
+  {% if pz.technik %}<section class="person-liste folie" aria-labelledby="technik">
+    <h2 id="technik">BIM im eigenen Büro</h2>
+    <ol class="zeitleiste">{% for w in pz.technik %}<li class="schritt"><span class="jahr">{{ w.jahr|e }}</span><span>{{ w.text|e }}</span></li>{% endfor %}</ol>
+  </section>{% endif %}
+</div>
 {% else %}
 <div class="blatt"><div class="textblatt">
   {{ page.content }}
@@ -185,9 +208,9 @@
 
 <footer class="fuss"><p>{{ config.site_name|e }} · {{ config.extra.untertitel|e }} · {{ config.site_author|e }}</p></footer>
 
-{% if ist_themenseite %}
+{% if ist_themenseite or ist_person %}
 <div class="vortragsleiste" role="toolbar" aria-label="Vortragssteuerung" hidden>
-  <span class="vl-seite">{{ config.extra.kurs|e }} · {{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} {{ page.title|e }}</span>
+  <span class="vl-seite">{{ config.extra.kurs|e }} · {% if ist_themenseite %}{{ (m.seite_label if m.seite_label else '%02d'|format(m.seite)) }} {% endif %}{{ page.title|e }}</span>
   <span class="vl-stand" aria-live="polite"></span>
   <span class="vl-knoepfe">
     <button type="button" data-vortrag-zurueck aria-label="Schritt zurück">Zurück</button>
