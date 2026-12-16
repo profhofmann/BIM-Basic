@@ -252,6 +252,36 @@ quellen:
 ??? punkt "In Plannerly wird eine Anforderung einmal angelegt und für Planung, Verantwortung und Prüfung genutzt."
     Das Modul Scope von Plannerly ordnet Bauteilen und Meilensteinen Anforderungen zu. Je Feld lassen sich Geometrie, Merkmale mit Prüfbedingung und Verantwortliche festlegen. Das Modul Verify prüft Modelle gegen diese Anforderungen. Plannerly ist proprietär, ob ein Export als IDS möglich ist, ist zu prüfen.
 
+??? punkt "Entscheidend ist nicht der Umfang einer Anforderung, sondern ihre Prüfbarkeit."
+    BIM 1, Vorlesung 05, Folie 25, nennt das Ziel der Arbeit mit einem Werkzeug wie Plannerly. Ziel ist nicht, möglichst viele Texte einzugeben. Ziel ist:
+
+    - einen BIM-Anwendungsfall in konkrete Informationsanforderungen zu überführen; aus dem Zweck werden Objekte, Eigenschaften, Klassifikationen und Prüfkriterien,
+    - Datenanforderungen nachvollziehbar zu dokumentieren: Wer liefert was, wann und in welcher Qualität?
+    - Anforderungen später prüfbar zu machen, über IDS, Modellchecker oder manuelle Qualitätssicherung.
+
+    Folie 31 nennt sieben Kriterien, an denen eine dokumentierte Datenanforderung bewertet wird:
+
+    | Kriterium | Prüffrage |
+    | --- | --- |
+    | Fachlicher Zweck | Ist klar beschrieben, wofür die Information benötigt wird? |
+    | Objektbereich | Ist eindeutig definiert, für welche Objekte die Anforderung gilt? |
+    | Klassifikation | Ist das Klassifikationssystem passend gewählt und korrekt beschrieben? |
+    | Semantik | Sind Property und Property Domain nachvollziehbar festgelegt? |
+    | Prüfbarkeit | Ist erkennbar, wie die Anforderung kontrolliert werden kann? |
+    | Vollständigkeit | Ist der Mindestfüllgrad sinnvoll und überprüfbar formuliert? |
+    | Begründung | Ist nachvollziehbar, warum die Information für den Anwendungsfall erforderlich ist? |
+
+??? punkt "Sieben Merksätze fassen Datenqualität, Klassifikation und Anforderungen zusammen."
+    BIM 1, Vorlesung 05, Folie 34:
+
+    - Datenqualität: Gute BIM-Daten sind zweckbezogen, eindeutig und prüfbar.
+    - Klassifikation: Klassifikation macht Objekte auswertbar.
+    - bSDD: Der bSDD hilft, Begriffe und Eigenschaften eindeutig zu definieren.
+    - IDM: Das IDM beschreibt den Informationsbedarf im Prozess.
+    - IDS: Die IDS macht ausgewählte Anforderungen maschinenlesbar prüfbar.
+    - IFC: IFC transportiert die Modell- und Attributdaten.
+    - Plannerly: Plannerly unterstützt die strukturierte Erarbeitung und Dokumentation von Informationsanforderungen.
+
 ## 4 Datenqualität und Klassifikation {data-zeit="45" data-art="Inhalt"}
 
 ??? punkt "Vorhandene Daten sind nicht automatisch gute Daten."

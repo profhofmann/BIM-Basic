@@ -4,7 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 11
 ue: 4
-foundation: {termin: 3, praesenz: 70, selbststudium: 45, hinweis: "Inhalt vorab lesen, Übung 11 auf ca. 45 min gekürzt"}
+foundation: {termin: 3, praesenz: 70, selbststudium: 65, hinweis: "Inhalt vorab lesen, Übung 11 auf ca. 45 min gekürzt"}
 einleitung: >-
   „Schicken Sie uns das IFC“ ist in vielen Projekten die einzige Vorgabe zum Datenaustausch.
   Diese Einheit zeigt, was eine IFC-Datei enthält und welche Angaben eine vollständige Vorgabe braucht.
@@ -62,6 +62,7 @@ begriffe:
   - {begriff: COBie, text: "Construction Operations Building information exchange. Festgelegte Teilmenge von Informationen für die Übergabe an den Betrieb."}
   - {begriff: GAEB, text: "Austauschformat des Gemeinsamen Ausschusses Elektronik im Bauwesen für Leistungsverzeichnisse in Ausschreibung, Vergabe und Abrechnung."}
 quellen:
+  - {text: "Deck 130 Offene Dateiformate (Folien 8 bis 22), Deck 020 (Folien 28 bis 31), Deck 030 (Folie 19)"}
   - {text: "ISO 16739-1:2024 Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries", pruefen: "Titel und Übernahme als DIN EN ISO zu prüfen"}
   - {text: "buildingSMART International: IFC 4.3 Dokumentation", url: "https://ifc43-docs.standards.buildingsmart.org/"}
   - {text: "buildingSMART International: Model View Definitions", url: "https://technical.buildingsmart.org/standards/ifc/mvd/", pruefen: "Stand der MVD für IFC 4.3 zu prüfen"}
@@ -94,11 +95,20 @@ quellen:
 ??? punkt "Die MVD legt fest, welcher Ausschnitt des Schemas für einen Austauschzweck übertragen wird."
     Das vollständige Schema ist für die meisten Austauschzwecke zu umfangreich. Die MVD Reference View überträgt Bauteile zur Koordination, ohne parametrische Weiterbearbeitung beim Empfänger. Die MVD Design Transfer View ist für die Weiterbearbeitung gedacht. <span class="pruefen">Stand der Austauschdefinitionen für IFC 4.3 zu prüfen</span>
 
+??? punkt "Die MVD ist die technische Konkretisierung der fachlichen Austauschanforderung."
+    Deck 130, Folie 17: Eine Model View Definition (MVD) beschreibt, welche Teilmenge des IFC-Schemas für einen konkreten Austauschfall benötigt wird. Neben dem Ausschnitt des Schemas enthält sie Implementierungs- und Prüfregeln, zum Beispiel als MVD Concepts, für eine eindeutige Interpretation. Das IDM beschreibt Prozesse und Austauschanforderungen fachlich und für Menschen lesbar (Seite 09). Die MVD ist die technische, regelbasierte Konkretisierung dieser Anforderungen als prüfbare IFC-Sicht. Beispiele:
+
+    - IFC 2x3 Coordination View 2.0: Austausch für die Koordination der Fachmodelle Architektur, Tragwerk und TGA
+    - IFC 4 Reference View: Übergabe zur Referenzierung und Koordination
+    - IFC 4 Design Transfer View: Übergabe zur weiteren Bearbeitung
+
+    Hinweis zur Folie: Die Folie schreibt „Version IFC 2.0“; gemeint ist die Version 2.0 der Coordination View. Die Folie ordnet außerdem beiden IFC-4-Ansichten die weitere Bearbeitung zu. Die Reference View ist nach buildingSMART für Referenz und Koordination ohne Weiterbearbeitung gedacht, die Design Transfer View für die Weiterbearbeitung. Die Seite folgt dieser Abgrenzung.
+
 ??? punkt "Eine vollständige Austauschvorgabe nennt Version und MVD."
     Die Angabe „IFC 4 Reference View“ ist vollständig. Die Angabe „IFC“ ist es nicht. Merkmale, Klassifikation und Prüfregeln gehören zusätzlich in die AIA. Seite 12 zeigt, wie diese Anforderungen als IDS maschinenlesbar werden.
 
 ??? punkt "IFC ist als internationale Norm veröffentlicht."
-    IFC 4.3 ist als ISO 16739-1:2024 veröffentlicht. IFC 4.3 erweitert das Schema um Infrastruktur wie Straßen, Brücken und Bahnanlagen. Für den Hochbau sind IFC 4 und IFC 4.3 weitgehend gleich aufgebaut.
+    IFC (Industry Foundation Classes) ist ein offener Standard im Bauwesen zur digitalen Beschreibung von Gebäudemodellen. buildingSMART entwickelt ihn weiter. IFC 4 ist seit dem 26.10.2016 Europäische Norm (Deck 020, Folie 28; Deck 130, Folie 14). IFC 4.3 ist als ISO 16739-1:2024 veröffentlicht. Deck 130, Folie 14, nennt für IFC 4.3 „Dez. 2023“, Deck 030, Folie 19, „seit Dez. 2024 aktueller Standard“. <span class="pruefen">Erscheinungsdatum ISO 16739-1:2024 und DIN-Fassung zu prüfen</span> IFC 4.3 erweitert das Schema um Infrastruktur wie Straßen, Brücken und Bahnanlagen. Für den Hochbau sind IFC 4 und IFC 4.3 weitgehend gleich aufgebaut.
 
 ## 2 Aufbau eines IFC-Modells {data-zeit="40" data-art="Inhalt"}
 
@@ -130,6 +140,13 @@ quellen:
 ??? punkt "Die GlobalId macht jedes Objekt über Exporte hinweg wiedererkennbar."
     Jedes IFC-Objekt hat eine eindeutige Kennung mit 22 Zeichen. BCF-Themen und Prüfberichte verweisen über diese Kennung auf Bauteile. Vergibt die Autorensoftware bei jedem Export neue Kennungen, gehen diese Verweise verloren.
 
+??? punkt "IFC ist klar strukturiert, aber nicht trivial."
+    Deck 130, Folie 16, zeigt eine Zeile aus einer IFC-Datei:
+
+        #1765616= IFCPIPEFITTINGTYPE('3SSOJyIz9AnRgHIf6Uf0He',#41,'1D',$,$,$,(#1765615),'16025959',$,.NOTDEFINED.);
+
+    Die Zeile beginnt mit einer Nummer, unter der andere Zeilen auf das Objekt verweisen. Es folgen die Klasse, hier ein Rohrformteil-Typ, und die Attribute in der Reihenfolge des Schemas: GlobalId, Verweis auf den Ersteller, Name und weitere Angaben. Ein `$` steht für ein leeres Attribut. Die Bedeutung jedes Attributs steht in der Dokumentation des Schemas. Ergänzung: Die Erläuterung der Zeile ist nicht Teil der Folie.
+
 ## 3 Export aus der Autorensoftware {data-zeit="70" data-art="Inhalt"}
 
 ??? punkt "Die Exporteinstellung entscheidet über die Qualität der IFC-Datei."
@@ -152,10 +169,30 @@ quellen:
 ??? punkt "Jeden Export prüfen Sie vor dem Versand im Viewer."
     Prüfen Sie mindestens Version, Lage, Geschossstruktur und die Klassen der wichtigsten Bauteile. Ein kostenfreier Viewer wie Solibri Anywhere oder der Dalux-Viewer genügt dafür. Seite 12 zeigt die regelbasierte Prüfung.
 
+??? punkt "Für den IFC-Austausch braucht es oft viel Erklärung."
+    Deck 130, Folie 19: Am Beispiel von Revit umfasst ein Handbuch für den IFC-Austausch über 50 Seiten Erläuterung, davon etwa 10 Seiten zur grundsätzlichen Erläuterung von IFC. Deck 020, Folie 30, verweist auf ein kostenfreies Handbuch für den IFC-Austausch als Handreichung.
+
+    Kostenfreie IFC-Viewer nach Deck 130, Folie 21, und Deck 020, Folie 31:
+
+    - Autodesk Viewer (online ohne Installation): viewer.autodesk.com
+    - BIMcollab Zoom: bimcollab.com
+    - FZK Viewer des KIT: iai.kit.edu
+    - Open IFC Viewer: openifcviewer.com
+    - Solibri Anywhere: solibri.com
+
 ## 4 COBie, GAEB und die Abgrenzung der Formate {data-zeit="85" data-art="Inhalt"}
 
 ??? punkt "COBie übergibt die Informationen, die der Betrieb benötigt."
     COBie enthält Räume, Bauteiltypen, Komponenten, Systeme, Hersteller und Wartungsangaben. COBie ist als Teilmenge von IFC definiert. Häufig wird COBie als Tabellenmappe mit festgelegten Blättern übergeben. Nur eine Mappe mit dieser Struktur ist COBie.
+
+??? punkt "GAEB ermöglicht den standardisierten Austausch von Leistungsverzeichnissen."
+    Deck 130, Folien 8 bis 10: Der Gemeinsame Ausschuss Elektronik im Bauwesen (GAEB) hat seit 1966 die Aufgabe, die Rationalisierung im Bauwesen mittels Datenverarbeitung zu fördern. Die GAEB-Datei ermöglicht den elektronischen und standardisierten Austausch von Informationen im Bauprozess. Sie nutzt die Beschreibungssprache XML (eXtensible Markup Language), um komplexe Strukturen zu übertragen. Verschiedene Austauschphasen, zum Beispiel X83 und X84, sorgen dafür, dass alle Partner auf identische Daten zugreifen.
+
+    Die Basisidee: Ein Leistungsverzeichnis enthält Positionen mit klar definierten Merkmalen, etwa Positionsnummern, Kurz- und Langtexten, Mengenansätzen und Einheitspreisen. Diese Informationen stehen in GAEB-Dateien, die jede GAEB-kompatible Software lesen kann. GAEB erleichtert so den durchgängigen Datenaustausch von der Planung über die Ausschreibung bis zur Abrechnung und Dokumentation. GAEB ist eng mit DIN-Normen verbunden, zum Beispiel mit DIN 276 für Kostengruppen. Die Vorteile sind:
+
+    - Zeitersparnis und weniger Fehler, weil Daten nicht mehrfach erfasst werden
+    - Vergleichbarkeit von Angeboten auf einheitlicher Grundlage
+    - Transparenz und effiziente Kommunikation im Projekt
 
 ??? punkt "GAEB ist der Standard für Leistungsverzeichnisse."
     GAEB regelt den Austausch zwischen AVA-Programmen von der Ausschreibung bis zur Abrechnung. Jede Phase hat eine eigene Kennung, zum Beispiel X81 für das Leistungsverzeichnis und X84 für das Angebot. <span class="pruefen">aktuelle Version GAEB DA XML zu prüfen</span> GAEB enthält keine Bauteilgeometrie. NOVA AVA übernimmt Mengen aus dem IFC-Modell und gibt das Leistungsverzeichnis als GAEB-Datei aus.
@@ -170,6 +207,9 @@ quellen:
     | COBie | Räume, Typen, Komponenten, Wartung | Übergabe an den Betrieb | als Tabelle |
     | GAEB | Leistungspositionen, Mengen, Preise | Ausschreibung, Vergabe, Abrechnung | in der AVA |
     | PDF | Pläne und Dokumente | verbindliche Dokumentation | nein |
+
+??? punkt "Ob IFC durch neue Formate wie USD abgelöst wird, ist offen."
+    Deck 130, Folie 22, stellt unter der Frage „Zukunft?“ zwei Beiträge gegenüber. Ein Fachartikel aus dem Jahr 2024 vertritt die These, IFC gehöre der Vergangenheit an und große CAD-Anbieter seien bereit, IFC zugunsten von USD aufzugeben. Ein Papier des Ingenieurbüros Arup fragt dagegen, ob USD und IFC Verwandte sind, die sich ergänzen. Ergänzung: USD steht für Universal Scene Description. Das Format stammt aus der Film- und Animationsbranche und beschreibt vor allem Geometrie, Materialien und Szenen. Bauteilbedeutung, Merkmale und Beziehungen, wie IFC sie definiert, deckt USD nicht in gleicher Weise ab. <span class="pruefen">Stand der Entwicklung zu prüfen</span>
 
 ## Übung 11: Ein IFC-Modell untersuchen {.uebung data-zeit="110" data-art="Übung" data-dauer="ca. 60 min, Einzelarbeit"}
 

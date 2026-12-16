@@ -4,7 +4,7 @@ teil: C
 teil_titel: openBIM
 seite: 12
 ue: 4
-foundation: {termin: 3, praesenz: 60, selbststudium: 65, hinweis: "Übung 12 in Solibri auf ca. 45 min gekürzt, bSDD und Domains im Selbststudium"}
+foundation: {termin: 3, praesenz: 60, selbststudium: 95, hinweis: "Übung 12 in Solibri auf ca. 45 min gekürzt, bSDD und Domains im Selbststudium"}
 einleitung: >-
   Ein Modell ist erst brauchbar, wenn es die vereinbarten Informationen enthält und mit den Fachmodellen abgestimmt ist.
   Diese Einheit zeigt, wie Sie Anforderungen maschinenlesbar beschreiben und ein Modell dagegen prüfen.
@@ -66,6 +66,7 @@ begriffe:
   - {begriff: Classification Domain, text: "Bedeutungsraum einer Klassifikation, zum Beispiel DIN 276, DIN 277 oder Uniclass."}
   - {begriff: Prüfbericht, text: "Ergebnis einer Modellprüfung mit allen Befunden, ihrem Bauteilbezug und ihrer Bewertung."}
 quellen:
+  - {text: "BIM 1, Vorlesung 08 Modellkoordination und strukturierte Prüfprozesse (Folien 4 bis 23), Vorlesung 09 Solibri (Folien 5 und 6), Deck 020 (Folie 33)"}
   - {text: "buildingSMART International: Information Delivery Specification (IDS) 1.0", url: "https://technical.buildingsmart.org/projects/information-delivery-specification-ids/", pruefen: "Adresse und Datum der Verabschiedung zu prüfen"}
   - {text: "buildingSMART: IDS-Repository mit Dokumentation und Beispielen", url: "https://github.com/buildingSMART/IDS"}
   - {text: "buildingSMART: BCF-XML", url: "https://github.com/buildingSMART/BCF-XML", pruefen: "aktuelle Version zu prüfen"}
@@ -233,7 +234,188 @@ quellen:
 ??? punkt "In den Übungen nutzen Sie den bSDD zum Nachschlagen."
     Sie suchen auf der Website des bSDD nach einem Merkmal wie ThermalTransmittance. Sie lesen Definition, Einheit und Datentyp ab. Diese Angaben übernehmen Sie in Ihre Anforderung.
 
-## 3 BCF: Befunde übergeben {data-zeit="70" data-art="Inhalt"}
+## 3 Modellkoordination und Prüfprozess {data-zeit="55" data-art="Inhalt"}
+
+??? punkt "Modellkoordination ist ein Prozess. Die Software ist dabei nur Werkzeug."
+    BIM 1, Vorlesung 08, Folie 4, nennt sechs Fragen, die jede Modellkoordination beantworten muss:
+
+    - Was wird koordiniert?
+    - Wer prüft?
+    - Nach welchen Kriterien wird geprüft?
+    - Wie werden Abweichungen dokumentiert?
+    - Wie erfolgt die Nacharbeit?
+    - Wann gilt ein Punkt als erledigt und freigegeben?
+
+    Modellkoordination ist kein isolierter technischer Vorgang. Sie ist Bestandteil des BIM-Prozesses, der mit Rollen, Aktivitäten, Übergaben, Entscheidungen, Ergebnissen und Prüfkriterien beschrieben wird (Folie 5, Seite 05). Die maßgeblichen Grundlagen sind ISO 19650-1 und -2 (Informationsmanagement als Prozess, Rollen, CDE), VDI 2552 als deutschsprachige Konkretisierung, DIN SPEC 91391-1 und -2 (Anforderungen an CDE und offenen Datenaustausch) sowie die Standards von buildingSMART: IFC für das Modell, BCF für Konflikte und IDS für Anforderungen (Folie 6).
+
+??? punkt "Modellkoordination ist die strukturierte Abstimmung von Fachmodellen und ihren Informationen."
+    BIM 1, Vorlesung 08, Folie 7:
+
+    | Modellkoordination dient dazu, | Modellkoordination ist nicht |
+    | --- | --- |
+    | Widersprüche zwischen Fachplanungen zu erkennen | nur Kollisionsprüfung |
+    | Informationslücken sichtbar zu machen | nur das Zusammenführen von IFC-Dateien |
+    | Planungsstände vergleichbar zu machen | nur eine Softwarefunktion |
+    | Verantwortlichkeiten zuzuweisen | nur die Aufgabe einer BIM-Koordinatorin oder eines BIM-Koordinators |
+    | Entscheidungen vorzubereiten | automatisch eine fachliche Prüfung der Planung |
+    | die Verwendbarkeit von Informationen sicherzustellen | |
+
+    Ausgangspunkt jeder Prüfung ist ein Data Drop (Folie 8, Seite 07). Er hat einen festen Zeitpunkt (Projektmeilenstein), einen definierten Informationsumfang (LOIN), ein vereinbartes Datenformat (zum Beispiel IFC), einen festgelegten Status und Reifegrad und eine klare Verantwortlichkeit für die Lieferung.
+
+??? punkt "Sieben Prüfebenen beantworten je eine eigene Leitfrage."
+    BIM 1, Vorlesung 08, Folie 9:
+
+    | Prüfebene | Leitfrage | Beispiel |
+    | --- | --- | --- |
+    | Technische Prüfung | Ist die Information technisch nutzbar? | Die Datei lässt sich öffnen. |
+    | Strukturprüfung | Ist das Modell nachvollziehbar aufgebaut? | Geschosse und Teilmodelle sind korrekt zugeordnet. |
+    | Geometrische Prüfung | Gibt es räumliche Konflikte? | Eine Leitung kollidiert mit einem Unterzug. |
+    | Informationsprüfung | Sind erforderliche Merkmale vorhanden? | Der Feuerwiderstand einer Tür fehlt. |
+    | Klassifikationsprüfung | Sind Objekte richtig eingeordnet? | Das Bauteil besitzt die richtige Kostengruppe. |
+    | Plausibilitätsprüfung | Ist die Information fachlich schlüssig? | Eine Tür öffnet in eine unzulässige Richtung. |
+    | Prozessprüfung | Wurde richtig geliefert? | richtige Version, richtiger Status, richtiger Termin |
+
+    Ein Prüfergebnis ist nur dann sinnvoll, wenn vorher festgelegt wurde, was geprüft werden soll. BIM 1, Vorlesung 09, Folie 5, vergleicht die regelbasierte Prüfung mit der Rechtschreibprüfung in einem Textprogramm: Die Software prüft Information und Geometrie gegen festgelegte Regeln.
+
+??? punkt "Die Fachkoordination prüft innerhalb eines Fachmodells, die Gesamtkoordination zwischen den Fachmodellen."
+    BIM 1, Vorlesung 08, Folie 10:
+
+    | Fachkoordination: Prüfung innerhalb eines Fachmodells | Gesamtkoordination: Prüfung zwischen mehreren Fachmodellen |
+    | --- | --- |
+    | Sind die Objekte richtig modelliert? | Architektur gegen Tragwerk |
+    | Sind die Attribute vollständig? | Tragwerk gegen TGA |
+    | Ist die Modellstruktur korrekt? | TGA gegen Ausbau |
+    | Ist das Modell intern plausibel? | Bauwerk gegen Bauablauf und Baulogistik |
+
+    Qualität entsteht nicht erst bei der Gesamtkoordination. Folie 11 empfiehlt diesen Ablauf:
+
+    1. Die BIM-Autorin oder der BIM-Autor prüft die eigene Arbeit.
+    2. Die Fachkoordination prüft das Fachmodell.
+    3. Das Fachmodell wird zur Gesamtkoordination bereitgestellt.
+    4. Die Gesamtkoordination prüft die Schnittstellen.
+    5. Abweichungen gehen an die zuständigen Fachdisziplinen zurück.
+    6. Nacharbeit und erneute Prüfung erfolgen, begleitet von Planerbesprechungen und Workshops.
+
+??? punkt "Vor der Koordination müssen neun Mindestbedingungen erfüllt sein."
+    BIM 1, Vorlesung 08, Folie 12:
+
+    - einheitliches Koordinatensystem
+    - abgestimmte Lage und Höhe
+    - nachvollziehbare Geschossstruktur
+    - klar definierte Fach- und Teilmodelle
+    - richtige Modellversion
+    - vereinbarter Lieferstatus
+    - geeigneter Detaillierungs- und Informationsgrad
+    - bekannte Modellierungsregeln
+    - geklärte Rollen und Verantwortlichkeiten
+
+    Ein schlecht vorbereitetes Modell erzeugt viele Prüftreffer, aber wenig belastbare Erkenntnisse. Das Praxisproblem zur falschen Lage behandelt Seite 08.
+
+??? punkt "Die Kollisionsprüfung unterscheidet drei Arten von Konflikten."
+    BIM 1, Vorlesung 08, Folie 13:
+
+    - Hard Clash: Bauteile durchdringen sich.
+    - Soft Clash oder Clearance Clash: Mindestabstände, Wartungs- und Montageräume sind verletzt.
+    - Workflow Clash oder 4D Clash: Im Bauablauf entstehen zeitliche Konflikte.
+
+    Toleranzen müssen definiert werden, sonst entsteht eine Flut falscher Treffer (False Positives). Für jeden Konflikt werden Priorität und Zuständigkeit festgelegt. Nicht jede Überschneidung ist ein Mangel. Erst Toleranzen und Regeln machen die Kollisionsprüfung aussagekräftig.
+
+    Der interdisziplinäre Standardfall ist die Schlitz- und Durchbruchsplanung (Folie 14). Die TGA meldet einen Bedarf als Durchbruchsobjekt (Provision for Void). Tragwerksplanung und Architektur prüfen und genehmigen ihn. Das genehmigte Durchbruchsobjekt wird Teil des koordinierten Modells. Koordination ist hier ein geregelter Informationsaustausch mit klaren Zuständigkeiten.
+
+??? punkt "Die Informationsprüfung kontrolliert Elemente, Merkmale und Struktur."
+    BIM 1, Vorlesung 08, Folie 15, nennt die Inhalte der alphanumerischen Prüfung:
+
+    - geforderte Modellelemente, Property Sets, Merkmale, Datentypen, Einheiten und Wertebereiche
+    - Namenskonvention der IFC-Datei und Projektstruktur (Projekt, Liegenschaft, Gebäude, Geschoss)
+    - IFC-Konformität der Elemente und Merkmale
+
+    Eine Beispielregel lautet: Türöffnungsbreite mindestens 800 mm. Das Ergebnis ist „bestanden“, „nicht bestanden“ oder „nicht geprüft“.
+
+??? punkt "Eine Prüfregel besteht aus acht Bestandteilen."
+    BIM 1, Vorlesung 08, Folie 16:
+
+    | Bestandteil | Leitfrage |
+    | --- | --- |
+    | Zweck | Warum wird geprüft? |
+    | Objektgruppe | Welche Objekte betrifft die Prüfung? |
+    | Anforderung | Was muss erfüllt sein? |
+    | Methode | Wie wird geprüft? |
+    | Toleranz | Welche Abweichung ist zulässig? |
+    | Ergebnis | Wann ist die Prüfung bestanden? |
+    | Mangel | Wann liegt eine Abweichung vor? |
+    | Verantwortlichkeit | Wer muss reagieren? |
+
+    Prüfregeln entstehen nicht in der Software. Sie werden aus Anforderungen und Anwendungsfällen abgeleitet. Folie 17 zeigt das Beispiel Brandschutztür. Die Anforderung lautet: Alle Brandschutztüren müssen einen Feuerwiderstandswert besitzen.
+
+    | Bestandteil | Festlegung |
+    | --- | --- |
+    | Objektgruppe | Türen mit Brandschutzanforderung |
+    | Merkmal | Feuerwiderstand |
+    | Bedingung | Wert vorhanden und aus zugelassener Werteliste |
+    | bestanden | Wert ist vollständig und eindeutig |
+    | Mangel | Wert fehlt, ist Freitext oder widersprüchlich |
+    | verantwortlich | Fachplanung Architektur |
+
+??? punkt "Software findet Treffer. Menschen bewerten deren Bedeutung."
+    BIM 1, Vorlesung 08, Folie 18. Ein Prüftreffer kann sechs Bedeutungen haben:
+
+    - echter Mangel
+    - zulässige Abweichung
+    - bewusst geplante Situation
+    - unklare Situation
+    - falscher Prüftreffer (False Positive)
+    - noch nicht prüfbarer Planungsstand
+
+    Prüfergebnisse müssen deshalb fachlich bewertet werden, bevor sie als Mangel weitergegeben werden.
+
+??? punkt "Eine Abweichung wird mit zehn Angaben dokumentiert."
+    BIM 1, Vorlesung 08, Folie 19:
+
+    | Bestandteil | Inhalt |
+    | --- | --- |
+    | Titel | kurze, eindeutige Bezeichnung |
+    | Beschreibung | Was wurde festgestellt? |
+    | Ort | Geschoss, Raum, Achse oder Bauteil |
+    | Modellbezug | betroffenes Objekt oder betroffene Modelle |
+    | Kategorie | Kollision, Information, Struktur, Plausibilität |
+    | Priorität | niedrig, mittel, hoch oder kritisch |
+    | Verantwortlicher | zuständige Rolle oder Disziplin |
+    | Frist | Bearbeitung bis zu welchem Termin? |
+    | Erledigungskriterium | Wann gilt der Punkt als geschlossen? |
+    | Nachweis | Ansicht, Bildschirmfoto, Kommentar oder geändertes Modell |
+
+??? punkt "Vom Prüftreffer bis zur Freigabe führen neun Schritte."
+    BIM 1, Vorlesung 08, Folie 20:
+
+    1. Prüfung durchführen
+    2. Treffer bewerten
+    3. Abweichung dokumentieren
+    4. Verantwortlichen zuweisen
+    5. Nacharbeit durchführen
+    6. Geänderte Information erneut liefern
+    7. Nachprüfung durchführen
+    8. Issue schließen oder zurückgeben
+    9. Koordinierten Stand freigeben
+
+    Beteiligt sind BIM-Autorinnen und -Autoren, Fachkoordination, Gesamtkoordination, BIM-Management und gegebenenfalls Auftraggeber oder Prüfer.
+
+??? punkt "Die Koordinationsbesprechung arbeitet mit vorgeprüften Issues."
+    BIM 1, Vorlesung 08, Folie 22. Zur Vorbereitung gehören der aktuelle Koordinationsstand und vorgeprüfte Issues. In der Besprechung werden die Konflikte gesichtet und priorisiert, Verantwortliche und Fristen werden festgelegt. Die Nachverfolgung läuft über Status und KPI, zum Beispiel offene und geschlossene Issues und die Durchlaufzeit. Die Folie nennt die Besprechung auch ICE-Session. Ergänzung: ICE steht für Integrated Concurrent Engineering. Praxistipp der Folie: Halten Sie in regelmäßigen Abständen Workshops ab.
+
+??? punkt "Das Werkzeug hängt vom Prüfzweck ab."
+    BIM 1, Vorlesung 08, Folie 23:
+
+    | Werkzeuggruppe | Beispiele | Schwerpunkt |
+    | --- | --- | --- |
+    | Modellprüfsoftware | Solibri, Navisworks | regelbasierte Prüfung, Kollisionen |
+    | CDE oder Kollaborationsplattform | Dalux, Autodesk Construction Cloud | Aufgaben, Modelle, Freigaben, Dokumentation |
+    | Issue-Management | BIMcollab, BCF-fähige Plattformen | Rücklauf und Nachverfolgung |
+    | Modellviewer | BIMvision, BIMcollab Zoom, usBIM.viewer | Sichtprüfung und Modellanalyse |
+    | Autorensoftware | Revit, Archicad, Allplan | Fachmodellprüfung und Nacharbeit |
+
+    Kein Programm ersetzt die vorherige Definition des Prüfprozesses. Solibri deckt nach BIM 1, Vorlesung 09, Folie 6, vier Kernbereiche ab: Qualitätssicherung durch regelbasierte Modellprüfung auf Fehler, Normen und Anforderungen, intern und in der Koordination; Koordination durch Zusammenführen von Fachmodellen und Kollisionserkennung; Kommunikation durch Issues als BCF; Auswertung von Mengen, Eigenschaften und Informationen aus dem Modell.
+
+## 4 BCF: Befunde übergeben {data-zeit="70" data-art="Inhalt"}
 
 ??? punkt "BCF überträgt Abstimmungsthemen zwischen Programmen verschiedener Hersteller."
     BCF steht für BIM Collaboration Format. Ein BCF-Thema enthält kein Modell. Es verweist über die GlobalId auf die betroffenen Bauteile. Der Empfänger öffnet das Thema in seiner eigenen Software und springt zur gespeicherten Ansicht.
@@ -248,6 +430,11 @@ quellen:
     | Zuständig | verantwortliche Rolle | Objektplanung |
     | Kommentare | Verlauf der Abstimmung | „Klasse T30 ergänzt, bitte prüfen“ |
     | Ansicht | Kamera, Bauteilauswahl, Bildschirmfoto | Blick auf Tür T-1.04 |
+
+??? punkt "Ein BCF-Issue besteht aus Markup, Viewpoint und Snapshot."
+    BIM 1, Vorlesung 08, Folie 21: BCF ist ein softwareneutraler Austausch von Konflikten und Aufgaben, getrennt vom Modell. Je Issue gibt es ein Markup (Beschreibung, Status, Zuständiger, Termin), einen Viewpoint (Kamera) und einen Snapshot. Es gibt zwei Wege: den Austausch von BCF-Dateien (Roundtrip) und das server- oder CDE-basierte Issue-Tracking. Aus E-Mail, PDF und Messenger werden so nachvollziehbare, verortete Vorgänge. Das Modell ersetzt die Kommunikation nicht. BCF strukturiert sie und macht sie nachvollziehbar.
+
+    Deck 020, Folie 33: BCF ist ein offenes Format zum Austausch von Nachrichten, Änderungshinweisen, Issues und Aufgaben. Es enthält grundsätzlich immer Name, Beschreibung, GUID (Globally Unique Identifier) und Initiator. Optional enthält es Verortung (Geschoss, Raum), Datum, Verantwortlichen und Status.
 
 ??? punkt "BCF wird als Datei oder über eine Schnittstelle ausgetauscht."
     Die Datei hat die Endung .bcfzip und wird über die CDE weitergegeben. Die Schnittstelle BCF API verbindet Programme direkt, sodass Themen ohne Dateiversand in allen angebundenen Programmen erscheinen. Solibri und Dalux unterstützen BCF. Revit benötigt dafür eine Erweiterung. <span class="pruefen">BCF-Unterstützung der eingesetzten Revit-Version zu prüfen</span>
