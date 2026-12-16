@@ -31,7 +31,9 @@
       {% else %}<span class="leer" title="Noch keine Seite"><span class="kennung">{{ teil.kennung|e }}</span>{{ teil.titel|e }}</span>{% endif %}
     {% endfor %}
     {% set projekt_url = 'projekt/foundation.html' if fest == 'kurz' else 'projekt/index.html' %}
-    <a class="projekt-link{% if page and page.file.src_uri.startswith('projekt/') %} aktiv{% endif %}" href="{{ projekt_url|url }}"{% if page and page.file.src_uri.startswith('projekt/') %} aria-current="true"{% endif %}><span class="kennung">P</span>Projektaufgabe</a>
+    {% set ist_projekt = page and page.file.src_uri.startswith('projekt/') %}
+    <a class="zusatz{% if ist_projekt %} aktiv{% endif %}" href="{{ projekt_url|url }}"{% if ist_projekt %} aria-current="true"{% endif %}><span class="kennung">P</span>Projektaufgabe</a>
+    <a class="zusatz{% if ist_person %} aktiv{% endif %}" href="{{ 'zur-person.html'|url }}"{% if ist_person %} aria-current="true"{% endif %}>Zur Person</a>
     </nav>
   </div>
 </header>
