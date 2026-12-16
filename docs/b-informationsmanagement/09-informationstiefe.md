@@ -4,7 +4,7 @@ teil: B
 teil_titel: "Ziele, Anwendungsfälle und Informationsmanagement"
 seite: 9
 ue: 4
-foundation: {termin: 2, praesenz: 60, selbststudium: 60, hinweis: "Übung 09 auf ca. 45 min gekürzt, Herleitung der Reifegrade im Selbststudium"}
+foundation: {termin: 2, praesenz: 60, selbststudium: 75, hinweis: "Übung 09 auf ca. 45 min gekürzt, Herleitung der Reifegrade im Selbststudium"}
 einleitung: >-
   Ein Bauteil braucht im Vorentwurf andere Informationen als in der Ausführungsplanung.
   Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Anwendungsziel, Meilenstein und Akteur festlegen.
@@ -82,6 +82,7 @@ quellen:
   - {text: "Bauen digital Schweiz / buildingSMART Switzerland: Level of Information Need – Hochbau – Anwendung, Januar 2024 (Kapitel 5 bis 7, Elementkatalog Innenwand Ortbeton, Tabelle Architektur S. 43), Lizenz CC BY-NC-SA 4.0"}
   - {text: "BIMForum: Level of Development (LOD) Specification", url: "https://bimforum.org/resource/lod-level-of-development-lod-specification/", pruefen: "aktuelle Ausgabe zu prüfen"}
   - {text: "Deck 050 Detaillierungsgrade (Version 01.2, 24.01.2025)"}
+  - {text: "BIM 2, Vorlesung 04 (Folien 12, 15, 16, 18, 23: Austauschanforderung, Skalen und ISO 7817, Verifizierung und Validierung)"}
   - {text: "Plannerly, Modul Scope", url: "https://plannerly.com/", pruefen: "Menübezeichnungen und kostenfreier Funktionsumfang zu prüfen"}
 ---
 
@@ -144,6 +145,30 @@ quellen:
     | Geometrie | 3D, Lage absolut, Öffnungsmaß festgelegt, Darstellung vereinfacht |
     | Alphanumerik | Identifikation über Raumnummer und Türnummer, Merkmale FireRating (z. B. T30), SelfClosing und IsExternal aus Pset_DoorCommon |
     | Dokumentation | keine zu diesem Meilenstein |
+
+??? punkt "Verifizierung fragt: Ist es da? Validierung fragt: Ist es brauchbar?"
+    DIN EN ISO 7817-1, Abschnitt 7, macht die Informationsbedarfstiefe zum Maßstab der Prüfung. BIM 2, Vorlesung 04, Folie 23, stellt beide Prüfungen gegenüber:
+
+    | Prüfung | Definition (Abschnitt) | Inhalt | Beispiel der Norm |
+    | --- | --- | --- | --- |
+    | Verifizierung | „Bestätigung durch Bereitstellung eines objektiven Nachweises, dass festgelegte Anforderungen erfüllt worden sind“ (3.6) | Vorhandensein von Objekten, alphanumerischen und geometrischen Informationen und Dokumentation | Ist die Feuerwiderstandsfähigkeit für jede Brandschutztür vorhanden? |
+    | Validierung | Nachweis, dass die Anforderungen für einen spezifischen beabsichtigten Gebrauch erfüllt worden sind (3.7) | Verwendbarkeit der gelieferten Information für das Anwendungsziel | Ist der Wert der Feuerwiderstandsfähigkeit ein zeitbasierter Wert nach den nationalen Regeln? |
+
+    Übertragen auf ein Modell: Die Verifizierung prüft, ob das Merkmal `Pset_DoorCommon.FireRating` bei jeder Tür mit Brandschutzanforderung vorhanden ist. Die Validierung prüft, ob der Wert der vereinbarten Notation folgt, zum Beispiel EI2 30-C5 nach DIN EN 13501-2, und nicht „T30“ oder „ja“. Die Norm verlangt eine eindeutige, widerspruchsfreie Festlegung, die manuelle und maschinenlesbare Prüfung ermöglicht. Daraus folgt die Prüfung mit IDS (Seite 12). <span class="pruefen">Wortlaut 3.7 am Normtext zu prüfen</span>
+
+??? punkt "Die Normenreihe ISO 7817 hat drei Teile."
+    BIM 2, Vorlesung 04, Folie 18:
+
+    | Teil | Titel | Stand laut Folie | Inhalt |
+    | --- | --- | --- | --- |
+    | ISO 7817-1 | Konzepte und Grundsätze | DIN EN ISO 7817-1:2024-11 | Bedingungen, drei Informationsarten, Verifizierung und Validierung |
+    | ISO/TS 7817-2 | Leitfaden für die Anwendung | Technische Spezifikation, 2026 | Anwendungshinweise, zum Beispiel die Werte 0D, 1D, 2D, 3D und NotRequired für die Dimensionalität |
+    | ISO 7817-3 | Datenmodell und Schema | Entwurf E DIN EN ISO 7817-3:2026-03 | UML-Datenmodell und XML-Schema (XSD) für die maschinenlesbare Festlegung |
+
+    Das Schema nach Teil 3 beschreibt die Anforderung formatneutral, also für IFC, CityGML oder andere Formate. Die IDS prüft dagegen ein IFC-Modell gegen Anforderungen. Sie ist eine mögliche Umsetzung einer LOIN-Festlegung. <span class="pruefen">Stand der Veröffentlichung von Teil 2 und 3 vor Verwendung prüfen</span>
+
+??? punkt "Eine Austauschanforderung beschreibt den Inhalt einer Übergabe."
+    BIM 2, Vorlesung 04, Folie 12: Die Austauschanforderung ist Teil des IDM (Information Delivery Manual) nach DIN EN ISO 29481-1. Sie ist für Menschen lesbar und Grundlage für LOIN und IDS. In der Prozesskarte (Seite 05) ist jede Übergabe ein Datenobjekt an einer Bahngrenze. Die Austauschanforderung beschreibt, was dieses Datenobjekt enthält. Sie beantwortet die Fragen: Wer liefert an wen? Zu welchem Zweck? Zu welchem Meilenstein? Welche Objekte mit welchen Informationen? In welchem Format? Wie wird geprüft? Sie ist fachsprachlich formuliert, zum Beispiel „Brandschutztür mit Feuerwiderstand“, und noch ohne IFC-Begriffe. Die Abbildung auf IFC ist der nächste Schritt (Seite 11).
 
 ## 2 Reifegrade: LOG, LOI und LOD in der Praxis {data-zeit="35" data-art="Inhalt"}
 
@@ -258,6 +283,18 @@ quellen:
 
 ??? punkt "Eine Stufenzahl beschreibt eine Detaillierungsstufe, aber keinen Informationsbedarf."
     Die Angabe „LOD 300“ sagt nicht, welche Merkmale eine Tür tragen muss. Zwei Büros lesen dieselbe Stufe deshalb unterschiedlich. Viele deutsche AIA verwenden trotzdem LOD-Stufen. Ergänzen Sie diese Stufen immer um eine LOIN-Angabe mit Merkmalliste je Anwendungsfall.
+
+??? punkt "Die Skalen sind in der europäischen Normung Geschichte, die Fragen dahinter nicht."
+    BIM 2, Vorlesung 04, Folie 16, ordnet die bekannten Skalen der DIN EN ISO 7817-1 zu:
+
+    | Begriff | Herkunft | Was die Zahl ausdrückt | Stand heute | Entsprechung in DIN EN ISO 7817-1 |
+    | --- | --- | --- | --- | --- |
+    | LOD 100–500 (Level of Development) | USA, AIA G202 und BIMForum LOD Specification; Ursprung in der Mengenermittlung aus 3D-Modellen | eine Zahl für Detaillierung und Verlässlichkeit zusammen; LOD 500 wird oft als „as built“ missverstanden | in den USA weiter gepflegt, in der europäischen Normung nicht übernommen, in Verträgen noch verbreitet | keine direkte; aufgeteilt in Detaillierung (6.2.2) und Metadaten Status und Zuverlässigkeit (6.1) |
+    | LOD / LOI (Level of Detail / Information) | Vereinigtes Königreich, PAS 1192-2:2013 „level of model definition“ | geometrische Detailtiefe und Informationsumfang getrennt | PAS 1192-2 durch ISO 19650 ersetzt | geometrische Informationen (6.2) und Informationsgehalt (6.3.3) |
+    | LoG / LoI (Level of Geometry / Information) | Deutschland, unter anderem BIM4INFRA2020 und Masterplan BIM Bundesfernstraßen | Geometrie und Information getrennt, je Leistungsphase in Tabellen | in vielen deutschen AIA und Musterdokumenten weiter in Gebrauch | geometrische und alphanumerische Informationen, ohne die Bedingungen und ohne Dokumentation |
+    | LOA 10–50 (Level of Accuracy) | USA, USIBD Level of Accuracy Specification (Bestandserfassung) | Mess- und Darstellungsgenauigkeit, zum Beispiel LOA 30 etwa 15 mm | für Aufmaß und Punktwolken weiter gebräuchlich (Seite 14) | Lage (6.2.4) mit Toleranz und Genauigkeit als Metadaten (6.1); keine Skala |
+
+    Steht in AIA oder Vertrag „LOD 300“ oder „LoG 3 / LoI 3“, ist die Zuordnung zur Informationsbedarfstiefe zu vereinbaren: Anwendungsziel, Meilenstein, Objekt und drei Informationsarten. Sonst bleibt die Anforderung nicht prüfbar. „LOD 300“ in AIA ist nicht prüfbar. „Zum Meilenstein DD1: Tür als Volumen in der Wandöffnung, mit Türnummer, Brandschutzanforderung und Feuerwiderstand“ ist prüfbar (Folie 15).
 
 ## 3 Modellierungsrichtlinie und Unsicherheit {data-zeit="80" data-art="Inhalt"}
 
