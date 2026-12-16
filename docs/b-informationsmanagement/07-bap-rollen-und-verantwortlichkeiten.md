@@ -141,6 +141,17 @@ quellen:
 
     Quelle: Muster-AIA, Kapitel 5.2. Die Rollenbezeichnungen weichen in anderen Leitfäden ab.
 
+??? punkt "Mit BIM-Management und BIM-Koordination ist ein neues Berufsbild entstanden."
+    Das Berufsbild bietet Architektinnen, Architekten und Bauingenieuren neue Chancen. Zu den Aufgaben gehören (Deck 020, Folie 6):
+
+    - Definition von Informationsanforderungen (AIA, BAP)
+    - Kontrolle des Modellaufbaus und der Modellkoordination
+    - Koordination im Team für das Gebäudemodell, zum Beispiel Freischaltungen und Struktur
+    - Datenmanagement
+    - Leistungscontrolling
+
+    In jedem Projekt stellt sich die Frage, wer diese Aufgaben im Projektteam wahrnimmt. Dafür ist fundiertes, interdisziplinäres Wissen in der Planung nötig.
+
 ??? punkt "Ohne klar definierte Rollen entstehen Lücken und Doppelarbeit."
     Prüfen zwei Rollen dasselbe Modell, entsteht Doppelarbeit. Prüft keine Rolle, gelangt ein fehlerhaftes Modell in den Umlauf. Die Rollen müssen außerdem mit den Leistungsbildern der Planerverträge übereinstimmen. Eine Rolle, die vertraglich niemand übernommen hat, bleibt unbesetzt.
 

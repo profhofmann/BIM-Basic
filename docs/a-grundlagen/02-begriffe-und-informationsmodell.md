@@ -98,6 +98,8 @@ Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeb
 ??? punkt "ISO 19650-1 beschreibt ein Informationsmodell als Satz strukturierter und unstrukturierter Informationscontainer."
     Ein Informationsmodell besteht aus Dateien, Datensätzen und Dokumenten. Die Geometrie eines Bauwerks ist darin eine Information unter vielen.
 
+    Ein Koordinationsmodell ist ein Modell für die virtuelle Koordination verschiedener Disziplinen und Gewerke in den Phasen der Planung und des Bauens. Es führt multidisziplinäre Konstruktions- und Planungsdaten in einem zentralen Koordinations- oder Gesamtmodell zusammen. Zuständig ist die BIM-Gesamtkoordination (Deck 020, Folie 20, in Anlehnung an Dirk Hennings). Nicht jeder Beteiligte arbeitet im selben Modell (Deck 020, Folie 24).
+
     ![Das Koordinationsmodell setzt sich aus Fachmodellen zusammen. Ein Fachmodell kann aus mehreren Teilmodellen bestehen.](bilder/02-fachmodell-teilmodell.png)
 
     <span class="pruefen">Wortlaut der deutschen Fassung zu prüfen</span>

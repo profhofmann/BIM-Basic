@@ -112,6 +112,11 @@ quellen:
 
     Die waagrechte Achse unterscheidet Closed BIM und Open BIM. Die senkrechte Achse unterscheidet Little BIM und Big BIM. Ein Projekt kann in der Entwurfsphase Little BIM sein und in der Ausführung Big BIM werden.
 
+??? punkt "Proprietäre Formate gehören einem Hersteller, offene Formate sind allgemein zugänglich."
+    Proprietär bedeutet „eigen“. Ein proprietäres Format hat der Hersteller nur für die eigene Software entworfen. Die Spezifikation ist nicht veröffentlicht oder lizenzpflichtig. Ein Beispiel ist das Revit-Format RVT. Ein offenes Format ist allgemein zugänglich, dokumentiert und veröffentlicht. Es ist damit nachprüfbar, für unterschiedliche Software nutzbar und lizenzfrei verfügbar. Ein Beispiel ist IFC (Deck 020, Folie 25).
+
+    Closed BIM bezeichnet den modellbasierten Austausch mit proprietären, nativen Formaten zwischen Disziplinen, die alle dieselbe Software nutzen. Open BIM bezeichnet den modellbasierten Austausch mit offenen Formaten zwischen Disziplinen, die jeweils andere Software nutzen (Deck 020, Folie 26, nach BIM Standard der ffb GmbH).
+
 ??? punkt "Closed BIM bindet das Projekt an einen Hersteller."
     Innerhalb eines Büros mit einheitlicher Software verliert der Austausch über das native Format keine Informationen. Sobald ein Beteiligter andere Software nutzt, entsteht ein Bruch. Öffentliche Auftraggeber fordern deshalb in der Regel offene Formate. <span class="pruefen">vergaberechtliche Grundlage der Produktneutralität zu prüfen</span>
 
