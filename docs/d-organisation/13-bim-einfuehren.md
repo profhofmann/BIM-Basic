@@ -4,7 +4,7 @@ teil: D
 teil_titel: Organisation
 seite: 13
 ue: 3
-foundation: {termin: 3, praesenz: 40, selbststudium: 40, hinweis: "Fünf BIM-Faktoren, öffentliche Auftraggeber und Perspektiven in Präsenz. Übung 13 freiwillig"}
+foundation: {termin: 3, praesenz: 40, selbststudium: 80, hinweis: "Fünf BIM-Faktoren, öffentliche Auftraggeber und Perspektiven in Präsenz. Übung 13 freiwillig"}
 einleitung: >-
   Software lässt sich an einem Tag installieren, eine neue Arbeitsweise braucht im Büro Monate.
   Diese Einheit zeigt, was ein Planungsbüro für die Einführung von BIM organisieren muss und was öffentliche Auftraggeber verlangen.
@@ -114,6 +114,8 @@ begriffe:
   - begriff: "Masterplan BIM"
     text: "Strategie des Bundes zur Einführung von BIM bei Bundesbauten und Bundesfernstraßen."
 quellen:
+  - {text: "Deck 120 Innovationen und KI (Folien 6 bis 59), Deck 899 Innovationen (Folien 5 bis 27); Bildfolien ohne Text nicht ausgewertet"}
+  - {text: "Deck 100a Erfolgreiche BIM-Einführung (Folien 4 bis 14), Deck 100b BIM-Ziele der Ministerien (Folien 2 bis 16)"}
   - text: "VDI/BS-MT 2552 Blatt 8.1:2019-01, Abschnitte 5.6 BIM-Implementierung im Unternehmen entlang der fünf BIM-Faktoren und 5.12 Perspektiven"
   - text: "Bayerisches Staatsministerium für Wohnen, Bau und Verkehr: Zwischenbilanz zum Digitalen Bauantrag, Pressemitteilung vom 16.02.2026"
     url: "https://stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/20/index.php"
@@ -160,6 +162,31 @@ quellen:
 
 ??? punkt "Die Leistung verschiebt sich in frühere Leistungsphasen."
     Im Modell werden Entscheidungen früher sichtbar als in 2D-Plänen. Die Entwurfsplanung wird dadurch aufwendiger, die Ausführungsplanung oft weniger aufwendig. Die HOAI nennt BIM nur als Besondere Leistung in der Vorplanung und bildet diese Verschiebung nicht ab. Seite 07a behandelt die Vergütung.
+
+??? punkt "Die größte Hürde ist die Akzeptanz der Mitarbeitenden."
+    Deck 100a, Folien 4 und 5, nennt Probleme und Lösungsansätze bei der Einführung:
+
+    | Problem | Lösungsansatz |
+    | --- | --- |
+    | Abneigung, gewohnte Verhaltensweisen zu ändern | Geschäftsführung oder Inhaber sind überzeugt und bereit, in die Entwicklung zu investieren. |
+    | Die Digitalisierung erscheint zu kompliziert: wieder ein neues Programm lernen | Die Leitung geht den Weg gemeinsam mit den Mitarbeitenden und bindet sie rechtzeitig ein. |
+    | Die Softwareprogramme sind oft sehr komplex. | Softwareentwickler nutzen die modernen Möglichkeiten für intuitivere Anwendungen. |
+    | | Die Implementierung erfolgt durch gezielte Schulung mit erfahrenen Beratern. Die Kosten dafür gehören in die Einführungskosten. |
+    | | Ein klarer Fahrplan liegt vor, zum Beispiel entlang der fünf Faktoren für die BIM-Einführung (Abschnitt 2). |
+
+??? punkt "BIM entfaltet sein Potenzial erst gewerkeübergreifend."
+    Deck 100a, Folie 6: Die Planungen der Fachgewerke, insbesondere Haustechnik und Tragwerk, sind für den Einsatz einer modellgestützten AVA erforderlich. Fachplaner zeigen aber oft wenig Bereitschaft, sich von alten Strukturen zu lösen. Nur gewerkeübergreifend spielt BIM seine Potenziale aus. Die Folie nennt zwei Ansätze: Architektinnen und Architekten überzeugen den Bauherrn von den Vorteilen der Methode, und die Fachplaner werden gezielt nach ihren BIM-Anwendungen ausgeschrieben und ausgewählt. Die Notiz zur Folie berichtet aus der Praxis eines Büros: Das Architekturbüro hat das Tragwerk übernommen und Trassen und Leitungen selbst modelliert, um darauf Schlitz- und Durchbruchspläne zu erstellen. Die Projekte waren trotzdem wirtschaftlich.
+
+??? punkt "Ungeklärte Detaillierung verunsichert Büros und Anwender."
+    Deck 100a, Folie 7, nennt typische offene Fragen zum Modellierungsgrad und zur Informationstiefe:
+
+    - Wird die Fase an einem Betonfertigteil modelliert?
+    - Werden Bewehrungseisen und Körbe modelliert?
+    - Werden PE-Folien oder Abdichtungsbahnen modelliert?
+    - Werden wirklich alle Aussparungen und Schlitze modelliert?
+    - Wo liegt die Datenschnittstelle zwischen Autorenprogramm und AVA-Software?
+
+    Büros und Anwender bleiben dabei oft allein und müssen Prozesse in eigenen Pilotprojekten testen. Lösungsansätze sind Schulungsvideos der Softwarehersteller mit Best-Practice-Beispielen, ein Technologietransferzentrum (TTZ), Websites mit Best-Practice-Beispielen und mehr Klarheit in den Normen (LOD, LOIN). Die Antwort der Folie auf die vierte Frage lautet: Ja, alle Schlitze und Durchbrüche werden modelliert und sind damit im Modell verortet. Seite 09 zeigt, wie LOIN diese Fragen je Anwendungsziel beantwortet.
 
 ## 2 Einführung entlang der fünf BIM-Faktoren {data-zeit="25" data-art="Inhalt"}
 
@@ -220,6 +247,33 @@ quellen:
 
     Quelle: Masterplan BIM für Bundesbauten, Erläuterungsbericht, Bundesministerium des Innern, für Bau und Heimat und Bundesministerium der Verteidigung. <span class="pruefen">Jahreszahlen der Level am Original prüfen</span>
 
+??? punkt "Der Masterplan des Bundes verfolgt die allgemein bekannten BIM-Ziele."
+    Deck 100b, Folien 2 und 4: Auch die öffentliche Hand treibt BIM voran. Viele Beteiligte am Bau müssen deshalb kurzfristig handeln. Der Zeitplan des Masterplans ist auf fünf Jahre ausgelegt, bis BIM vollständig und in kompletter Tiefe bei öffentlichen Bauaufträgen eingeführt ist. Am Masterplan sind Softwarefirmen, Ingenieurbüros, Baufirmen und Universitäten beteiligt. Er soll erhöhen:
+
+    - Planungsqualität
+    - Terminsicherheit
+    - Kostensicherheit
+    - Risikomanagement
+    - die Übergabe an den Betrieb
+
+    Der Masterplan beschreibt vier Handlungsbedarfe für die Implementierung (Folie 10). Die BIM-Rollen sind aus den gängigen Rollen im Sinne der VDI 2552 übernommen (Folie 11). Neu ist der BIM-Multiplikator. Diese Rolle ist spezifisch für den Bundeshochbau. Der Multiplikator übernimmt keine unmittelbare Rolle im Projekt. Er steht im Austausch zwischen der Geschäftsstelle BIM Bundesbauten und seiner Organisation und soll übergeordnet lenken, vermitteln, unterstützen und motivieren.
+
+    Die Stages 0 bis 3 des Masterplans sind ein Reifegradmodell für BIM als Ganzes und nicht die Reifegrade eines Bauteils (Folie 9). Seite 04 behandelt diese Reifestadien.
+
+??? punkt "Statt eines BIM-Handbuchs 2.0 gibt es mehrere Arbeitshilfen."
+    Deck 100b, Folie 6: Anstelle eines BIM-Handbuchs 2.0 wurden mehrere Handbücher veröffentlicht, abrufbar unter fib-bund.de. Dazu gehören zum Beispiel die Arbeitshilfe Anwendungsfallsteckbriefe (Version 2.0, Stand 07/2024) und die Arbeitshilfe Erstellung von Modellierungsvorgaben (Stand 10/2023). BIM Deutschland unter bimdeutschland.de soll die zentrale Anlaufstelle sein (Folie 15).
+
+??? punkt "Für die Bundesfernstraßen gilt der Masterplan von 2021."
+    Deck 100b, Folien 12 bis 14: Der Stufenplan für die Infrastruktur von 2015 ist veraltet. Im September 2021 erschien der Masterplan BIM Bundesfernstraßen. Neuigkeiten und Publikationen stehen unter bim-bundesfernstrassen.de.
+
+??? punkt "2026 stehen Durchgängigkeit, zentrale Plattformen und Standardisierung im Vordergrund."
+    Deck 100b, Folie 16, fasst den Stand nach Angaben des Bundesverkehrsministeriums und von buildingSMART Deutschland zusammen:
+
+    - Bundeshochbau unter Federführung des BMWSB: BIM ist seit Ende 2022 für Großprojekte verpflichtend. Ziele für 2026 sind die Durchgängigkeit der BIM-Daten über den gesamten Lebenszyklus, insbesondere für Betrieb und Facility Management, und die Nutzung gemeinsamer Datenumgebungen, zum Beispiel der cloudbasierten SAP-Lösung CoPIN für militärische Bundesbauten.
+    - Bundesfernstraßen: Seit 2025 ist BIM für neue Projekte als Regelprozess vorgesehen. Die 14 im Masterplan definierten Hauptanwendungsfälle werden bundesweit einheitlich angewendet. Ein Schwerpunkt liegt auf der Weiterentwicklung zum digitalen Zwilling, der auch die Erhaltung der Fernstraßen digital steuert.
+
+    Für den Haushalt 2026 nennt Folie 3 knapp 3,6 Millionen Euro für das Kompetenzzentrum BIM Deutschland und rund 1,41 Millionen Euro für Forschungs- und Innovationsprojekte, unter anderem zu nationalen Umsetzungsrichtlinien der ISO 19650 (Quelle der Folie: bSD Plus, abgerufen am 14.01.2026). <span class="pruefen">Beträge am Bundeshaushalt 2026 zu prüfen</span>
+
 ??? punkt "Der Bund stellt Arbeitshilfen bereit, die Büros direkt verwenden können."
     Zu den Arbeitshilfen gehören Steckbriefe für Anwendungsfälle und Rollen sowie Muster für AIA. BIM Deutschland bündelt diese Unterlagen als Zentrum für die Digitalisierung des Bauwesens. Ein Büro, das sich auf Bundesprojekte bewirbt, sollte diese Muster kennen.
 
@@ -263,6 +317,51 @@ quellen:
 
 ??? punkt "Pilot- und Forschungsprojekte erproben, was später Regel werden soll."
     Der Bund fördert nach Angaben von buildingSMART Deutschland das Kompetenzzentrum BIM Deutschland und Forschungsvorhaben zur Umsetzung von ISO 19650. <span class="pruefen">Förderbeträge 2026 am Bundeshaushalt zu prüfen</span> Im Bundesfernstraßenbau ist BIM seit 2025 für neue Projekte als Regelprozess vorgesehen. Für Studierende sind Pilotprojekte eine Gelegenheit, im Praktikum oder in einer Abschlussarbeit an neuen Abläufen mitzuwirken.
+
+## 6 Innovationen und künstliche Intelligenz {data-zeit="80" data-art="Inhalt"}
+
+??? punkt "Künstliche Intelligenz erkennt Muster in großen Datenmengen und trifft Vorhersagen."
+    Deck 120, Folien 11 bis 13: Eine KI wird mit großen Datenmengen trainiert. Sie analysiert diese Daten, erkennt und lernt Muster und trifft daraus Vorhersagen. Maschinelles Lernen braucht weniger Input, erfordert aber menschliche Leistung bei der Aufbereitung. Deep Learning braucht viel Input, aber keine menschliche Vorarbeit, weil das System Muster selbstständig erkennt. Ein neuronales Netz besteht aus Neuronen und Gewichtungen. Neuronen sind mathematische Funktionen, die Input empfangen, verarbeiten und in Output verwandeln. Gewichtungen (Weights) legen die Relevanz der Neuronen fest und werden im Training iterativ angepasst.
+
+??? punkt "Alle heute eingesetzten KI-Systeme sind schwache KI."
+    Deck 120, Folien 14 bis 16:
+
+    | Schwache KI | Starke KI |
+    | --- | --- |
+    | keine Kreativität, kein selbstständiges Lernen | Verstand, eigenständiges und logisches Denken |
+    | trainierte Erkennungsmuster, Abgleich und Durchsuchen großer Datenmengen | Planen und Lernen |
+    | kein Bauchgefühl; „spielt“ Intelligenz vor | Ich-Bewusstsein und Selbsterkenntnis |
+    | aufgabenspezifisch, in der Regel für nur ein Fach trainiert | Weisheit, ethischer Kompass, Empfindungsvermögen |
+    | Beispiele: Sprachassistenten wie Alexa und Siri, der Schachcomputer Deep Blue | |
+
+    Eine schwache KI braucht Daten, Rechenleistung, Anwendungen und Algorithmen. Aus wissenschaftlicher Sicht fallen alle heute existierenden KI-Systeme in die Kategorie der schwachen KI, auch hochentwickelte Large Language Models (LLM) und autonome Fahrsysteme. Die THWS forscht an starker KI. Die Folie bewertet dieses Ziel kritisch.
+
+??? punkt "Multimodale KI verarbeitet Text, Bilder, Audio und Video."
+    Deck 120, Folien 17 bis 20: Multimodale KI kann praktisch jede Eingabe verarbeiten. Offene Sprachmodelle lassen sich lokal betreiben und bieten dadurch besseren Datenschutz. Die Folie nennt als Beispiele Llama (Meta), Gemma (Google) und Qwen (Alibaba), für Bilder Flux und für Video Luma und Sora (OpenAI). KI-Funktionen werden zunehmend in Endgeräte integriert. Kamera und KI unterstützen sich gegenseitig, und Geräte hören dauerhaft zu. Die Folie stellt dazu die Frage nach dem Datenschutz.
+
+??? punkt "Die Bauwirtschaft erwartet von KI große Effizienzgewinne."
+    Deck 120, Folie 27, zitiert eine Kurzumfrage des Fraunhofer IAO vom Future District Summit 2023: Drei von vier befragten Fachleuten erwarten innerhalb von fünf Jahren mindestens 50 % mehr Effektivität in der Quartiersentwicklung (N = 30). 69 % erwarten bis 2030 eine Verkürzung der Realisierungsdauer von Quartieren um mehr als 40 % (N = 29).
+
+    Folie 28 nennt ein Praxisbeispiel: Die Software ALICE erzeugte für ein Wohnbauprojekt in Norwegen mit 560 Millionen Dollar Bauvolumen in vier Tagen 300 Optimierungsvarianten des Bauablaufs. Sieben waren besser als das Original. Die Projektdauer sank um 18 %, die Kosten um 15 %. Die Potenzialstudie „KI in der Bauwirtschaft“ des Fraunhofer IAO (2021) stellt fest, dass Länder mit lang etablierten BIM-Standards bereits deutlich weiter sind. Sie identifiziert Anwendungsfälle in Projektmanagement, generativer Gebäudeplanung, Sicherheit und Gesundheit, öffentlicher Verwaltung, Facility Management und Bestandserfassung.
+
+??? punkt "Generative Werkzeuge unterstützen Projektentwicklung und Gebäudeplanung."
+    Deck 120, Folien 29 bis 43, ordnet Werkzeuge nach ihrem Einsatz:
+
+    | Einsatz | Werkzeuge laut Folie |
+    | --- | --- |
+    | Projektentwicklung | syte.ms (laut Folie parametrisch unterstützte Grundrisssuche), PropertyMAX |
+    | KI-unterstützte Gebäudeplanung | architechtures.com, Autodesk Forma, Testfit, Spacio |
+    | Parametrische Grundrisserstellung | PlanFinder |
+    | Visuelle Programmierung | Autodesk Dynamo |
+    | Visualisierung | KI-gestützte Renderings, zum Beispiel mit Veras oder Midjourney |
+
+    PropertyMAX analysiert neben der maximal möglichen Bebaubarkeit auch Tageslicht, Sicht, Lärm und Schatten. Das ist besonders in Gebieten nach § 34 BauGB sinnvoll. Die Qualität generativer Lösungen hängt maßgeblich vom Input der beeinflussenden Parameter ab. Eine optimierte oder maximierte Bebauung kann nachhaltig sein. Baukultur und menschliche Bedürfnisse müssen aber weiterhin beachtet werden.
+
+??? punkt "Robotik und 3D-Druck verändern Fertigung und Baustelle."
+    Deck 120, Folien 22 bis 26 und 44 bis 55, und Deck 899, Folie 16, zeigen Beispiele für Fertigung und Baustelle: Roboter für Kernbohrungen, Roboterfertigung im Holzbau (ICD/ITKE Universität Stuttgart), den 3D-Gebäudedruck, Laufroboter von Boston Dynamics und Drohnen von DJI. Beim 3D-Druck beeinflusst die Technik die Architektur, und die CAD-Daten müssen noch speziell aufbereitet werden. In den Niederlanden entstehen bereits ganze Siedlungen aus dem 3D-Drucker. Humanoide Roboter haben eine menschliche Gestalt, weil sie dadurch einfacher lernen. Ihre Mechanik hat sich stark verbessert. Teuer ist dabei nicht der Roboter selbst, sondern die Messtechnik (Folie 26).
+
+??? punkt "KI-Anwendungen in der Tragwerksplanung stehen am Anfang."
+    Deck 120, Folien 57 bis 59: Ein Bildgenerator zeigt, was er unter einer „nachhaltigen Betonbrücke über einen Fluss“ versteht. Das Ergebnis ist ein Bild, kein Tragwerk. Ansätze wie „Text to Model“ erzeugen aus einer Beschreibung ein Modell. Die THWS betreibt seit 2024 das Labor MAVEL (Mixed Augmented Virtual Experience Learning), in dem Planungen im Maßstab 1:1 erlebbar sind (Folie 56).
 
 ## Beispiel aus der Baupraxis: Von der AIA zum BAP {data-zeit="85" data-art="Beispiel"}
 
