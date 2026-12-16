@@ -3,8 +3,8 @@ title: "Prüfen und Abstimmen: IDS, BCF und bSDD"
 teil: C
 teil_titel: openBIM
 seite: 12
-ue: 3
-foundation: {termin: 3, praesenz: 60, selbststudium: 35, hinweis: "Übung 12 in Solibri auf ca. 45 min gekürzt"}
+ue: 4
+foundation: {termin: 3, praesenz: 60, selbststudium: 65, hinweis: "Übung 12 in Solibri auf ca. 45 min gekürzt, bSDD und Domains im Selbststudium"}
 einleitung: >-
   Ein Modell ist erst brauchbar, wenn es die vereinbarten Informationen enthält und mit den Fachmodellen abgestimmt ist.
   Diese Einheit zeigt, wie Sie Anforderungen maschinenlesbar beschreiben und ein Modell dagegen prüfen.
@@ -14,16 +14,17 @@ lernziele:
   - {lo: "4.4", text: "Zweck und Nutzen von IDS beschreiben."}
   - {lo: "4.4", text: "eine IDS-Anforderung lesen und als Satz in der AIA formulieren."}
   - {lo: "4.6", text: "den Inhalt eines BCF-Themas benennen und ein BCF-Thema erstellen."}
-  - {lo: "4.6", text: "erklären, wofür der bSDD genutzt wird."}
+  - {lo: "4.6", text: "erklären, wofür der bSDD genutzt wird, und ihn von IFC, IDS und AIA abgrenzen."}
+  - {text: "Property Domain und Classification Domain an einem Beispiel unterscheiden."}
   - {lo: "3.3", text: "den Zusammenhang zwischen AIA, IDS, Prüfbericht und BCF darstellen."}
 ablauf:
   - {start: 0, dauer: 10, titel: Einstieg}
-  - {start: 10, dauer: 60, titel: Inhalt}
-  - {start: 70, dauer: 55, titel: Übung 12, art: uebung}
-  - {start: 125, dauer: 10, titel: Quiz}
+  - {start: 10, dauer: 80, titel: Inhalt}
+  - {start: 90, dauer: 55, titel: Übung 12, art: uebung}
+  - {start: 145, dauer: 10, titel: Quiz}
 unterlagen:
   - {titel: "IDS-Datei zur Übung", datei: "unterlagen/12-aussenwand.ids"}
-quiz_zeit: 125
+quiz_zeit: 145
 quiz:
   - lo: "4.4"
     frage: Was ist eine IDS?
@@ -61,12 +62,15 @@ begriffe:
   - {begriff: Facette, text: "Baustein einer IDS-Spezifikation: Klasse, Attribut, Merkmal, Klassifikation, Material oder Zugehörigkeit."}
   - {begriff: BCF, text: "BIM Collaboration Format. Standard von buildingSMART für den Austausch von Abstimmungsthemen mit Ansicht und Bauteilbezug."}
   - {begriff: bSDD, text: "buildingSMART Data Dictionary. Online-Katalog mit Klassen und Merkmalen, jeweils mit Definition und eindeutiger Kennung."}
+  - {begriff: Property Domain, text: "Bedeutungsraum einer Eigenschaft, zum Beispiel IFC Property Set, bSDD oder projektspezifisches Wörterbuch."}
+  - {begriff: Classification Domain, text: "Bedeutungsraum einer Klassifikation, zum Beispiel DIN 276, DIN 277 oder Uniclass."}
   - {begriff: Prüfbericht, text: "Ergebnis einer Modellprüfung mit allen Befunden, ihrem Bauteilbezug und ihrer Bewertung."}
 quellen:
   - {text: "buildingSMART International: Information Delivery Specification (IDS) 1.0", url: "https://technical.buildingsmart.org/projects/information-delivery-specification-ids/", pruefen: "Adresse und Datum der Verabschiedung zu prüfen"}
   - {text: "buildingSMART: IDS-Repository mit Dokumentation und Beispielen", url: "https://github.com/buildingSMART/IDS"}
   - {text: "buildingSMART: BCF-XML", url: "https://github.com/buildingSMART/BCF-XML", pruefen: "aktuelle Version zu prüfen"}
   - {text: "buildingSMART Data Dictionary", url: "https://search.bsdd.buildingsmart.org/"}
+  - {text: "BIM 1, Vorlesung 05 Datenqualität, Klassifikation und prüfbare Informationsanforderungen (Folien 12 bis 22)"}
   - {text: "Deck 020 Basiswissen Koordination (Version 02.0)"}
 ---
 
@@ -126,16 +130,110 @@ quellen:
 
 ## 2 bSDD: Merkmale aus einem gemeinsamen Katalog {data-zeit="35" data-art="Inhalt"}
 
-??? punkt "Der bSDD ist ein Online-Katalog für Klassen und Merkmale."
-    bSDD steht für buildingSMART Data Dictionary. Jede Klasse und jedes Merkmal hat dort eine Definition und eine eindeutige Internetadresse. Der Katalog enthält die IFC-Klassen und Klassifikationen verschiedener Herausgeber. <span class="pruefen">verfügbare deutsche Klassifikationen zu prüfen</span>
+??? punkt "Der bSDD ist ein digitales Wörterbuch für Bauwerksinformationen."
+    bSDD steht für buildingSMART Data Dictionary. Es beschreibt fünf Dinge (BIM 1, Vorlesung 05, Folie 12):
 
-??? punkt "Der bSDD löst das Problem unterschiedlicher Merkmalnamen."
-    Verweisen AIA, IDS und Modell auf dieselbe Kennung im bSDD, ist die Bedeutung eines Merkmals eindeutig. Eine IDS kann statt eines frei gewählten Namens auf eine bSDD-Kennung verweisen. Autorenprogramme können Merkmale direkt aus dem bSDD übernehmen.
+    | Inhalt | Beispiel |
+    | --- | --- |
+    | Klassen | Tür, Wand, Fenster, Material oder technisches System |
+    | Eigenschaften | Feuerwiderstand, Breite, U-Wert, Kostengruppe |
+    | Beziehungen | Welche Eigenschaften gehören zu welchen Klassen? |
+    | Bedeutungen | Begriffe werden eindeutig beschrieben und über eine eigene Internetadresse referenzierbar. |
+    | Übersetzungen und Synonyme | Unterschiedliche Begriffe verweisen auf dieselbe fachliche Bedeutung. |
+
+    Merksatz: Der bSDD hilft, dass Menschen und Maschinen dieselbe Sprache sprechen. Der Katalog enthält die Klassen von IFC und die Klassifikationen und Merkmale verschiedener Herausgeber. Er ist unter search.bsdd.buildingsmart.org frei durchsuchbar.
+
+??? punkt "Ohne gemeinsames Wörterbuch entstehen Medienbrüche und Prüfprobleme."
+    | Problem ohne bSDD | Nutzen mit bSDD |
+    | --- | --- |
+    | Unterschiedliche Begriffe für dieselbe Sache: Feuerwiderstand, FireRating, Brandschutzklasse | Eindeutige Definitionen |
+    | Gleiche Begriffe werden unterschiedlich verstanden: „Türbreite“ kann Rohbaumaß, lichtes Maß oder Nennmaß meinen. | Maschinenlesbare Referenzen |
+    | Attribute werden in jedem Projekt neu erfunden. | Unterstützung mehrsprachiger Begriffe |
+    | Software erkennt die Bedeutung nicht sicher. Gleich benannte Properties sind nicht automatisch gleichwertig. | Grundlage für einheitliche Informationsanforderungen und Verbindung zu IFC und IDS |
+
+    Quelle: BIM 1, Vorlesung 05, Folie 13.
+
+??? punkt "Der bSDD ist nicht IFC, nicht IDS und nicht AIA."
+    | Begriff | Aufgabe | Art |
+    | --- | --- | --- |
+    | IFC | Transportiert Modell- und Attributdaten. | Datenschema und Austauschformat |
+    | bSDD | Definiert die Bedeutung von Begriffen, Klassen und Eigenschaften. | Semantisches Wörterbuch |
+    | IDS | Legt maschinenlesbar fest, welche Informationen ein Modell enthalten muss. | Technische Prüfspezifikation |
+    | AIA | Beschreibt die Anforderungen des Auftraggebers an Informationslieferungen. | Projektbezogenes Anforderungsdokument |
+
+    Merksatz: IFC transportiert die Daten, der bSDD erklärt die Bedeutung, die IDS prüft die Anforderungen, die AIA beschreiben den Bedarf (BIM 1, Vorlesung 05, Folie 14).
+
+??? punkt "Eigenschaften und Ordnungssysteme brauchen jeweils einen definierten Bedeutungsraum."
+    Die Property Domain ist der Bedeutungsraum einer Eigenschaft. Das kann ein IFC Property Set, der bSDD, ein projektspezifisches Wörterbuch oder ein nationales Merkmalsystem sein. Sie klärt, was zum Beispiel „FireRating“ oder „DIN276_Kostengruppe“ genau bedeutet.
+
+    Die Classification Domain ist der Bedeutungsraum einer Klassifikation, zum Beispiel DIN 276, DIN 277, Uniclass, OmniClass, CoClass oder ETIM. Sie klärt, nach welchem System ein Objekt eingeordnet wird (BIM 1, Vorlesung 05, Folie 15).
+
+    | | Beispiel 1: Feuerwiderstand einer Tür | Beispiel 2: Kostengruppe einer Wand |
+    | --- | --- | --- |
+    | Objekt | Tür, IfcDoor | Wand, IfcWall |
+    | Property | Feuerwiderstandsklasse | DIN276_Kostengruppe |
+    | Property Domain | bSDD oder definiertes Property Set | projektspezifisch oder auf den bSDD verweisend |
+    | Classification Domain | | DIN 276 |
+    | Zulässige Werte | zum Beispiel EI30, EI60, EI90 | gültige Kostengruppen |
+    | Prüfung | Ist das Attribut vorhanden? Ist der Wert zulässig? Gilt die Anforderung nur für bestimmte Türtypen? | Ist eine gültige Kostengruppe vorhanden? Ist die Zuordnung plausibel? |
+
+    Quelle: BIM 1, Vorlesung 05, Folie 16.
+
+??? punkt "Nicht jedes Ordnungssystem ist ein Data Dictionary."
+    | Art | Aufgabe | Beispiel |
+    | --- | --- | --- |
+    | Data Dictionary | Definiert Begriffe, Klassen, Eigenschaften und Beziehungen. | bSDD |
+    | Datenschema | Definiert die technische Struktur von Daten. | IFC |
+    | Klassifikationssystem | Ordnet Objekte in eine Systematik ein. | DIN 276, DIN 277, Uniclass, OmniClass |
+    | Merkmalserver | Definiert Eigenschaften und Merkmale für Bauteile. | ASI-Merkmalserver |
+    | Produktdatenstandard | Beschreibt Produktklassen und technische Merkmale. | ETIM, eCl@ss |
+    | Prüfspezifikation | Beschreibt maschinenlesbar, was geprüft werden soll. | IDS |
+
+    Quelle: BIM 1, Vorlesung 05, Folie 17.
+
+??? punkt "Bekannte Data Dictionaries und Klassifikationssysteme im Überblick."
+    | System | Inhalt und Einsatz |
+    | --- | --- |
+    | bSDD | Semantisches Wörterbuch von buildingSMART. Eindeutige Definition und Referenzierung von Klassen und Eigenschaften. |
+    | IFC Property Sets | Standardisierte Eigenschaften im IFC-Umfeld für den Austausch modellbasierter Informationen |
+    | DIN 276 | Kostenklassifikation für Kostenstrukturierung und Kostenermittlung |
+    | DIN 277 | Flächen- und Raumsystematik für Flächenermittlung und Raumstruktur |
+    | Uniclass | Britisches Klassifikationssystem für Bauwerke, Elemente, Systeme, Produkte und Aktivitäten |
+    | OmniClass | Nordamerikanisches Klassifikationssystem mit Tabellen für Bauinformationen, Produkte, Räume und Leistungen |
+    | ETIM | Produktdatenmodell für TGA und Elektrotechnik |
+    | eCl@ss | Branchenübergreifende Produkt- und Merkmalsklassifikation, häufig für Produktdaten und Beschaffung |
+
+    Die Übersicht dient der Orientierung und nicht der Detailprüfung (BIM 1, Vorlesung 05, Folie 18).
+
+??? punkt "Ein Objekt trägt mehrere Zuordnungen. Erst die richtige Kombination erfüllt die Anforderungen."
+    Beispiel Tür (BIM 1, Vorlesung 05, Folie 19):
+
+    | System | Aufgabe an der Tür |
+    | --- | --- |
+    | IFC | IfcDoor als technische Objektklasse im Austauschformat |
+    | PredefinedType | Nähere Typisierung innerhalb des IFC-Schemas |
+    | bSDD | Eindeutige semantische Definition von Klasse und Eigenschaften |
+    | DIN 276 | Kostenzuordnung für Kostenplanung und Mengenermittlung |
+    | Projektspezifische Klassifikation | Türtyp, Brandschutzanforderung, Ausführungsvariante |
+    | IDS | Prüft, ob die geforderten Informationen vorhanden und korrekt sind. |
+
+??? punkt "IDM, IDS, bSDD und IFC haben vier verschiedene Aufgaben in einem Informationsmanagement."
+    Das IDM beantwortet, wer eine Information benötigt, wann, wofür, wer sie liefert und in welchem Prozessschritt sie verwendet wird. Die IDS beantwortet, welche Objekte betroffen sind, welche Eigenschaften vorhanden sein müssen, welche Werte und Klassifikationen zulässig sind und wie geprüft wird (BIM 1, Vorlesung 05, Folien 20 und 21).
+
+    | Baustein | Aufgabe | Frage |
+    | --- | --- | --- |
+    | IDM | Beschreibt den fachlichen Informationsbedarf im Prozess. | Wer braucht welche Information wann und wofür? |
+    | IDS | Beschreibt die maschinenlesbare Datenanforderung. | Was muss im Modell vorhanden sein? |
+    | bSDD | Definiert die Bedeutung der verwendeten Begriffe. | Was bedeutet das Objekt oder Attribut eindeutig? |
+    | IFC | Transportiert Modell- und Attributdaten. | In welcher Struktur werden die Daten ausgetauscht? |
+    | Prüfsoftware | Kontrolliert die Einhaltung. | Sind die Anforderungen erfüllt? |
+
+    Merksatz: Das IDM beschreibt den Prozess, der bSDD definiert die Sprache, die IDS formuliert die Prüfanforderung, IFC transportiert die Daten (BIM 1, Vorlesung 05, Folie 22).
 
 ??? punkt "In den Übungen nutzen Sie den bSDD zum Nachschlagen."
     Sie suchen auf der Website des bSDD nach einem Merkmal wie ThermalTransmittance. Sie lesen Definition, Einheit und Datentyp ab. Diese Angaben übernehmen Sie in Ihre Anforderung.
 
-## 3 BCF: Befunde übergeben {data-zeit="50" data-art="Inhalt"}
+## 3 BCF: Befunde übergeben {data-zeit="70" data-art="Inhalt"}
 
 ??? punkt "BCF überträgt Abstimmungsthemen zwischen Programmen verschiedener Hersteller."
     BCF steht für BIM Collaboration Format. Ein BCF-Thema enthält kein Modell. Es verweist über die GlobalId auf die betroffenen Bauteile. Der Empfänger öffnet das Thema in seiner eigenen Software und springt zur gespeicherten Ansicht.
@@ -161,7 +259,7 @@ quellen:
 
     **Abhilfe.** Der BAP legt fest, dass Befunde als BCF-Thema mit Zuständigkeit über die CDE ausgetauscht werden. In Dalux oder Solibri sieht jeder Beteiligte den Stand aller Themen.
 
-## Übung 12: Prüfen und Befund übergeben {.uebung data-zeit="70" data-art="Übung" data-dauer="ca. 55 min, Einzelarbeit"}
+## Übung 12: Prüfen und Befund übergeben {.uebung data-zeit="90" data-art="Übung" data-dauer="ca. 55 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 4.4 und 4.6. Sie verwenden die IFC-Datei aus Übung 11 und die IDS-Datei aus den Unterlagen dieser Seite.
 

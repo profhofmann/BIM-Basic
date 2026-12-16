@@ -3,8 +3,8 @@ title: Informationsanforderungen
 teil: B
 teil_titel: Ziele, Anwendungsfälle und Informationsmanagement
 seite: 6
-ue: 2
-foundation: {termin: 1, praesenz: 45, selbststudium: 35, hinweis: "Übung 06 vollständig"}
+ue: 3
+foundation: {termin: 1, praesenz: 45, selbststudium: 65, hinweis: "Übung 06 vollständig, Abschnitt Datenqualität und Klassifikation im Selbststudium"}
 einleitung: >-
   Der Auftraggeber legt fest, welche Informationen er benötigt. ISO 19650 ordnet diese Anforderungen in einer Hierarchie
   von den Zielen der Organisation bis zum einzelnen Informationsaustausch. In Deutschland fasst der Auftraggeber sie in den
@@ -13,20 +13,23 @@ lernziele:
   - lo: "3.1"
     text: begründen, warum der Auftraggeber seine Informationsanforderungen festlegen muss.
   - text: OIR, AIR, PIR und EIR unterscheiden und die AIA in diese Hierarchie einordnen.
+  - text: die sieben Stufen der Datenqualität von Syntax bis fachlicher Nutzbarkeit erklären.
+  - text: eine prüfbare Datenanforderung mit Klassifikation, Domain, Mindestfüllgrad und Prüfkriterium formulieren.
   - text: eine Anforderung der AIA einem Anwendungsfall zuordnen und als prüfbare Anforderung in Plannerly anlegen.
 ablauf:
   - {start: 0, dauer: 5, titel: "Einstieg: Was soll geliefert werden?"}
   - {start: 5, dauer: 15, titel: "Warum der Auftraggeber Anforderungen festlegt"}
   - {start: 20, dauer: 15, titel: "Die Hierarchie der Informationsanforderungen"}
   - {start: 35, dauer: 10, titel: "AIA nach VDI 2552 Blatt 10"}
-  - {start: 45, dauer: 5, titel: "Praxisproblem: Anforderung ohne Prüfkriterium"}
-  - {start: 50, dauer: 30, titel: "Übung 06", art: uebung}
-  - {start: 80, dauer: 10, titel: "Quiz"}
+  - {start: 45, dauer: 30, titel: "Datenqualität und Klassifikation"}
+  - {start: 75, dauer: 5, titel: "Praxisproblem: Anforderung ohne Prüfkriterium"}
+  - {start: 80, dauer: 30, titel: "Übung 06", art: uebung}
+  - {start: 110, dauer: 10, titel: "Quiz"}
 unterlagen:
   - {titel: "Übungsblatt (PDF)", datei: "unterlagen/06-uebungsblatt.pdf"}
   - {titel: "Seite als PDF", datei: "unterlagen/06-seite.pdf"}
   - {titel: "Übungsmaterial", datei: "../material/index.html"}
-quiz_zeit: 80
+quiz_zeit: 110
 quiz:
   - lo: "3.1"
     frage: Welche Informationsanforderungen beschreiben, welche Informationen eine Organisation für ihre strategischen Ziele benötigt?
@@ -63,6 +66,7 @@ begriffe:
   - {begriff: "EIR", text: "Exchange Information Requirements, Austausch-Informationsanforderungen. Anforderungen an die Informationen eines einzelnen Auftrags."}
   - {begriff: "AIA", text: "Auftraggeber-Informationsanforderungen nach VDI 2552 Blatt 10. Lastenheft des Auftraggebers, entspricht weitgehend den EIR."}
 quellen:
+  - {text: "BIM 1, Vorlesung 05 Datenqualität, Klassifikation und prüfbare Informationsanforderungen (Folien 3 bis 11, 23, 24, 29, 32)"}
   - {text: "DIN EN ISO 19650-1:2019-08, Hierarchie der Informationsanforderungen und deutsche Benennungen", pruefen: "zu prüfen"}
   - {text: "VDI 2552 Blatt 10:2021-02 Auftraggeber-Informationsanforderungen (AIA) und BIM-Abwicklungspläne (BAP)", url: "https://vdi.de/richtlinien/details/vdi-2552-blatt-10-building-information-modeling-employers-information-requirements-eir-and-bim-execution-plan-bep"}
   - {text: "BIM für Bundesbauten: Arbeitshilfe Muster-AIA (Gliederung und Anwendungsfälle 000 bis 200), abgerufen am 10.12.2026", url: "https://fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/BIM_AH_Muster-AIA.pdf"}
@@ -152,7 +156,102 @@ quellen:
 ??? punkt "In Plannerly wird eine Anforderung einmal angelegt und für Planung, Verantwortung und Prüfung genutzt."
     Das Modul Scope von Plannerly ordnet Bauteilen und Meilensteinen Anforderungen zu. Je Feld lassen sich Geometrie, Merkmale mit Prüfbedingung und Verantwortliche festlegen. Das Modul Verify prüft Modelle gegen diese Anforderungen. Plannerly ist proprietär, ob ein Export als IDS möglich ist, ist zu prüfen.
 
-## Beispiel aus der Baupraxis: Anforderung ohne Prüfkriterium {data-zeit="45" data-art="Beispiel"}
+## 4 Datenqualität und Klassifikation {data-zeit="45" data-art="Inhalt"}
+
+??? punkt "Vorhandene Daten sind nicht automatisch gute Daten."
+    Ein Modell kann sich öffnen lassen und trotzdem unbrauchbar sein. Vier Mängel treten häufig auf (BIM 1, Vorlesung 05, Folie 3):
+
+    | Mangel | Beispiel |
+    | --- | --- |
+    | Objekte sind falsch klassifiziert. | Eine Wand ist geometrisch sichtbar, lässt sich aber fachlich nicht als Wand, Innenwand oder Außenwand auswerten. |
+    | Attribute fehlen oder heißen unterschiedlich. | „Kostengruppe“, „DIN276“, „KG“ und „Kosten-Code“ können dasselbe meinen. Für eine Maschine sind sie verschiedene Attribute. |
+    | Beziehungen fehlen. | Ein Objekt ist vorhanden, aber keinem Geschoss, keinem Raum und keinem Bauteilsystem zugeordnet. |
+    | Werte sind nicht prüfbar. | Ein Freitext wie „vermutlich Brandschutztür“ lässt sich nicht automatisch prüfen. |
+
+??? punkt "Datenqualität ist zweckbezogen: Gefordert ist nicht möglichst viel, sondern Verwendbares."
+    Daten sind hochwertig, wenn sie für den vereinbarten Anwendungsfall belastbar nutzbar sind. Dazu müssen vier Bedingungen erfüllt sein (BIM 1, Vorlesung 05, Folie 4):
+
+    1. Die Information passt zum Zweck. Eine Visualisierung braucht andere Informationen als eine Kostenermittlung oder ein CAFM-System.
+    2. Die Information ist verständlich. Objekt, Attribut und Wert lassen sich fachlich eindeutig interpretieren.
+    3. Die Information ist prüfbar. Die Anforderung ist so formuliert, dass ein Mensch oder eine Software die Erfüllung kontrollieren kann.
+    4. Die Information ist verlässlich. Sie wird vollständig, widerspruchsfrei und nachvollziehbar geliefert.
+
+??? punkt "Qualität entsteht stufenweise, von technisch lesbar bis fachlich nutzbar."
+    Die Pyramide der Qualitätskriterien ordnet sieben Stufen (BIM 1, Vorlesung 05, Folie 5). Jede Stufe setzt die darunterliegenden voraus.
+
+    | Stufe | Prüffrage | Beispiel |
+    | --- | --- | --- |
+    | 1 Syntax | Kann die Datei technisch gelesen werden? | Die IFC-Datei lässt sich öffnen und ist nicht beschädigt. Eine lesbare Datei sagt noch nichts über fachliche Richtigkeit aus. |
+    | 2 Schema | Entspricht die Information der geforderten Struktur? | Objekte liegen als IFC-Entitäten vor. Ein Merkmal steht im vereinbarten Property Set. Eine Zahl wird nicht als beliebiger Text geliefert. |
+    | 3 Beziehungen | Sind die relevanten Relationen vorhanden? | Eine Tür gehört zu Wand, Raum, Geschoss und gegebenenfalls Brandabschnitt. Ohne Raum- oder Geschossbezug bleiben viele Filter und Prüfungen unvollständig. |
+    | 4 Objektdefinition | Ist klar, was das Objekt fachlich ist? | Eine Wand ist als Wand modelliert und nicht als allgemeiner Volumenkörper. |
+    | 5 Semantik | Ist die Bedeutung von Objekt, Attribut und Wert eindeutig? | FireRating, Feuerwiderstand und Brandschutzklasse meinen dasselbe. Ohne Definition ist nicht sicher, ob alle Beteiligten dasselbe meinen. |
+    | 6 Klassifikation | Ist das Objekt einem Ordnungssystem zugeordnet? | Die Wand trägt eine Kostengruppe nach DIN 276. |
+    | 7 Fachliche Nutzbarkeit | Kann die Information für den Anwendungsfall verwendet werden? | Die Mengen lassen sich für die Kostenermittlung auswerten. |
+
+    Syntax und Schema sind die technische Grundlage. Sie sind notwendig, aber nicht ausreichend (BIM 1, Vorlesung 05, Folien 6 bis 8).
+
+??? punkt "Klassifikation ordnet ein Objekt einem definierten Ordnungssystem zu."
+    | Art | Beispiel |
+    | --- | --- |
+    | Kostenklassifikation | Zuordnung eines Bauteils zu einer Kostengruppe nach DIN 276 |
+    | Raumklassifikation | Zuordnung von Räumen nach Nutzung oder Flächensystematik, zum Beispiel nach DIN 277 |
+    | Bauteilklassifikation | Zuordnung als Wand, Tür, Fenster, Decke oder technisches System |
+    | Produktklassifikation | Zuordnung technischer Produkte über Systeme wie ETIM oder eCl@ss |
+
+    Klassifikation macht Objekte filterbar. Sie ermöglicht die Gliederung von Mengen und Kosten und automatisierte Prüfungen. Sie schafft Vergleichbarkeit über die Fachmodelle hinweg (BIM 1, Vorlesung 05, Folie 9).
+
+??? punkt "Eine Klassifikationsanforderung wird mit Merkmal, Mindestfüllgrad und Folge eines Mangels formuliert."
+    Beispiel aus BIM 1, Vorlesung 05, Folien 10 und 11, als Formulierung für die AIA:
+
+    > Das Attribut „Kostengruppe nach DIN 276“ wird im Projekt als zentrales klassifizierendes Merkmal für die modellbasierte Mengenermittlung und Kostenstrukturierung verwendet. Es ist über alle beteiligten Fachmodelle hinweg einheitlich anzuwenden. Mindestens 90 % der mengenrelevanten Modellelemente müssen eine gültige Zuordnung zur Kostengruppe nach DIN 276 enthalten. Fehlende, ungültige oder uneinheitlich benannte Werte gelten als Datenmangel.
+
+    Die Zuordnung lässt sich über die IFC-Entität und den PredefinedType plausibilisieren. Eine IfcWall mit passendem PredefinedType trägt eine Kostengruppe aus dem Bereich der Wände.
+
+??? punkt "Eine prüfbare Datenanforderung besteht aus zehn Bestandteilen."
+    | Bestandteil | Frage |
+    | --- | --- |
+    | Zweck | Wofür wird die Information benötigt? |
+    | Objektbereich | Für welche Objekte gilt die Anforderung? |
+    | IFC-Entität | Welche IFC-Klasse ist betroffen? |
+    | Property | Welche Eigenschaft muss vorhanden sein? |
+    | Property Domain | Wo ist die Bedeutung der Eigenschaft definiert? |
+    | Classification Domain | Nach welchem Klassifikationssystem wird zugeordnet? |
+    | Wertregel | Welche Werte sind erlaubt? |
+    | Vollständigkeitsanforderung | Wie vollständig muss die Befüllung sein? |
+    | Prüfmethode | Wie wird die Einhaltung kontrolliert? |
+    | Verantwortlichkeit | Wer liefert und korrigiert die Information? |
+
+    Quelle: BIM 1, Vorlesung 05, Folie 23. Property Domain und Classification Domain erläutert Seite 12.
+
+??? punkt "Beispiel: Kostengruppe an Türen als vollständige Datenanforderung."
+    | Bestandteil | Festlegung |
+    | --- | --- |
+    | Zweck | Türen sollen für Türlisten, Kostenstrukturierung und gegebenenfalls eine Brandschutzvorprüfung auswertbar sein. |
+    | Objektbereich | Alle modellierten Türen im Architekturmodell |
+    | IFC-Entität | IfcDoor |
+    | Property | DIN276_Kostengruppe |
+    | Property Domain | Projektspezifisches Property Set oder auf den bSDD verweisende Eigenschaft |
+    | Classification Domain | DIN 276 |
+    | Vollständigkeit | Mindestens 90 % aller Türen enthalten eine gültige Kostengruppe. |
+    | Prüfkriterium | Fehlende, leere oder ungültige Werte gelten als Datenmangel. |
+    | Plausibilisierung | IfcDoor und PredefinedType passen zur Objektdefinition. |
+    | Akzeptanz | Das Modell wird angenommen, wenn der Mindestfüllgrad erreicht und die Werteliste eingehalten ist. |
+
+    Quelle: BIM 1, Vorlesung 05, Folien 24 und 29.
+
+??? punkt "Fünf typische Fehler machen eine Datenanforderung unprüfbar."
+    | Fehler | Beispiel und Folge |
+    | --- | --- |
+    | Zu allgemein | „Alle Bauteile müssen korrekt modelliert sein.“ Objektbereich und Kriterien fehlen. |
+    | Unklare Attribute | „Kosteninformation muss vorhanden sein.“ Attribut, Systematik und Werte bleiben offen. |
+    | Keine Domain | Das Attribut ist benannt, aber nicht definiert. Seine Bedeutung bleibt mehrdeutig. |
+    | Keine Klassifikationslogik | Werte werden eingetragen, aber keinem System zugeordnet. Eine einheitliche Auswertung ist nicht möglich. |
+    | Keine Prüfkriterien | Es ist nicht festgelegt, wann eine Lieferung angenommen wird. Die Qualität bleibt subjektiv. |
+
+    Quelle: BIM 1, Vorlesung 05, Folie 32.
+
+## Beispiel aus der Baupraxis: Anforderung ohne Prüfkriterium {data-zeit="75" data-art="Beispiel"}
 
 ??? punkt praxis "Praxisproblem: Die AIA fordern „georeferenzierte Modelle“, und jede Fachplanung liefert in einer anderen Lage."
     **Befund.** Das Architekturmodell liegt im Projektbasispunkt, das Tragwerksmodell im Ursprung der Landeskoordinaten. Beide Fachplanungen verweisen auf die AIA und halten ihre Lieferung für richtig.
@@ -164,7 +263,7 @@ quellen:
 ??? punkt "Eine prüfbare Anforderung nennt Bauteil, Merkmal, Wertebereich und Zeitpunkt."
     „Ab Leistungsphase 5 trägt jede Tür (IfcDoor) das Merkmal FireRating mit einem der Werte T30, T90 oder leer.“ Diesen Satz kann eine Software prüfen, zum Beispiel Solibri mit einer IDS oder Plannerly im Modul Verify. Seite 12 behandelt die Prüfung mit IDS.
 
-## Übung 06: Anforderungen ableiten und prüfbar formulieren {.uebung data-zeit="50" data-art="Übung" data-dauer="ca. 30 min, Partnerarbeit, Teil d am Rechner in Plannerly"}
+## Übung 06: Anforderungen ableiten und prüfbar formulieren {.uebung data-zeit="80" data-art="Übung" data-dauer="ca. 30 min, Partnerarbeit, Teil d am Rechner in Plannerly"}
 
 Die Übung prüft Lernziel 3.1.
 

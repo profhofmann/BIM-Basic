@@ -3,8 +3,8 @@ title: "Informationstiefe: LOIN, LOG, LOI und LOD"
 teil: B
 teil_titel: "Ziele, Anwendungsfälle und Informationsmanagement"
 seite: 9
-ue: 3
-foundation: {termin: 2, praesenz: 60, selbststudium: 35, hinweis: "Übung 09 auf ca. 45 min gekürzt"}
+ue: 4
+foundation: {termin: 2, praesenz: 60, selbststudium: 60, hinweis: "Übung 09 auf ca. 45 min gekürzt, Herleitung der Reifegrade im Selbststudium"}
 einleitung: >-
   Ein Bauteil braucht im Vorentwurf andere Informationen als in der Ausführungsplanung.
   Diese Einheit zeigt, wie Sie die erforderliche Informationstiefe je Anwendungsziel, Meilenstein und Akteur festlegen.
@@ -17,11 +17,17 @@ lernziele:
   - {lo: "3.1", text: "die Inhalte einer Modellierungsrichtlinie benennen."}
 ablauf:
   - {start: 0, dauer: 10, titel: Einstieg}
-  - {start: 10, dauer: 65, titel: Inhalt}
-  - {start: 75, dauer: 50, titel: Übung 09, art: uebung}
-  - {start: 125, dauer: 10, titel: Quiz}
-quiz_zeit: 125
+  - {start: 10, dauer: 85, titel: Inhalt}
+  - {start: 95, dauer: 50, titel: Übung 09, art: uebung}
+  - {start: 145, dauer: 10, titel: Quiz}
+quiz_zeit: 145
 quiz:
+  - frage: Müssen die Reifegrade für LoG und LoI eines Bauteils gleich sein?
+    antworten:
+      - {text: "Ja, LoG und LoI ergeben zusammen immer dieselbe Stufenzahl.", rueck: "Das gilt nur, wenn beide zu einem LOD zusammengefasst werden. Der Bedarf ist oft verschieden."}
+      - {text: "Nein, der Bedarf an Geometrie und an Information ist oft verschieden und wird getrennt festgelegt.", richtig: true, rueck: "Swiss BIM verzichtet deshalb auf einen gemeinsamen LOD (Deck 050, Folie 17)."}
+      - {text: "Nein, der LoI ist immer eine Stufe höher als der LoG.", rueck: "Eine solche Regel gibt es nicht."}
+      - {text: "Ja, sonst lässt sich das Modell nicht als IFC exportieren.", rueck: "Der Export hängt nicht vom Reifegrad ab."}
   - lo: "1.4"
     frage: Welche Aussage beschreibt LOIN zutreffend?
     antworten:
@@ -59,6 +65,7 @@ quiz:
       - {text: "Das Honorar der Fachplaner.", rueck: "Das Honorar regelt der Vertrag."}
       - {text: "Die BIM-Ziele des Auftraggebers.", rueck: "BIM-Ziele stehen in der AIA. Die Modellierungsrichtlinie setzt sie technisch um."}
 begriffe:
+  - {begriff: Reifegrad, text: "Stand, bis zu dem ein Bauteil geometrisch (LoG) und informativ (LoI) ausgearbeitet ist. In der Praxis auch Detaillierungsgrad."}
   - {begriff: LOIN, text: "Level of Information Need, deutsch Informationsbedarfstiefe. Nach DIN EN ISO 7817-1, 3.5, eine Vorgabe, die Umfang und Tiefe der Information definiert."}
   - {begriff: Anwendungsziel, text: "Zweck, für den eine Information bereitgestellt wird. Das Anwendungsziel entspricht dem Anwendungsfall nach Seite 05."}
   - {begriff: Gliederungsstruktur, text: "Aufteilung eines Projekts in Objekte, zum Beispiel in Bauteilklassen oder Räume. Sie legt fest, wofür eine LOIN-Angabe gilt."}
@@ -67,6 +74,7 @@ begriffe:
   - {begriff: LOI, text: "Level of Information. Praxisbezeichnung für die Alphanumerik-Komponente von LOIN, also Merkmale mit Werten."}
   - {begriff: Modellierungsrichtlinie, text: "Projektdokument mit Regeln, wie Bauteile modelliert, benannt, klassifiziert und Geschossen zugeordnet werden."}
 quellen:
+  - {text: "Deck 050 Reife- (Detaillierungs-)grade (Folien 4 bis 17, 25 bis 27) und Deck 060 (Folie 3)"}
   - {text: "DIN EN ISO 7817-1:2024-11: Bauwerksinformationsmodellierung – Informationsbedarfstiefe – Teil 1: Konzepte und Grundsätze (ISO 7817-1:2024), ersetzt DIN EN 17412-1:2021-06. Genutzt: Einleitung, Abschnitte 3.5, 5, 6 und 7, Bilder 1 und 8 als eigene Nachzeichnung", url: "https://www.dinmedia.de/de/norm/din-en-iso-7817-1/382382712"}
   - {text: "DIN Media: DIN EN 17412-1:2021-06, zurückgezogen, ersetzt durch DIN EN ISO 7817-1:2024-11", url: "https://www.dinmedia.de/en/standard/din-en-17412-1/327868247"}
   - {text: "BIMForum: Level of Development Specification 2013 (Nachdruck, mit Entstehungsgeschichte ab AIA E202-2008)", url: "https://bimforum.org/wp-content/uploads/2022/06/BIMForum_LOD_2013_reprint.pdf"}
@@ -137,7 +145,55 @@ quellen:
     | Alphanumerik | Identifikation über Raumnummer und Türnummer, Merkmale FireRating (z. B. T30), SelfClosing und IsExternal aus Pset_DoorCommon |
     | Dokumentation | keine zu diesem Meilenstein |
 
-## 2 LOG, LOI und LOD in der Praxis {data-zeit="35" data-art="Inhalt"}
+## 2 Reifegrade: LOG, LOI und LOD in der Praxis {data-zeit="35" data-art="Inhalt"}
+
+??? punkt "Der Reifegrad eines Bauteils beschreibt, wie weit es geometrisch und informativ ausgearbeitet ist."
+    Ein BIM-Modell hat zu Beginn keine Informationen. Es ist ein „weißer Raum“. Im Modell arbeiten Sie immer im Maßstab 1:1, deshalb tritt an die Stelle des Maßstabs der Detaillierungsgrad. Einen Maßstab für die Informationsdichte gibt es nach HOAI nicht. Er wurde und wird noch immer mit dem geometrischen Maßstab verbunden. Jeder Planer legt ihn eigenverantwortlich fest, oder der Auftraggeber gibt ihn vor (Deck 050, Folie 4).
+
+    Mit 2D-Plänen erbrachte ein Planer zeichnerische Leistungen. Mit BIM erbringt er zusätzlich Informationsleistungen im Modell. Deshalb muss festgelegt werden, was wann modelliert wird (Deck 050, Folie 6). Der Reifegrad beantwortet diese Frage je Bauteil. Er heißt in der Praxis auch Detaillierungsgrad. Für die Geometrie, die Information und die Koordination gibt es weltweit noch immer unterschiedliche Begriffe.
+
+??? punkt "Die Normen und Leitfäden verwenden unterschiedliche Begriffe für den Reifegrad."
+    | Grundlage | Begriff | Zusammensetzung | Blickrichtung |
+    | --- | --- | --- | --- |
+    | PAS 1192 (Vereinigtes Königreich) | LOD, Level of Detail | LOD = LOG + LOI | definiert den Input in das Modell |
+    | UNI 11337 (Italien) | LOD, Level of Definition | LOD = LOG + LOI | definiert den Input in das Modell |
+    | ISO 19650 | LOIN, Level of Information Need | Qualität, Quantität, Granularität | definiert den Output an Information |
+    | EN 17412-1, heute DIN EN ISO 7817-1 | Level of Information Need | Methode zur Festlegung von LOIN | Norm, um LOIN genauer zu definieren |
+    | AGC, Associated General Contractors of America, und BIMForum | LOD, Level of Development | Grad, wie weit die Geometrie eines Elements durchdacht ist | gibt Festlegungen der geometrischen und informativen Dichte je Bauteil |
+
+    Abkürzungen wie LOD und LOIN werden in der Branche allgemein verwendet. Sie sind aber nicht in jeder dieser Normen ausdrücklich erwähnt (Deck 050, Folien 7 und 11). Der wichtigste Unterschied liegt in der Blickrichtung: LOD beschreibt, was in das Modell hineinmodelliert wird. LOIN beschreibt, welche Information der Empfänger aus dem Modell benötigt.
+
+??? punkt "LOD setzt sich aus LoG, LoI und gegebenenfalls LoC zusammen."
+    | Kürzel | Bedeutung |
+    | --- | --- |
+    | LOD | Level of Definition oder Level of Development |
+    | LoG | Level of Geometry, Reifegrad der Geometrie |
+    | LoI | Level of Information, Reifegrad der alphanumerischen Information |
+    | LoC | Level of Coordination, Stand der Abstimmung mit den anderen Fachmodellen |
+
+    LoC ist in vielen Dokumentationen nicht Teil des LOD. Um im BIM-Prozess einen klaren Leistungsstand zu definieren, kann der LoC aber bedeutend sein (Deck 050, Folien 8 und 9).
+
+??? punkt "Wer den Reifegrad festlegen sollte, ist in Deutschland noch nicht abschließend geklärt."
+    Zuständig wären die Normungsausschüsse. Bisher wurde nur IFC mit der Zuordnung von Parametern zu den Bauteilen in die Normung aufgenommen, aber keine Aussage zu LOD. Was auch immer LOD in Deutschland künftig heißen wird, es sollte dringend Klarheit geschaffen werden (Deck 050, Folie 10). Einen Teil dieser Klarheit schafft seit 2024 DIN EN ISO 7817-1 mit der Methode für LOIN (Abschnitt 1). Einheitliche Stufen für LoG und LoI legt sie bewusst nicht fest.
+
+??? punkt "Die LoG-Stufen 100 bis 500 bauen aufeinander auf. Beispiel: Außenwand."
+    LoG-Anforderungen sind kumulativ. Für ein Element enthalten die Anforderungen jeder Stufe die Anforderungen aller niedrigeren Stufen (Deck 050, Folien 12 bis 14).
+
+    | Stufe | Bezeichnung | Definition |
+    | --- | --- | --- |
+    | LoG 100 | Konzeptionelle Darstellung | Das Element kann mit einem Symbol oder einer anderen allgemeinen Darstellung wiedergegeben werden, erfüllt aber nicht die Anforderungen von LoG 200. Informationen wie Kosten je Quadratmeter oder die Tonnage der Lüftungsanlage können aus anderen Elementen abgeleitet werden. |
+    | LoG 200 | Dimension und Größe maßgeblicher Bauteile | Das Element ist allgemein dargestellt, mit ungefährer Menge, Größe, Form, Lage und Ausrichtung. |
+    | LoG 300 | Ausschreibungsreife Angaben mit Spezifikation | Das Element ist so dargestellt, wie es entworfen wurde. Menge, Größe, Form, Lage und Ausrichtung lassen sich messen. |
+    | LoG 350 | Wie 300, mit anderen Teilmodellen koordiniert | Die Schnittstellen zu angrenzenden oder abhängigen Elementen sind abgestimmt. Die Vorgaben der AGC kennen die Stufe 350 nicht. |
+    | LoG 400 | Fabrikationsreife Ausführungsplanung | Das Element ist mit ausreichenden Details für Fertigung, Montage und Installation dargestellt. |
+    | LoG 500 | As-built, Dokumentation der ausgeführten Elemente | Das Element stellt einen bestehenden oder gebauten Zustand dar. Es entsteht durch Beobachtung, Prüfung vor Ort oder Interpolation. Die Genauigkeit wird angegeben oder dem Element beigefügt. |
+
+??? punkt "Swiss BIM kennt keine Stufe 350 und keinen zusammengefassten LOD."
+    Das Verständigungspapier der Schweizer Verbände Bauen digital Schweiz und buildingSMART Switzerland setzt die Koordination voraus, wie es in der Praxis üblich ist. Eine eigene Stufe 350 entfällt deshalb (Deck 050, Folie 16). Der Bedarf an Geometrie und an Information ist oft unterschiedlich. Swiss BIM legt LoG und LoI deshalb getrennt fest und verwendet keinen gemeinsamen LOD. Eine solche Tabelle wird zu Projektbeginn als Auftragsgrundlage erarbeitet, zum Beispiel als Teil der AIA (Deck 050, Folie 17).
+
+??? punkt "Die Reifegrade von LoG und LoI müssen nicht gleich sein."
+    Eine Tür kann geometrisch noch einfach dargestellt sein, also LoG 200, und schon Brandschutzklasse, Schallschutzklasse und Hersteller tragen, also einen hohen LoI. Umgekehrt kann eine Fassade geometrisch weit ausgearbeitet sein, während ihre Merkmale noch fehlen. Deshalb legen AIA und BAP LoG und LoI getrennt je Bauteil und Meilenstein fest. Die Frage gehört zu den Wiederholungsfragen in Deck 060, Folie 3.
+
 
 ??? punkt "Die Begriffe haben sich in mehreren Schritten von LOD zu LOIN entwickelt."
     Die Stufenzahlen stammen aus amerikanischen Vertragsmustern. Europäische Leitfäden haben Geometrie und Information später getrennt. Die Normung hat schließlich die Stufen aufgegeben und den Bedarf in den Mittelpunkt gestellt. Die Zeitleiste zeigt die wichtigsten Schritte.
@@ -200,13 +256,10 @@ quellen:
     | 300 | Größe, Form und Lage festgelegt | Lauf mit exakter Stufenanzahl und Laufbreite |
     | 400 | zusätzlich Angaben für Herstellung und Montage | Bewehrung, Auflager, Fugen |
 
-??? punkt "Neben LOG und LOI ist der Koordinationsstand eines Bauteils (LoC) bedeutend."
-    LoC steht für Level of Coordination. In vielen Dokumentationen ist der Koordinationsstand nicht Teil des LOD. Für einen klaren Leistungsstand im BIM-Prozess kann er aber bedeutend sein: Ein Bauteil ist erst dann belastbar, wenn es mit den anderen Fachmodellen abgestimmt ist (Deck 050, Folien 8 und 9). Die Stufe 350 des BIMForum greift diesen Gedanken auf. Das Schweizer Verständigungspapier kennt keine Stufe 350, weil es die Koordination voraussetzt (Deck 050, Folie 16).
-
 ??? punkt "Eine Stufenzahl beschreibt eine Detaillierungsstufe, aber keinen Informationsbedarf."
     Die Angabe „LOD 300“ sagt nicht, welche Merkmale eine Tür tragen muss. Zwei Büros lesen dieselbe Stufe deshalb unterschiedlich. Viele deutsche AIA verwenden trotzdem LOD-Stufen. Ergänzen Sie diese Stufen immer um eine LOIN-Angabe mit Merkmalliste je Anwendungsfall.
 
-## 3 Modellierungsrichtlinie und Unsicherheit {data-zeit="60" data-art="Inhalt"}
+## 3 Modellierungsrichtlinie und Unsicherheit {data-zeit="80" data-art="Inhalt"}
 
 ??? punkt "Die Modellierungsrichtlinie legt fest, wie ein Bauteil modelliert wird."
     Sie regelt Geschosszuordnung, Bauteilklasse, Benennung und Aufteilung von Bauteilen. Ein Beispiel ist die Regel, dass Wände geschossweise getrennt werden. Ohne diese Regel ergibt die Mengenermittlung je Geschoss falsche Werte.
@@ -236,7 +289,7 @@ quellen:
 
     **Abhilfe.** Der BAP ergänzt jede LOD-Angabe der AIA um eine LOIN-Tabelle je Anwendungsfall. Ein Testimport in NOVA AVA vor dem Meilenstein zeigt fehlende Merkmale rechtzeitig.
 
-## Übung 09: LOG bestimmen und LOIN festlegen {.uebung data-zeit="75" data-art="Übung" data-dauer="ca. 50 min, Einzelarbeit"}
+## Übung 09: LOG bestimmen und LOIN festlegen {.uebung data-zeit="95" data-art="Übung" data-dauer="ca. 50 min, Einzelarbeit"}
 
 Die Übung prüft die Lernziele 1.4 und 3.1. Für Teil c nutzen Sie Plannerly oder eine Tabellenkalkulation.
 
