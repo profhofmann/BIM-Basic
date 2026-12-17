@@ -213,11 +213,40 @@ def on_files(files, config):
         # Die Kurzform hat nur die begleitende Übung (projekt/foundation.md).
         weg += ["projekt/index.md", "projekt/bewertung.md"]
         weg += [f.src_uri for f in files if re.match(r"projekt/m\d-.*\.md$", f.src_uri)]
+    extra = config["extra"]
+    # Prüfungsvorbereitung (Teil F) erst nach Freigabe: extra.pruefung_frei: true
+    if not extra.get("pruefung_frei"):
+        weg += [f.src_uri for f in files if f.src_uri.startswith("f-pruefung/")]
+        extra["teile"] = [t for t in extra.get("teile") or [] if t.get("ordner") != "f-pruefung/"]
+    # Alte PDF-Ausdrucke (Seite und Übungsblatt) enthalten Musterlösungen und
+    # Prüfvermerke. Sie erscheinen nicht auf den Kursform-Websites.
+    weg += [f.src_uri for f in files if UNTERLAGEN_PDF.search(f.src_uri)]
     for name in weg:
         datei = files.get_file_from_path(name)
         if datei:
             files.remove(datei)
     return files
+
+
+UNTERLAGEN_PDF = re.compile(r"(^|/)unterlagen/[^/]*-(seite|uebungsblatt)\.pdf$")
+
+# Musterlösungen (Block ``??? punkt loesung``) erscheinen nicht auf den
+# Kursform-Websites, solange extra.loesungen_frei nicht gesetzt ist. Die
+# Gesamtfassung für Lehrende zeigt sie.
+LOESUNG = re.compile(r'(?m)^\?\?\?\+? punkt loesung\b.*\n(?:(?:[ \t]+.*|[ \t]*)\n)*')
+
+
+def _loesungen(markdown, page, config):
+    extra = config.get("extra") or {}
+    if not extra.get("kursform") or extra.get("loesungen_frei"):
+        return markdown
+    unterlagen = page.meta.get("unterlagen")
+    if isinstance(unterlagen, list):
+        page.meta["unterlagen"] = [
+            u for u in unterlagen
+            if not (isinstance(u, dict) and UNTERLAGEN_PDF.search(str(u.get("datei", ""))))
+        ]
+    return LOESUNG.sub('<p class="loesung-hinweis">Die Musterlösung folgt nach der Übung.</p>\n\n', markdown)
 
 
 # Interne Vermerke (Prüfvermerke, Planungshinweise) erscheinen nicht auf den
@@ -243,6 +272,7 @@ def _interne_vermerke(markdown, page, config):
 def on_page_markdown(markdown, page, config, files):
     markdown = _kursform(markdown, page, config)
     markdown = _interne_vermerke(markdown, page, config)
+    markdown = _loesungen(markdown, page, config)
     if "seite" in page.meta:
         nr = NUMMERN.get(_alte_nummer(page.meta), "")
         page.meta["nr"] = nr
