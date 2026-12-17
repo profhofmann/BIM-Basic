@@ -150,10 +150,10 @@ quellen:
 ??? punkt "Der Bauherr fragt nach Abschluss des Vorentwurfs, ob das Budget reicht."
     Für ein kleines Mehrfamilienhaus steht ein Budget fest. Der Vorentwurf liegt als Bauwerksmodell vor. Der Bauherr möchte wissen, ob die Baukonstruktion im Rahmen bleibt. Die Antwort soll in zwei Tagen vorliegen.
 
-??? punkt "Ohne Modell ermitteln Sie Mengen aus Plänen von Hand."
+??? punkt "Ohne Modell werden die Mengen aus Plänen von Hand ermittelt."
     Sie messen Wandlängen im Grundriss und multiplizieren mit Geschosshöhen. Öffnungen ziehen Sie einzeln ab. Ändert sich der Entwurf, beginnen Sie erneut. Fehler beim Abgreifen fallen selten auf.
 
-??? punkt "Mit Modell übernehmen Sie die Mengen aus den Bauteilen."
+??? punkt "Mit Modell werden die Mengen aus den Bauteilen übernommen."
     Jede Wand im Modell trägt Fläche und Volumen. Die AVA übernimmt diese Mengen und verknüpft sie mit Preisen. Ändert sich der Entwurf, aktualisieren Sie die Mengen durch einen neuen Import. Die Qualität des Ergebnisses hängt vollständig von der Qualität des Modells ab.
 
 ## Kostenermittlung als Anwendungsfall {data-zeit="10" data-art="Inhalt"}

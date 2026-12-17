@@ -204,7 +204,7 @@ quellen:
 
     **Abhilfe.** Der BAP legt Projektnullpunkt, Koordinatensystem, Höhenbezug und Nordrichtung fest. Jedes Fachmodell enthält am Projektnullpunkt einen kleinen Kontrollkörper. In der Exporteinstellung wählen alle Büros dieselbe Koordinatenbasis und prüfen die Lage vor dem ersten Austausch.
 
-??? punkt "Jeden Export prüfen Sie vor dem Versand im Viewer."
+??? punkt "Jeder Export wird vor dem Versand im Viewer geprüft."
     Prüfen Sie mindestens Version, Lage, Geschossstruktur und die Klassen der wichtigsten Bauteile. Ein kostenfreier Viewer wie Solibri Anywhere oder der Dalux-Viewer genügt dafür. Seite 12 zeigt die regelbasierte Prüfung.
 
 ??? punkt "Für den IFC-Austausch braucht es oft viel Erklärung."

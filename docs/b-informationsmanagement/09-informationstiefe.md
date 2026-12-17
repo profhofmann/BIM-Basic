@@ -91,7 +91,7 @@ quellen:
 ??? punkt "Ein Modell enthält die Informationen, die zu einem Zeitpunkt für einen Zweck nötig sind."
     Ein Wettbewerbsmodell zeigt eine Außenwand als einfachen Körper. Ein Ausführungsmodell zeigt dieselbe Wand mit Schichten und Anschlüssen. Beide Modelle sind für ihren Zweck richtig. Fehler entstehen, wenn ein Beteiligter vom Modell mehr erwartet, als vereinbart wurde.
 
-??? punkt "Im Modell arbeiten Sie immer im Maßstab 1:1. An die Stelle des Maßstabs tritt die Detaillierung."
+??? punkt "Das Modell entsteht immer im Maßstab 1:1. An die Stelle des Maßstabs tritt die Detaillierung."
     Ein Modell enthält am Anfang keine Informationen, es ist ein „weißer Raum“. In der 2D-Planung bestimmte der Maßstab, wie viel ein Plan zeigt. Einen Maßstab für die Informationsdichte gibt es nach HOAI nicht. Er wurde mit dem geometrischen Maßstab verbunden und vom Planer selbst festgelegt oder vom Auftraggeber vorgegeben. Für die Detaillierung von Geometrie, Information und Koordination gibt es weltweit noch unterschiedliche Begriffe (Deck 050, Folie 4).
 
 ??? punkt "Zu wenig Information verhindert eine Auswertung, zu viel Information kostet Planungszeit."
@@ -370,7 +370,7 @@ quellen:
 ??? punkt "Ein Bauteil wird nur so genau dargestellt, wie die Planung entschieden ist."
     Ein hoch detailliertes Bauteil erweckt den Eindruck einer festgelegten Planung. Wenn der Wandaufbau noch offen ist, sollte die Wand keine Schichten zeigen. Andernfalls übernehmen Beteiligte Annahmen als feste Planung.
 
-??? punkt "Die Unsicherheit eines Bauteils kennzeichnen Sie im Modell als Merkmal."
+??? punkt "Die Unsicherheit eines Bauteils wird im Modell als Merkmal gekennzeichnet."
     DIN EN ISO 7817-1 verlangt in Abschnitt 6.1, dass Status, Toleranz, Genauigkeit und Zuverlässigkeit über Metadaten verwaltet werden. Manche Projekte verwenden dafür ein Merkmal „Planungsstand“ mit den Werten „Annahme“ und „abgestimmt“. Der Empfänger erkennt damit, welchen Werten er vertrauen kann. Die Regel gehört in die Modellierungsrichtlinie.
 
 ??? punkt "In der Praxis bleibt oft unklar, wie tief modelliert wird."

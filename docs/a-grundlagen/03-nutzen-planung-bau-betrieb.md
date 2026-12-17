@@ -80,7 +80,7 @@ quellen:
 
 Auf der Baustelle einer Grundschule passt ein Lüftungskanal nicht unter einen Unterzug im 1. Obergeschoss. Der Lüftungsbauer meldet den Konflikt am Montag. Bis zur Lösung stehen zwei Monteure drei Tage still.
 
-??? punkt "Notieren Sie, wer im Projekt den Konflikt am frühesten hätte erkennen können."
+??? punkt "Arbeitsauftrag: notieren, wer im Projekt den Konflikt am frühesten hätte erkennen können."
     Die TGA-Planung kannte die Kanalhöhe. Die Tragwerksplanung kannte die Unterzughöhe. Niemand hat beide Informationen zusammengeführt und geprüft.
 
 ??? punkt "Der Konflikt ist eine Folge des Informationsmanagements, kein Fehler einer einzelnen Fachplanung."

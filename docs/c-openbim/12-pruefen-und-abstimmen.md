@@ -231,7 +231,7 @@ quellen:
 
     Merksatz: Das IDM beschreibt den Prozess, der bSDD definiert die Sprache, die IDS formuliert die Prüfanforderung, IFC transportiert die Daten (BIM 1, Vorlesung 05, Folie 22).
 
-??? punkt "In den Übungen nutzen Sie den bSDD zum Nachschlagen."
+??? punkt "In den Übungen dient der bSDD zum Nachschlagen."
     Sie suchen auf der Website des bSDD nach einem Merkmal wie ThermalTransmittance. Sie lesen Definition, Einheit und Datentyp ab. Diese Angaben übernehmen Sie in Ihre Anforderung.
 
 ## 3 Modellkoordination und Prüfprozess {data-zeit="55" data-art="Inhalt"}

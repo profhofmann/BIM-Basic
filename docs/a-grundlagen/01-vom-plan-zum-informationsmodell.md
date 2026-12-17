@@ -108,12 +108,12 @@ quellen:
 
 Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechungsräume im 2. Obergeschoss. Ihnen liegt der Grundriss als PDF vor. Außerdem liegt dasselbe Geschoss als Bauwerksinformationsmodell, kurz Modell, vor.
 
-??? punkt "Im PDF lesen Sie jeden Flächenstempel einzeln ab und addieren von Hand."
+??? punkt "Im PDF wird jeder Flächenstempel einzeln abgelesen und von Hand addiert."
     Sie suchen im Plan die Räume mit der Bezeichnung Besprechung. Sie lesen zwei Flächenstempel ab und addieren die Werte. Ob die Stempel zum aktuellen Planstand passen, erkennen Sie am PDF nicht.
 
     ![Grundriss des 2. Obergeschosses mit neun Räumen und Flächenstempeln. Die zwei Besprechungsräume sind hervorgehoben.](abb/01-grundriss.svg){.abb}
 
-??? punkt "Im Modell filtern Sie die Räume nach ihrer Nutzung und lesen die Summe ab."
+??? punkt "Im Modell werden die Räume nach ihrer Nutzung gefiltert und die Summe abgelesen."
     Jeder Raum ist im Modell ein Objekt mit den Eigenschaften Nummer, Nutzung und Fläche. Die Software filtert die Raumliste nach der Nutzung Besprechung und bildet die Summe.
 
     | Nummer | Nutzung | Fläche |

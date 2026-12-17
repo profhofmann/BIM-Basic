@@ -298,7 +298,7 @@ quellen:
 ??? punkt "Die Prüfung besteht aus Auswahlfragen mit einer richtigen Antwort."
     Die Prüfung wird online über die Plattform von buildingSMART abgelegt. Fragenzahl, Bearbeitungszeit und Bestehensgrenze legt der jeweilige Prüfungsanbieter fest <span class="pruefen">zu prüfen, aktuelle Angaben von buildingSMART Deutschland oder ByAK</span>. Eine nicht bestandene Prüfung kann nach Angaben einzelner Anbieter nur mit einem neuen Prüfungszugang wiederholt werden <span class="pruefen">zu prüfen</span>.
 
-??? punkt "Lesen Sie jede Frage zweimal und achten Sie auf Verneinungen."
+??? punkt "Jede Frage zweimal lesen und auf Verneinungen achten."
     Viele Fragen enthalten Formulierungen wie „Welche Aussage trifft nicht zu?“. Streichen Sie zuerst die Antworten, die sicher falsch sind. Bleiben zwei Antworten übrig, wählen Sie die Antwort, die dem Wortlaut der Norm am nächsten kommt. Begriffe wie PIM, AIM, AIA und BAP verwenden die Prüfungsfragen in der Bedeutung des LOF.
 
 ## Übung 17: Probeprüfung {.uebung data-zeit="15" data-art="Übung" data-dauer="ca. 50 min, Einzelarbeit, ohne Unterlagen"}
@@ -368,7 +368,7 @@ quellen:
     | Ab wann will der Bund alle Projekte nach Masterplan BIM, Level 1, durchführen? | 13 |
     | Welche Arten der Visualisierung lassen sich aus dem 3D-Modell ableiten? | 15 |
 
-??? punkt "Eine Wiederholungsübung prüft, ob Sie Detaillierungsstufen am Bild erkennen."
+??? punkt "Eine Wiederholungsübung prüft das Erkennen von Detaillierungsstufen am Bild."
     Deck 999 enthält auf den Folien 5 bis 12 eine Übung zur Feststellung der Detaillierungsstufe. Die Folien zeigen eine Mauerwerkswand mit Öffnung, einen Stahlbetonträger und eine Stütze, jeweils in vier Ausarbeitungen. Sie ordnen jede Darstellung einer der Stufen LOD 100, LOD 200, LOD 350 oder LOD 400 zu. Begründen Sie jede Zuordnung mit dem, was das Bauteil an Geometrie und Information zeigt. Seite 09 erklärt die Stufen und ihre Ablösung durch LOIN nach DIN EN ISO 7817-1.
 
 ??? punkt "Die Übung am Beispielprojekt verbindet die Lernziele mit einem durchgehenden Fall."

@@ -87,7 +87,7 @@ quellen:
 
 Ein Bürogebäude wird nach drei Jahren Planung und Bau an den Bauherrn übergeben. Der Bauherr erhält ein Bauwerksmodell, 400 Pläne als PDF, ein Raumbuch, die Wartungsanleitungen der Lüftungsanlage und einen Ordner mit Abnahmeprotokollen.
 
-??? punkt "Notieren Sie, welche dieser Bestandteile Sie zum Modell zählen."
+??? punkt "Arbeitsauftrag: notieren, welche dieser Bestandteile zum Modell zählen."
     Die meisten Studierenden nennen nur das Bauwerksmodell. Die Pläne, das Raumbuch und die Protokolle gelten als Beiwerk. Diese Einheit zeigt, dass ISO 19650 alle Bestandteile zu einem Informationsmodell zählt.
 
 ??? punkt "Ein Informationsmodell ist mehr als ein 3D-Modell."

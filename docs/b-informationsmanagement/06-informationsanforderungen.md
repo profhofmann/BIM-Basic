@@ -226,7 +226,7 @@ quellen:
 
     Quelle: BIM-Handbuch, Arbeitshilfe Muster-AIA, BIM für Bundesbauten, herausgegeben von Bundesministerien und Bundesbau. <span class="pruefen">Ausgabe und Jahr zu prüfen</span>
 
-??? punkt "Eine gute AIA erkennen Sie an fünf Kriterien."
+??? punkt "Eine gute AIA ist an fünf Kriterien zu erkennen."
     BIM 1, Vorlesung 04, Folien 15 und 16, untersucht die AIA eines Berufsschulzentrums als Fallbeispiel. Die AIA enthält BIM-Ziele in drei Phasen (Planung, Ausführung, Betrieb), Anwendungsfälle in den Stufen Basis und Erweitert mit AwF-Nummern, eine Rollenmatrix (Informationsmanagement, BIM-Management, BIM-Gesamtkoordination, BIM-Fachkoordination, BIM-Autor), eine LOIN-Tabelle mit Level 100 bis 500 als Anhang sowie CDE-Statuslogik, Data Drops und Lieferzeitpunkte. Kritisch fällt auf: Die Organisationsziele sind benannt, aber nicht alle prüfbar formuliert. Die Hierarchie von OIR über AIR zu PIR ist im Dokument nicht ausdrücklich sichtbar. Die Liste der Anwendungsfälle zeigt Breite, aber ohne vollständige Informationsanforderungen. Der LOIN steht im Anhang, die Rückbindung an die Anwendungsfälle ist offen.
 
     | Kriterium | Gutes Beispiel | Typisch schwach |
