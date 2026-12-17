@@ -307,13 +307,15 @@ Der Bauherr eines Bürogebäudes fragt nach der Nettoraumfläche aller Besprechu
 
     Die Säulen fassen die vier Bausteine aus Deck 010, Folie 49, zusammen. Die Kollaboration steckt in der Säule Methodik, das Bauwerksinformationsmodell ist Gegenstand des Informationsaustauschs.
 
-??? punkt "Sechs Thesen beschreiben, was die BIM-Methode für Planungsbüros bedeutet."
-    1. Building Information Modeling ist eine Methode und keine Software. Die Einführung, Umsetzung und Förderung von BIM ist daher keine IT-Aufgabe, sondern eine Managementaufgabe.
-    2. Die BIM-Methode lässt sich unabhängig vom Projektvolumen anwenden. Sie ist daher in absehbarer Zeit für die meisten Architekten und Ingenieure relevant, die an der Planung beteiligt sind.
-    3. Die Anwendung der BIM-Methode bei originären Planungsleistungen ist keine Zusatzleistung. Sie ist eine Grundsatzentscheidung für eine bestimmte Planungsmethode mit weitreichenden Folgen.
-    4. Die BIM-Methode enthält neue, zusätzliche Leistungen, zum Beispiel die BIM-Koordination des Planungsteams zur kollisionsfreien Planung. Diese Leistungen weichen von den traditionellen Leistungsbildern ab. Sie schaffen einen erheblichen Mehrwert im Projekt und erhöhen die Einflussnahme derjenigen, die diese Aufgabe übernehmen.
-    5. Die BIM-Methode erzwingt eine neue Bewertung der Aufwandsverteilung zwischen den Fachdisziplinen im Planungsteam und zwischen den Leistungsphasen.
-    6. Die Anwendung der BIM-Methode erfordert neue Vertrags- und Vergütungsregelungen. Die HOAI bildet Planungsleistungen nach der BIM-Methode nicht ab. Seite 07a behandelt die rechtlichen Aspekte.
+??? punkt "Sechs Thesen zur BIM-Methode im Planungsbüro"
+    <ol class="thesen">
+    <li><strong>Methode, keine Software</strong><span>Building Information Modeling ist eine Methode und keine Software. Die Einführung, Umsetzung und Förderung von BIM ist daher keine IT-Aufgabe, sondern eine Managementaufgabe.</span></li>
+    <li><strong>Unabhängig vom Projektvolumen</strong><span>Die BIM-Methode lässt sich unabhängig vom Projektvolumen anwenden. Sie ist daher in absehbarer Zeit für die meisten Architekten und Ingenieure relevant, die an der Planung beteiligt sind.</span></li>
+    <li><strong>Keine Zusatzleistung</strong><span>Die Anwendung der BIM-Methode bei originären Planungsleistungen ist keine Zusatzleistung. Sie ist eine Grundsatzentscheidung für eine bestimmte Planungsmethode mit weitreichenden Folgen.</span></li>
+    <li><strong>Neue Leistungen</strong><span>Die BIM-Methode enthält neue, zusätzliche Leistungen, zum Beispiel die BIM-Koordination des Planungsteams zur kollisionsfreien Planung. Diese Leistungen weichen von den traditionellen Leistungsbildern ab. Sie schaffen einen erheblichen Mehrwert im Projekt und erhöhen die Einflussnahme derjenigen, die diese Aufgabe übernehmen.</span></li>
+    <li><strong>Neue Aufwandsverteilung</strong><span>Die BIM-Methode erzwingt eine neue Bewertung der Aufwandsverteilung zwischen den Fachdisziplinen im Planungsteam und zwischen den Leistungsphasen.</span></li>
+    <li><strong>Neue Verträge und Vergütung</strong><span>Die Anwendung der BIM-Methode erfordert neue Vertrags- und Vergütungsregelungen. Die HOAI bildet Planungsleistungen nach der BIM-Methode nicht ab. Seite 07a behandelt die rechtlichen Aspekte.</span></li>
+    </ol>
 
 ??? punkt "VDI/BS-MT 2552 Blatt 8.1 beschreibt BIM als System aus fünf BIM-Faktoren."
     Die Richtlinie legt fest, welche Basiskenntnisse eine Person für die Arbeit mit BIM benötigt. Sie bezieht alle Basiskenntnisse auf fünf BIM-Faktoren: Menschen, Prozesse, Daten, Technologie und Rahmenbedingungen. Die Faktoren wirken aufeinander und auf das Umfeld eines Projekts. Ein BIM-Faktor ist damit ein Bereich, den ein Projekt oder ein Unternehmen gestalten muss, damit die Methode funktioniert.
