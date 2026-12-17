@@ -43,7 +43,7 @@
 {% if ist_start %}
 <section class="buehne" aria-labelledby="buehne-titel">
   <p class="etikett">{% if fest == 'kurz' %}Drei Termine · {% elif fest == 'lang' %}Ein Semester · {% endif %}{{ config.extra.untertitel|e }} · THWS</p>
-  <h1 id="buehne-titel">Finden Sie den Fehler, <mark>bevor ihn die Baustelle findet.</mark></h1>
+  <h1 id="buehne-titel">Den Fehler finden, <mark>bevor ihn die Baustelle findet.</mark></h1>
   <div class="buehne-raster">
     <div class="buehne-text">
       <p class="buehne-lead">Im Modell kostet eine Kollision einen Kommentar. Auf der Baustelle kostet sie eine Kernbohrung und einen Nachtrag. Der Kurs zeigt in {{ themen|length }} Themenseiten, wie ein Projekt seine Informationen plant und prüft.</p>
@@ -64,7 +64,7 @@
       <div class="bcf" aria-hidden="true">
         <p class="bcf-kopf"><span>BCF · Thema 001</span><span class="warn">offen</span></p>
         <p class="bcf-titel">Lüftungskanal schneidet Unterzug in Achse C</p>
-        <p class="bcf-fuss">Zugewiesen an: Sie</p>
+        <p class="bcf-fuss">Zugewiesen an: TGA</p>
       </div>
     </figure>
   </div>
@@ -94,7 +94,7 @@
     {% if m.lernziele %}
     <div class="pruefregeln" data-pruefregeln="{{ page.file.src_uri|e }}">
       <p class="fenster-kopf"><span>Lernziele als Prüfregeln</span><span data-pruef-stand>{{ m.lernziele|length }} Regeln</span></p>
-      <p class="pr-titel">Nach dieser Einheit können Sie</p>
+      <p class="pr-titel">Am Ende dieser Einheit</p>
       <ul>
         {% for z in m.lernziele %}<li><label><input type="checkbox"><span>{{ z.text|e }}{% if z.lo %} <span class="lo">LO {{ z.lo|e }}</span>{% endif %}</span></label></li>{% endfor %}
       </ul>

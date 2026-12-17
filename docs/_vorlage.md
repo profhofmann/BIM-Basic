@@ -64,7 +64,8 @@ quellen:
 ```
 
 - `seite` macht die Datei zur Themenseite. Seiten ohne `seite` erscheinen als einfache Textseite.
-- Der Text eines Lernziels ergänzt den Satz „Nach dieser Einheit können Sie …“. Das Feld `lo` nennt das Lernziel der buildingSMART Foundation und darf fehlen.
+- Der Text eines Lernziels steht im Infinitiv unter der Zeile „Am Ende dieser Einheit“ (Beispiel: „die vier Bausteine der BIM-Definition erklären“).
+- Überschriften, Seitentitel und Beschriftungen enthalten keine persönliche Ansprache („Den Fehler finden“ statt „Finden Sie den Fehler“). Die Anrede „Sie“ steht nur im Fließtext und in Aufgaben. Das Feld `lo` nennt das Lernziel der buildingSMART Foundation und darf fehlen.
 - Die Summe der Dauern im Ablauf entspricht `ue` mal 45 Minuten.
 - Zeitangaben stehen nur im 5-Minuten-Raster und mit „ca.“. Die Website zeigt keine Startminuten. Teilaufgaben einer Übung erhalten keine eigene Zeit, nur die Übung als Ganzes in `data-dauer`.
 - `foundation` nennt Termin, Präsenz- und Selbststudienzeit in der Foundation im 5-Minuten-Raster oder `freiwillig: true`.
