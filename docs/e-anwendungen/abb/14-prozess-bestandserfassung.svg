@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 146" font-size="14">
+<g class="schritt">
+<rect class="z-linie f-papier" x="6" y="34" width="150" height="64"/>
+<text class="z-fett" x="81.0" y="61" text-anchor="middle">Zweck</text>
+<text class="z-klein" x="81.0" y="80" text-anchor="middle" font-size="12">Genauigkeit festlegen</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="158" y1="66.0" x2="176" y2="66.0"/><path class="z-linie f-tusche" d="M176 62.0 L182 66.0 L176 70.0 Z"/>
+<rect class="z-linie f-hauch" x="182" y="34" width="150" height="64"/>
+<text class="z-fett" x="257.0" y="61" text-anchor="middle">Scan vor Ort</text>
+<text class="z-klein" x="257.0" y="80" text-anchor="middle" font-size="12">mehrere Standpunkte</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="334" y1="66.0" x2="352" y2="66.0"/><path class="z-linie f-tusche" d="M352 62.0 L358 66.0 L352 70.0 Z"/>
+<rect class="z-linie f-hauch" x="358" y="34" width="150" height="64"/>
+<text class="z-fett" x="433.0" y="61" text-anchor="middle">Registrierung</text>
+<text class="z-klein" x="433.0" y="80" text-anchor="middle" font-size="12">Punktwolke E57</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="510" y1="66.0" x2="528" y2="66.0"/><path class="z-linie f-tusche" d="M528 62.0 L534 66.0 L528 70.0 Z"/>
+<rect class="z-linie f-hauch" x="534" y="34" width="150" height="64"/>
+<text class="z-fett" x="609.0" y="61" text-anchor="middle">Einfügen</text>
+<text class="z-klein" x="609.0" y="80" text-anchor="middle" font-size="12">in Revit (RCP)</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="686" y1="66.0" x2="704" y2="66.0"/><path class="z-linie f-tusche" d="M704 62.0 L710 66.0 L704 70.0 Z"/>
+<rect class="z-linie f-rot-hell" x="710" y="34" width="150" height="64"/>
+<text class="z-fett" x="785.0" y="61" text-anchor="middle">Bestandsmodell</text>
+<text class="z-klein" x="785.0" y="80" text-anchor="middle" font-size="12">Interpretation</text>
+</g>
+<line class="z-rot" stroke-width="2" x1="182" y1="114" x2="684" y2="114" style="stroke:var(--signal)"/>
+<text class="z-rot-t" x="433.0" y="134" text-anchor="middle" font-size="13">Messung</text>
+<line stroke-width="2" x1="710" y1="114" x2="860" y2="114" style="stroke:var(--signal)"/>
+<text class="z-rot-t" x="785.0" y="134" text-anchor="middle" font-size="13">Modellierung</text>
+</svg>

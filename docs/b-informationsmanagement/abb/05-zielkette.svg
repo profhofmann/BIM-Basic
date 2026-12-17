@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" font-size="14">
+<g class="schritt">
+<rect class="z-linie f-papier" x="10" y="30" width="200" height="60"/>
+<text class="z-fett" x="110" y="56" text-anchor="middle">Organisationsziel</text>
+<text class="z-klein" x="110" y="76" text-anchor="middle">Warum?</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="210" y1="60" x2="246" y2="60"/>
+<polygon class="f-tusche" points="254,60 244,55 244,65"/>
+<rect class="z-linie f-papier" x="256" y="30" width="200" height="60"/>
+<text class="z-fett" x="356" y="56" text-anchor="middle">BIM-Ziel</text>
+<text class="z-klein" x="356" y="76" text-anchor="middle">Welcher Sollzustand?</text>
+<rect class="z-rot f-rot-hell" x="276" y="110" width="160" height="40"/>
+<text class="z-fett z-rot-t" x="356" y="135" text-anchor="middle">KPI: messbar</text>
+<line class="z-rot" x1="356" y1="90" x2="356" y2="110"/>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="456" y1="60" x2="492" y2="60"/>
+<polygon class="f-tusche" points="500,60 490,55 490,65"/>
+<rect class="z-linie f-papier" x="502" y="30" width="200" height="60"/>
+<text class="z-fett" x="602" y="56" text-anchor="middle">Anwendungsfall</text>
+<text class="z-klein" x="602" y="76" text-anchor="middle">Wie?</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="702" y1="60" x2="738" y2="60"/>
+<polygon class="f-tusche" points="746,60 736,55 736,65"/>
+<rect class="z-linie f-papier" x="748" y="30" width="200" height="60"/>
+<text class="z-fett" x="848" y="56" text-anchor="middle">Informationsanforderung</text>
+<text class="z-klein" x="848" y="76" text-anchor="middle">Was, wann, von wem?</text>
+</g>
+</svg>

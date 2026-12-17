@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="13" viewBox="0 0 560 300">
+<g class="schritt"><polygon points="160,20 198,85 122,85" class="z-linie f-rot-hell"/><line x1="185" y1="52" x2="332" y2="52" class="z-hilfs"/><text x="340" y="50" class="z-fett">Kollaboration</text><text x="340" y="66" font-size="11.5" class="z-klein">gemeinsam Lösungen entwickeln</text></g>
+<g class="schritt"><polygon points="122,85 198,85 235,150 85,150" class="z-linie f-1"/><line x1="222" y1="118" x2="332" y2="118" class="z-hilfs"/><text x="340" y="114" class="z-fett">Kooperation</text><text x="340" y="132" font-size="11.5" class="z-klein">Ziel gemeinsam, Aufgaben geteilt</text></g>
+<g class="schritt"><polygon points="85,150 235,150 272,215 48,215" class="z-linie f-2"/><line x1="260" y1="182" x2="332" y2="182" class="z-hilfs"/><text x="340" y="180" class="z-fett">Koordination</text><text x="340" y="196" font-size="11.5" class="z-klein">Ergebnisse abstimmen</text></g>
+<g class="schritt"><polygon points="48,215 272,215 310,280 10,280" class="z-linie f-3"/><line x1="297" y1="248" x2="332" y2="248" class="z-hilfs"/><text x="340" y="244" class="z-fett">Kommunikation</text><text x="340" y="262" font-size="11.5" class="z-klein">Informationen austauschen</text></g>
+<text x="160" y="296" text-anchor="middle" font-size="11" class="z-klein">Jede Stufe setzt die darunterliegenden voraus.</text>
+</svg>

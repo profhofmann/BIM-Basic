@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 150" font-size="14">
+<g class="schritt">
+<rect class="z-linie f-papier" x="6" y="34" width="150" height="64"/>
+<text class="z-fett" x="81.0" y="61" text-anchor="middle">AIA und BAP</text>
+<text class="z-klein" x="81.0" y="80" text-anchor="middle" font-size="12">Eigenschaften</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="158" y1="66.0" x2="176" y2="66.0"/><path class="z-linie f-tusche" d="M176 62.0 L182 66.0 L176 70.0 Z"/>
+<rect class="z-linie f-hauch" x="182" y="34" width="150" height="64"/>
+<text class="z-fett" x="257.0" y="61" text-anchor="middle">Modell</text>
+<text class="z-klein" x="257.0" y="80" text-anchor="middle" font-size="12">IFC mit Mengen</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="334" y1="66.0" x2="352" y2="66.0"/><path class="z-linie f-tusche" d="M352 62.0 L358 66.0 L352 70.0 Z"/>
+<rect class="z-linie f-rot-hell" x="358" y="34" width="150" height="64"/>
+<text class="z-fett" x="433.0" y="61" text-anchor="middle">Prüfung</text>
+<text class="z-klein" x="433.0" y="80" text-anchor="middle" font-size="12">Solibri</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="510" y1="66.0" x2="528" y2="66.0"/><path class="z-linie f-tusche" d="M528 62.0 L534 66.0 L528 70.0 Z"/>
+<rect class="z-linie f-hauch" x="534" y="34" width="150" height="64"/>
+<text class="z-fett" x="609.0" y="61" text-anchor="middle">Zuordnung</text>
+<text class="z-klein" x="609.0" y="80" text-anchor="middle" font-size="12">NOVA AVA</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="686" y1="66.0" x2="704" y2="66.0"/><path class="z-linie f-tusche" d="M704 62.0 L710 66.0 L704 70.0 Z"/>
+<rect class="z-linie f-hauch" x="710" y="34" width="150" height="64"/>
+<text class="z-fett" x="785.0" y="61" text-anchor="middle">DIN 276</text>
+<text class="z-klein" x="785.0" y="80" text-anchor="middle" font-size="12">Kostenschätzung</text>
+</g>
+<g class="schritt"><path class="z-linie" style="stroke:var(--signal-d)" d="M433.0 98 V118 H257.0 V104"/><path style="fill:var(--signal-d)" d="M253.0 106 L257.0 98 L261.0 106 Z"/>
+<text class="z-rot-t" x="345.0" y="138" text-anchor="middle" font-size="13">Mängel im Modell beheben, nicht in der AVA</text></g>
+</svg>

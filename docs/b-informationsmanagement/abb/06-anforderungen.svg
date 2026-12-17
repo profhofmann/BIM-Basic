@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-size="14">
+<rect class="z-linie f-papier" x="380" y="10" width="200" height="50"/>
+<text class="z-fett" x="480" y="32" text-anchor="middle">OIR</text>
+<text class="z-klein" x="480" y="50" text-anchor="middle">Organisation</text>
+<rect class="z-linie f-papier" x="150" y="110" width="200" height="50"/>
+<text class="z-fett" x="250" y="132" text-anchor="middle">AIR</text>
+<text class="z-klein" x="250" y="150" text-anchor="middle">Betrieb des Assets</text>
+<rect class="z-linie f-papier" x="610" y="110" width="200" height="50"/>
+<text class="z-fett" x="710" y="132" text-anchor="middle">PIR</text>
+<text class="z-klein" x="710" y="150" text-anchor="middle">Entscheidungen im Projekt</text>
+<rect class="z-linie f-papier" x="380" y="190" width="200" height="50"/>
+<text class="z-fett" x="480" y="212" text-anchor="middle">EIR (in Deutschland AIA)</text>
+<text class="z-klein" x="480" y="230" text-anchor="middle">je Auftrag und Austausch</text>
+<rect class="z-linie f-hauch" x="10" y="190" width="160" height="50"/>
+<text class="z-fett" x="90" y="220" text-anchor="middle">AIM</text>
+<rect class="z-linie f-hauch" x="790" y="190" width="160" height="50"/>
+<text class="z-fett" x="870" y="220" text-anchor="middle">PIM</text>
+<line class="z-linie" x1="440" y1="60" x2="300" y2="106"/>
+<line class="z-linie" x1="520" y1="60" x2="660" y2="106"/>
+<line class="z-linie" x1="200" y1="160" x2="130" y2="186"/>
+<text class="z-klein" x="174" y="184">bestimmen</text>
+<g class="schritt">
+<line class="z-rot" x1="300" y1="160" x2="420" y2="186"/>
+<text class="z-klein z-rot-t" x="372" y="168">Betriebsdaten als</text>
+<text class="z-klein z-rot-t" x="372" y="182">Lieferung fordern</text>
+</g>
+<line class="z-linie" x1="660" y1="160" x2="540" y2="186"/>
+<line class="z-linie" x1="580" y1="215" x2="786" y2="215"/>
+<text class="z-klein" x="683" y="208" text-anchor="middle">bestimmen</text>
+<g class="schritt">
+<path class="z-strich" d="M870 240 C 870 290, 90 290, 90 244" fill="none"/>
+<text class="z-klein" x="480" y="294" text-anchor="middle">Übergabe: festgelegter Teil des PIM fließt in das AIM</text>
+</g>
+</svg>

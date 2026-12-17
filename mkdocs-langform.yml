@@ -1,0 +1,7 @@
+# Langform (Semester, BIM 1). Bauen: mkdocs build -f mkdocs-langform.yml
+INHERIT: mkdocs.yml
+site_name: BIM 1
+site_dir: site-langform
+extra:
+  kursform: lang
+  kursname: BIM 1

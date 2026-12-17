@@ -1,0 +1,9 @@
+Nr;Aufgabe oder Lieferung;AG;BIM-M AG;GK;ARC;TWP;TGA
+1;BAP fortschreiben;I;C;R;C;C;C
+2;Architekturmodell LPH 5;;;C;A, R;;
+3;Tragwerksmodell LPH 5;;;A;A, R;;
+4;TGA-Modell LPH 5;;;C;;;R
+5;Eigenprüfung TWP gegen IDS;;;I;;;
+6;Kollisionsprüfung;;I;A, R;C;C;C
+7;Übergabemodell autorisieren;I;I;;C;C;C
+8;Übergabemodell abnehmen;A;R;I;;;

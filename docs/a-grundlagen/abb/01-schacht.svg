@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-size="14">
+<rect class="z-linie f-papier" x="10" y="10" width="500" height="250"/>
+<rect class="f-1" x="10" y="150" width="500" height="40"/>
+<line class="z-strich" x1="10" y1="150" x2="510" y2="150"/>
+<line class="z-strich" x1="10" y1="190" x2="510" y2="190"/>
+<text x="24" y="175">Unterzug 40/60</text>
+<text class="z-klein" x="24" y="34" font-size="13">Deckenaufsicht, Ebene +2</text>
+<rect class="z-strich f-papier" x="250" y="55" width="80" height="60"/>
+<text class="z-klein" x="340" y="80" font-size="13">Schacht alt</text>
+<text class="z-klein" x="340" y="97" font-size="13">80/60</text>
+<rect class="z-rot" x="250" y="115" width="80" height="60" fill="none"/>
+<line class="z-rot" x1="250" y1="115" x2="330" y2="175" stroke-width="1"/>
+<line class="z-rot" x1="330" y1="115" x2="250" y2="175" stroke-width="1"/>
+<text class="z-rot-t" x="340" y="136">Schacht neu</text>
+<line class="z-duenn" x1="225" y1="55" x2="225" y2="115"/>
+<line class="z-duenn" x1="219" y1="55" x2="231" y2="55"/>
+<line class="z-duenn" x1="219" y1="115" x2="231" y2="115"/>
+<text x="216" y="90" text-anchor="end">60</text>
+</svg>

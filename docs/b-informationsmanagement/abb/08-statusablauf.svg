@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" font-size="14">
+<rect class="z-linie f-papier" x="10" y="60" width="170" height="60"/>
+<text class="z-fett" x="95" y="86" text-anchor="middle">In Bearbeitung</text>
+<text class="z-klein" x="95" y="106" text-anchor="middle">nur eigenes Teilteam</text>
+<rect class="z-linie f-papier" x="270" y="60" width="170" height="60"/>
+<text class="z-fett" x="355" y="86" text-anchor="middle">Geteilt</text>
+<text class="z-klein" x="355" y="106" text-anchor="middle">alle Teilteams</text>
+<rect class="z-linie f-papier" x="530" y="60" width="170" height="60"/>
+<text class="z-fett" x="615" y="86" text-anchor="middle">Veröffentlicht</text>
+<text class="z-klein" x="615" y="106" text-anchor="middle">zur Verwendung</text>
+<rect class="z-linie f-hauch" x="790" y="60" width="160" height="60"/>
+<text class="z-fett" x="870" y="86" text-anchor="middle">Archiviert</text>
+<text class="z-klein" x="870" y="106" text-anchor="middle">nur lesend</text>
+<g class="schritt">
+<line class="z-rot" x1="180" y1="90" x2="262" y2="90"/>
+<polygon class="f-rot" points="270,90 260,85 260,95"/>
+<text class="z-klein z-rot-t" x="225" y="40" text-anchor="middle">Prüfung</text>
+<text class="z-klein z-rot-t" x="225" y="54" text-anchor="middle">durch Teilteam</text>
+</g>
+<g class="schritt">
+<line class="z-rot" x1="440" y1="90" x2="522" y2="90"/>
+<polygon class="f-rot" points="530,90 520,85 520,95"/>
+<text class="z-klein z-rot-t" x="485" y="40" text-anchor="middle">Prüfung und</text>
+<text class="z-klein z-rot-t" x="485" y="54" text-anchor="middle">Autorisierung GK</text>
+</g>
+<g class="schritt">
+<line class="z-linie" x1="700" y1="90" x2="782" y2="90"/>
+<polygon class="f-tusche" points="790,90 780,85 780,95"/>
+<text class="z-klein" x="745" y="54" text-anchor="middle">ersetzt</text>
+</g>
+<g class="schritt">
+<path class="z-strich" d="M355 120 C 355 175, 95 175, 95 126" fill="none"/>
+<polygon class="f-tusche" points="95,120 90,130 100,130"/>
+<text class="z-klein" x="225" y="190" text-anchor="middle">Rückweisung bei Befund</text>
+</g>
+<text class="z-klein" x="480" y="222" text-anchor="middle">Abnahme durch den Auftraggeber nach der Veröffentlichung</text>
+</svg>

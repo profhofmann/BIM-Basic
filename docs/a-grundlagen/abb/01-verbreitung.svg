@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 236" font-size="14">
+<text class="z-fett" x="0" y="16">BIM ist bekannt, Architekten und Ingenieure, 2007</text>
+<text x="0" y="47">Deutschland</text><rect class="f-rot" x="150" y="30" width="36" height="24"/><text class="z-eng" x="196" y="49" font-size="19">12 %</text>
+<text x="0" y="79">Finnland</text><rect class="f-tusche" x="150" y="62" width="180" height="24"/><text class="z-eng" x="340" y="81" font-size="19">60 %</text>
+<text class="z-fett" x="0" y="134">Betriebe arbeiten mit BIM, Deutschland, 2025</text>
+<text x="0" y="165">Alle Betriebe</text><rect class="f-rot" x="150" y="148" width="60" height="24"/><text class="z-eng" x="220" y="167" font-size="19">rund 20 %</text>
+<text x="0" y="197">Handwerk</text><rect class="f-rot" x="150" y="180" width="27" height="24"/><text class="z-eng" x="187" y="199" font-size="19">unter 10 %</text>
+<line class="z-linie" x1="150" y1="24" x2="150" y2="92"/>
+<line class="z-linie" x1="150" y1="142" x2="150" y2="210"/>
+<line class="z-hilfs" x1="450" y1="24" x2="450" y2="210"/>
+<text class="z-klein" x="450" y="228" font-size="12" text-anchor="middle">100 %</text>
+</svg>

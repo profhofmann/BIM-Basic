@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-size="14" viewBox="0 0 520 240" role="img" aria-label="Das Schema enthält alle Klassen, die MVD wählt einen Ausschnitt, die Datei enthält Projektdaten nach diesem Ausschnitt">
+  <g class="schritt">
+    <rect x="20" y="20" width="200" height="200" class="z-linie f-1"/>
+    <text x="120" y="45" text-anchor="middle" class="z-fett">Schema IFC 4</text>
+    <text x="120" y="65" text-anchor="middle" class="z-klein">alle Klassen und Beziehungen</text>
+    <text x="40" y="200" class="z-klein">IfcBridge … IfcPipe …</text>
+  </g>
+  <g class="schritt">
+    <rect x="50" y="85" width="140" height="95" class="z-rot f-rot-hell"/>
+    <text x="120" y="108" text-anchor="middle" class="z-fett">MVD</text>
+    <text x="120" y="126" text-anchor="middle" class="z-klein">Reference View</text>
+    <text x="120" y="148" text-anchor="middle" class="z-klein">Ausschnitt für</text>
+    <text x="120" y="164" text-anchor="middle" class="z-klein">einen Zweck</text>
+  </g>
+  <g class="schritt">
+    <line x1="190" y1="132" x2="300" y2="132" class="z-linie"/>
+    <polygon points="300,126 312,132 300,138" class="f-3"/>
+    <rect x="315" y="60" width="185" height="145" class="z-linie f-2"/>
+    <text x="407" y="85" text-anchor="middle" class="z-fett">Datei kita.ifc</text>
+    <text x="330" y="112" class="z-eng z-klein">FILE_SCHEMA(('IFC4'))</text>
+    <text x="330" y="134" class="z-eng z-klein">#101=IFCWALL('2O2Fr…</text>
+    <text x="330" y="156" class="z-eng z-klein">#102=IFCDOOR('1hU8…</text>
+    <text x="330" y="178" class="z-eng z-klein">#103=IFCSPACE('0Kd…</text>
+  </g>
+</svg>

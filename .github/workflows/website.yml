@@ -1,0 +1,51 @@
+name: Website veröffentlichen
+
+# Baut die Kurswebsite mit MkDocs und veröffentlicht sie über GitHub Pages.
+# Einmalig nötig: Settings > Pages > Build and deployment > Source: GitHub Actions.
+# Auf kurs-entwurf wird nur gebaut (Prüfung). Veröffentlicht wird nur von main.
+
+on:
+  push:
+    branches: [main, kurs-entwurf]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # Zwei getrennte Websites aus demselben Bestand: /kurzform/ und /langform/
+      - run: mkdocs build --strict -f mkdocs-kurzform.yml
+      - run: mkdocs build --strict -f mkdocs-langform.yml
+      - run: |
+          mkdir -p veroeffentlichen
+          cp -r site-kurzform veroeffentlichen/kurzform
+          cp -r site-langform veroeffentlichen/langform
+          cp werkzeug/pages-start.html veroeffentlichen/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: veroeffentlichen
+
+  veroeffentlichen:
+    needs: bauen
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
