@@ -213,6 +213,10 @@
     document.body.classList.add('druck-uebung');
     allePunkte(true, false);
     antwortblatt();
+  } else if (druck && druck[1] === 'mitschrift') {
+    // PDF zum Mitschreiben: alle Punkte offen, Notizspalte rechts (werkzeug/mitschrift.py)
+    document.body.classList.add('druck-mitschrift');
+    allePunkte(true, false);
   } else if (druck) {
     allePunkte(true, true);
   }
