@@ -1,10 +1,10 @@
 ---
-title: Kurzform in drei Terminen
+title: Kurs in drei Terminen
 kursform: kurz
 ---
-# Kurzform in drei Terminen
+# Kurs in drei Terminen
 
-Die Kurzform bereitet auf die Prüfung zum Zertifikat Foundation von buildingSMART vor. Sie besteht aus drei Präsenzterminen zu je 6 UE. Dazu kommen rund 36 UE Selbststudium. Eine UE dauert 45 Minuten.
+Der Kurs bereitet auf die Prüfung zum Zertifikat Foundation von buildingSMART vor. Sie besteht aus drei Präsenzterminen zu je 6 UE. Dazu kommen rund 36 UE Selbststudium. Eine UE dauert 45 Minuten.
 
 Sie lesen die Inhaltsteile einer Seite vor dem Termin. Im Termin bearbeiten Sie den Einstieg, die Praxisprobleme und die Übungen. Jeder Termin besteht aus drei Blöcken zu je 2 UE. Nach jedem Block folgt eine Pause von 15 Minuten.
 

@@ -13,7 +13,9 @@
 {% set ist_themenseite = m.seite is defined %}
 {% set ist_person = m.person is defined %}
 {% set fest = config.extra.kursform %}
-{% set formname = {"kurz": "Kurzform", "lang": "Langform"} %}
+{% set formname = {"kurz": config.extra.kursname or "Kurzform", "lang": config.extra.kursname or "Langform"} %}
+{# Getrennte Kursform-Websites nennen die andere Fassung nicht: dort entfallen die Vorsätze „Kurzform“ und „Langform“. #}
+{% set vorsatz_kurz = "" if fest else "Kurzform · " %}{% set vorsatz_lang = "" if fest else "Langform · " %}
 {% set ist_start = page and page.is_homepage %}
 {% set themen = [] %}{% for p in nav.pages %}{% if p.meta and p.meta.seite is defined %}{% set _ = themen.append(p) %}{% endif %}{% endfor %}
 {% macro ca(minuten) %}ca. {{ [5, ((minuten|int) + 2) // 5 * 5]|max }} min{% endmacro %}
@@ -40,7 +42,7 @@
 
 {% if ist_start %}
 <section class="buehne" aria-labelledby="buehne-titel">
-  <p class="etikett">{% if fest == 'kurz' %}Kurzform in drei Terminen · {% elif fest == 'lang' %}Langform über das Semester · {% endif %}{{ config.extra.untertitel|e }} · THWS</p>
+  <p class="etikett">{% if fest == 'kurz' %}Drei Termine · {% elif fest == 'lang' %}Ein Semester · {% endif %}{{ config.extra.untertitel|e }} · THWS</p>
   <h1 id="buehne-titel">Finden Sie den Fehler, <mark>bevor ihn die Baustelle findet.</mark></h1>
   <div class="buehne-raster">
     <div class="buehne-text">
@@ -74,15 +76,15 @@
 <section class="titelfeld folie" aria-labelledby="seitentitel">
   <ul class="kenndaten" aria-label="Umfang">
     <li>Teil {{ m.teil|e }} {{ m.teil_titel|e }} · Seite {{ m.nr }}</li>
-    {% if fest != 'kurz' %}<li data-nur="lang">Langform · {{ m.ue }} UE</li>{% endif %}
-    {% if m.foundation and fest != 'lang' %}{% set f = m.foundation %}<li data-nur="kurz">Kurzform · {% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
+    {% if fest != 'kurz' %}<li data-nur="lang">{{ vorsatz_lang }}{{ m.ue }} UE</li>{% endif %}
+    {% if m.foundation and fest != 'lang' %}{% set f = m.foundation %}<li data-nur="kurz">{{ vorsatz_kurz }}{% if f.freiwillig %}freiwillig{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% else %}Termin {{ f.termin }}{% if f.praesenz %}, Präsenz {{ ca(f.praesenz) }}{% endif %}{% if f.selbststudium %}, Selbststudium {{ ca(f.selbststudium) }}{% endif %}{% endif %}</li>{% endif %}
     {% if not fest %}<li class="kursform-wahl" role="group" aria-label="Kursform"><button type="button" data-kursform-wahl="kurz" aria-pressed="false">Kurzform</button><button type="button" data-kursform-wahl="lang" aria-pressed="false">Langform</button></li>{% endif %}
   </ul>
   <h1 id="seitentitel">{% if worte|length > 1 %}{{ worte[:-1]|join(' ')|e }} {% endif %}<mark>{{ worte[-1]|e }}</mark></h1>
   <div class="titel-raster">
     <div class="titel-text">
       {% if m.einleitung %}<p class="einleitung">{{ m.einleitung|e }}</p>{% endif %}
-      {% if m.foundation and m.foundation.hinweis and fest != 'lang' %}<p class="hinweis" data-nur="kurz">Kurzform: {{ m.foundation.hinweis|e }}</p>{% endif %}
+      {% if m.foundation and m.foundation.hinweis and fest != 'lang' %}<p class="hinweis" data-nur="kurz">{% if not fest %}Kurzform: {% endif %}{{ m.foundation.hinweis|e }}</p>{% endif %}
       <div class="knoepfe">
         <button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button>
         <button type="button" class="knopf" data-alle-punkte aria-pressed="false">Alle Punkte aufklappen</button>
