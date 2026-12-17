@@ -88,6 +88,7 @@
       <div class="knoepfe">
         <button type="button" class="knopf voll" data-vortrag-start>Vortrag starten <span aria-hidden="true">▸</span></button>
         <button type="button" class="knopf" data-alle-punkte aria-pressed="false">Alle Punkte aufklappen</button>
+        {% if fest %}<a class="knopf" href="{{ page.file.dest_uri|replace('.html', '-mitschrift.pdf')|url }}" download>PDF zum Mitschreiben</a>{% endif %}
         {% for u in m.unterlagen or [] %}<a class="knopf" href="{{ u.datei|e }}">{{ u.titel|e }}</a>{% endfor %}
       </div>
     </div>

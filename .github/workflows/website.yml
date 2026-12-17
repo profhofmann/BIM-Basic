@@ -30,6 +30,9 @@ jobs:
       # Zwei getrennte Websites aus demselben Bestand: /kurzform/ und /langform/
       - run: mkdocs build --strict -f mkdocs-kurzform.yml
       - run: mkdocs build --strict -f mkdocs-langform.yml
+      # PDF zum Mitschreiben je Themenseite (ohne Musterlösungen und Prüfvermerke)
+      - run: python3 werkzeug/mitschrift.py site-kurzform
+      - run: python3 werkzeug/mitschrift.py site-langform
       - run: |
           mkdir -p veroeffentlichen
           cp -r site-kurzform veroeffentlichen/kurzform

@@ -452,3 +452,11 @@ html[data-kursform="kurz"] [data-nur="lang"],html[data-kursform="lang"] [data-nu
   .abgabenleiste li{padding:0 0 1.25rem 1.5rem}
   .abgabenleiste li::before{top:.2rem;left:-8px}
 }
+
+/* PDF zum Mitschreiben (?druck=mitschrift): Inhalt links, linierte Notizspalte rechts */
+@media print{
+  body.druck-mitschrift{padding-right:62mm;background-color:#fff;background-image:linear-gradient(var(--stahl-2),var(--stahl-2)),repeating-linear-gradient(to bottom,transparent 0,transparent 7.6mm,var(--haarlinie) 7.6mm,var(--haarlinie) 8mm);background-size:.3mm 100%,56mm 100%;background-position:calc(100% - 58mm) 0,100% 0;background-repeat:no-repeat}
+  .druck-mitschrift .titel-raster{display:block}
+  .druck-mitschrift .titel-raster>*+*{margin-top:1rem}
+  .druck-mitschrift .loesungszeile,.druck-mitschrift .loesung-hinweis{display:none!important}
+}
