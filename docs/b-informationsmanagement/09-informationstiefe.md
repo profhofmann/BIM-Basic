@@ -94,6 +94,11 @@ quellen:
 ??? punkt "Das Modell entsteht immer im Maßstab 1:1. An die Stelle des Maßstabs tritt die Detaillierung."
     Ein Modell enthält am Anfang keine Informationen, es ist ein „weißer Raum“. In der 2D-Planung bestimmte der Maßstab, wie viel ein Plan zeigt. Einen Maßstab für die Informationsdichte gibt es nach HOAI nicht. Er wurde mit dem geometrischen Maßstab verbunden und vom Planer selbst festgelegt oder vom Auftraggeber vorgegeben. Für die Detaillierung von Geometrie, Information und Koordination gibt es weltweit noch unterschiedliche Begriffe (Deck 050, Folie 4).
 
+??? punkt "Ein Modell kann an verschiedenen Stellen verschieden weit ausgearbeitet sein."
+    ![Bleistiftskizze eines Pferdes. Der Kopf rechts ist nur grob angedeutet und mit LOD 100 beschriftet, die Mitte mit LOD 200, der Hinterteil links ist fein ausgearbeitet und mit LOD 400 beschriftet.](bilder/09-lod-pferd.png "Verbreitete Skizze zum Level of Detail, Urheber unbekannt")
+
+    Die Skizze zeigt ein Pferd, das von links nach rechts immer gröber gezeichnet ist. Der Hinterteil ist fein ausgearbeitet, der Kopf ist nur eine Strichfigur. Genau so sieht ein Modell im Projektverlauf aus. Die Bauteile, über die schon entschieden ist, sind detailliert. Die übrigen Bauteile sind noch Platzhalter. Das Bild ist trotzdem kein Fehler, solange alle Beteiligten wissen, welcher Teil wie weit ausgearbeitet ist. <span class="pruefen">Urheber der Skizze ermitteln</span>
+
 ??? punkt "Zu wenig Information verhindert eine Auswertung, zu viel Information kostet Planungszeit."
     Die Tragwerksplanung braucht in der Entwurfsplanung keine Türbeschläge. Wenn das Architekturbüro sie trotzdem modelliert, steigen Aufwand und Dateigröße. Fehlt dagegen die Angabe „tragend“ an einer Wand, kann die Tragwerksplanung das Modell nicht filtern.
 
@@ -125,6 +130,10 @@ quellen:
     | Alphanumerik | Identifikation | Name, Typbezeichnung, Klassifizierung, Nummerierung |
     | Alphanumerik | Informationsgehalt | Liste der erforderlichen Merkmale, z. B. tragend oder nicht tragend |
     | Dokumentation | Satz Dokumente | z. B. Bericht, Wartungshandbuch, Prüfbescheinigung |
+
+    ![Schema: Links der Kasten LOIN. Pfeile führen zu den Rahmenbedingungen Lieferzeitpunkt, Anwendungsfall, Lieferobjekt und Akteur. Rechts die Gliederung der LOIN in geometrische Informationen, alphanumerische Informationen und Dokumentation.](bilder/09-ah-komponenten.png "BIM für Bundesbauten, Arbeitshilfe LOIN-Konzept, Stand August 2022, Abbildung 3: Komponenten einer LOIN-Definition (nach DIN EN 17412-1)")
+
+    Die Arbeitshilfe „LOIN-Konzept“ aus dem BIM-Handbuch des Bundes zeigt dieselbe Struktur als Schema. Sie nennt die Bedingungen Rahmenbedingungen: Lieferzeitpunkt, Anwendungsfall, Lieferobjekt und Akteur. Die Begriffe weichen leicht von der Norm ab, der Inhalt ist derselbe.
 
 ??? punkt "Die Detaillierung hängt vom Anwendungsziel ab und nicht nur vom Projektfortschritt."
     ![Vier Türen nebeneinander auf einem Pfeil von vereinfacht nach detailliert: A Öffnung in der Wand für die Tragwerksplanung, B Kasten für das Türblatt im Betrieb, C mit Schwelle und Bekleidung für die Kollisionsprüfung, D mit Drücker und Verglasung für die Visualisierung.](abb/09-tuer-detaillierung.svg "Eigene Darstellung nach DIN EN ISO 7817-1:2024-11, Bild 1 (Kontinuum der Detaillierung einer Tür)"){.abb}
@@ -380,6 +389,80 @@ quellen:
 
     Zwei Wechsel lohnen einen zweiten Blick. Von LOI 200 zu LOI 300 wird aus einem Sollwert ein Istwert, zum Beispiel bei der Feuerwiderstandsklasse. Von LOI 400 zu LOI 500 wird aus der Planungsinformation eine Betriebsinformation. Genau an diesen Übergängen prüft der Auftraggeber in der Praxis am häufigsten nach.
 
+??? punkt "Die Arbeitshilfe LOIN-Konzept des Bundes ordnet LOG 100 bis 500 den Leistungsphasen zu."
+    Die Arbeitshilfe „LOIN-Konzept“ aus dem BIM-Handbuch „BIM für Bundesbauten“ (Stand August 2022) beschreibt die Geometrie mit den Stufen LOG 100 bis 500. Tabelle 6 der Arbeitshilfe beruht auf BIM4INFRA2020, Teil 7. Für das Architekturmodell gilt:
+
+    | Stufe | Beschreibung nach Tabelle 6 der Arbeitshilfe, gekürzt | Leistungsphase |
+    | --- | --- | --- |
+    | LOG 100 | Einfaches Modell mit wesentlichen groben Bauwerksparametern, noch nicht zwingend mit allen Modellelementen. Dient dem Lösungskonzept, der städtebaulichen Einordnung und der Kommunikation mit dem Auftraggeber. Entspricht einem Vorentwurfsplan 1:100 oder 1:200. | 1–2 |
+    | LOG 200 | Wesentliche Modellelemente typgerecht als Bauteile mit Dimension, Form, Lage, geografischer Referenz und Mengen sowie den erforderlichen alphanumerischen Informationen. Kostenermittlung und funktionale Ausschreibung sind möglich. Entspricht einem Entwurfsplan 1:100. | 3–4 |
+    | LOG 300 | Modellelemente typgerecht und ausführungsreif mit präzisen Angaben. Mengen für die Leistungsverzeichnisse lassen sich ableiten. Entspricht einem Ausführungsplan 1:50. Details ab 1:20 dürfen als 2D-Plan entstehen. | 5–7 |
+    | LOG 400 | Wie LOG 300, zusätzlich mit relevanten Montage- und Installationsdetails. Bau- und Montagemodell. | 8 |
+    | LOG 500 | Je nach Bedarf LOG 300 oder 400, aber in Dimension, Form und Lage wie gebaut. Grundlage der Bauwerksdokumentation. | 9 |
+
+    ![Ein Unterzug in fünf Stufen von LOG 100 als einfacher Quader bis LOG 500.](bilder/09-ah-unterzug.png "BIM für Bundesbauten, Arbeitshilfe LOIN-Konzept, Stand August 2022, Abbildung 6: Entwicklung des geometrischen Ausarbeitungsgrades eines Unterzugs")
+
+    Die Zuordnung zum Maßstab ist eine Verständigungshilfe für Planende, die aus der 2D-Planung kommen. Das Modell selbst entsteht weiterhin im Maßstab 1:1.
+
+??? punkt "Die Arbeitshilfe beschreibt die Alphanumerik als Merkmalliste und nicht mit LOI-Stufen."
+    Für die alphanumerischen Informationen verwendet die Arbeitshilfe keine Stufenzahlen. Sie verlangt je Modellelement eine Liste von Merkmalen mit Bedingung, Beschreibung, Einschränkung, Mapping, Datentyp und Einheit. Für jedes Merkmal ist angekreuzt, zu welchem Meilenstein es geliefert wird. Tabelle 7 zeigt das für eine Tür.
+
+    ![Tabelle für das Modellelement Tür (IfcDoor) mit drei Blöcken. Alphanumerische Informationen mit den Merkmalen Außenbauteil, Wärmedurchgangskoeffizient und Rauchschutz. Geometrische Informationen mit LOG 100 bis LOG 500, je einem Meilenstein zugeordnet. Dokumentation mit Datenblatt und Gewährleistung des Türschließers.](bilder/09-ah-tuer-loin.png "BIM für Bundesbauten, Arbeitshilfe LOIN-Konzept, Stand August 2022, Tabelle 7: Auszug aus dem Beispiel LOIN für Element „Tür“")
+
+    Die Tabelle zeigt alle drei Informationsarten an einem Objekt. Das Merkmal „Außenbauteil“ ist ein Wahr-Falsch-Wert, der Wärmedurchgangskoeffizient eine Dezimalzahl in W/m²K. Der Rauchschutz ist eine Zeichenkette mit den zulässigen Werten RS, VDS und DS. Die Geometrie steigt von LOG 100 in der Vorplanung bis LOG 500 bei der Übergabe an den Betrieb. Das Datenblatt und die Gewährleistung des Türschließers werden erst ab der Bau- und Montageplanung verlangt, und nur dann, wenn die Tür einen Türschließer hat. Diese Bedingung steht in der Spalte „in Abhängigkeit Merkmal“.
+
+    ![Tabelle mit fünf Projektphasen: Vorplanung LPH 1–2, Entwurfsplanung LPH 3–4, Ausführungsplanung LPH 5–7, Bau- und Montageplanung LPH 8.1 und Übergabe an den Betrieb LPH 8.2, jeweils mit Beschreibung.](bilder/09-ah-meilensteine.png "BIM für Bundesbauten, Arbeitshilfe LOIN-Konzept, Stand August 2022, Tabelle 4: Definition von Meilensteinen")
+
+    Die Arbeitshilfe hält fünf Meilensteine für ausreichend. Das Fachmodell soll am Ende der genannten Phase die vereinbarte Informationsbedarfstiefe enthalten. Die Anzahl der Meilensteine lässt sich projektspezifisch anpassen.
+
+??? punkt "Ein realer LOIN-Anhang: das Muster von BIM Deutschland für die Bauwerksdokumentation."
+    BIM Deutschland hat zur Muster-AIA Hochbau einen prototypischen LOIN-Anhang veröffentlicht (Stand 06.04.2022). Er gilt für das Leistungsbild Objektplanung, das Architekturmodell und den Anwendungsfall 190 Bauwerksdokumentation. Für jedes Modellelement folgt eine Tabelle mit der geometrischen Detailtiefe (LOG) und der Informationstiefe (LOI). Die Spalten sind die Meilensteine LPH 1/2, LPH 3/4, LPH 5/6/7, LPH 8.1 und LPH 8.2. Ein Kreuz bedeutet „gefordert“.
+
+    ![Erster Teil der LOIN-Tabelle für das Modellelement Tür: geometrische Detailtiefe mit dem Eintrag „Keine Anforderungen“, dann Informationstiefe mit Lage, Abmessungen und spezifischen Eigenschaften und Kreuzen je Meilenstein.](bilder/09-bimd-loin-tuer-1.png "BIM Deutschland, Prototypischer LOIN-Anhang Verwaltungsbau, Anwendungsfall 190 Bauwerksdokumentation, 06.04.2022, Seite 7")
+
+    ![Zweiter Teil der Tabelle für die Tür mit Klimaklasse, Luftdurchlässigkeit, Öffnungsart, Sicherheitsklasse, technischer Ausstattung und Sicherheit.](bilder/09-bimd-loin-tuer-2.png "BIM Deutschland, Prototypischer LOIN-Anhang Verwaltungsbau, Anwendungsfall 190 Bauwerksdokumentation, 06.04.2022, Seite 8")
+
+    Am Beispiel der Tür lassen sich drei Dinge ablesen. Erstens verlangt der Anhang für diesen Anwendungsfall keine Geometrie. Die Bauwerksdokumentation braucht von der Tür die Merkmale, die Geometrie regeln andere Anwendungsfälle. Zweitens wächst die Merkmalliste mit dem Projekt. Die Merkmale zur Lage wie Gebäude-, Geschoss- und Raumidentifikation sind ab LPH 1/2 gefordert. Anschlag, Anzahl der Flügel, Barrierefreiheit, Brandschutzanforderungen und Notausgang kommen ab LPH 3/4 hinzu. Türbreite, Türhöhe, Klimaklasse und Sicherheitsklasse folgen ab LPH 5/6/7. Die Glasflächen werden erst zur Übergabe in LPH 8.2 verlangt. Drittens steht in keiner Zeile eine Stufenzahl. Der Anhang beschreibt die Informationstiefe nur über die Merkmalliste.
+
+??? punkt "Im BAP legen die Beteiligten LOG und LOI je Objekt und Meilenstein getrennt fest."
+    ![Die Tabelle legt für jedes Objekt der Architektur LOG und LOI je Projektphase fest. Für die Fassade sind im Bauprojekt LOG 300 und LOI 400 markiert.](bilder/09-log-loi-matrix.png)
+
+    Die Tabelle stammt aus Kapitel 7 der Publikation „Hochbau – Anwendung“. Sie trennt LOG und LOI, statt eine einzige Zahl zu vergeben. Die Phasen folgen dem Schweizer Leistungsmodell. Das Vorprojekt entspricht etwa der Vorplanung, das Bauprojekt etwa der Entwurfsplanung. <span class="pruefen">Zuordnung der Phasen zu prüfen</span> Eine LOI-Angabe von 0 bedeutet, dass zu diesem Meilenstein keine alphanumerischen Informationen geliefert werden.
+
+??? punkt "LOG beschreibt die Detaillierungsstufe der Geometrie."
+    ![Außenwand im Schnitt in vier Stufen: LOG 100 als gestricheltes Volumen, LOG 200 mit ungefährer Dicke, LOG 300 mit festgelegter Dicke und Öffnung, LOG 400 mit Schichten und Fensteranschluss.](abb/09-log-stufen.svg){.abb}
+
+    Die Stufen reichen von einer symbolischen Darstellung bis zur montagefertigen Geometrie. Bei LOG 100 steht nur ein Volumen fest. Bei LOG 400 sind Schichten und Anschlüsse modelliert.
+
+??? punkt "LOI beschreibt die alphanumerischen Informationen eines Bauteils."
+    Alphanumerische Informationen sind Merkmale mit Werten, zum Beispiel die Feuerwiderstandsklasse F90 oder der Wärmedurchgangskoeffizient 0,24 W/(m²K). LOI ist unabhängig von LOG. Eine geometrisch einfache Tür kann bereits Brandschutzklasse, Schallschutzklasse und Hersteller tragen.
+
+??? punkt "Die LOI-Stufen 100 bis 500 beschreiben, welche Art von Information hinzukommt. Beispiel: Bodenaufbau."
+    ![Tabelle für den Bodenaufbau mit den Stufen 100 bis 500. Oben fünf Bilder des Bodens von der Gesamtfläche bis zu Belägen und Einbauten. Darunter Zeilen für Spezifikations-, Hersteller-, Kosten-, Energie- und Facilitydaten.](bilder/09-swiss-bodenaufbau.jpg "Deck 050, Folie 16, nach Bauen digital Schweiz und buildingSMART Switzerland, Swiss BIM LOIN-Definition (LOD), 07/2018")
+
+    Die Schweizer Tabelle aus Deck 050, Folie 16, zeigt für den Bodenaufbau beide Achsen getrennt. Die Bilder und die Zeile darunter beschreiben die Geometrie. Die übrigen Zeilen beschreiben die alphanumerischen Informationen, gegliedert in fünf Gruppen. <span class="pruefen">In der Folie steht die Zeilenbeschriftung „LOI“ neben der Geometriebeschreibung; Zuordnung am Original prüfen</span>
+
+    | | 100 | 200 | 300 | 400 | 500 |
+    | --- | --- | --- | --- | --- | --- |
+    | Geometrie | Gesamtfläche | Lage und Maße | Aufbau in Ebenen | Abschlüsse | Beläge im Detail, Einbauten |
+    | Spezifikationsdaten | Nutzungsanforderung, Vorgaben Technikinstallation, Sicherheitsanforderungen | System, Brandschutzanforderung, Feuerwiderstandsklasse (soll), Lastannahmen, Vorgaben Akustik, Vorgaben Dichtheit | konstruktiver Aufbau, Anschlüsse, Belag, technische Spezifikationen, Ein- und Anbauteile, Rutschfestigkeitsklasse, Ableitfähigkeit, Feuerwiderstandsklasse (ist), Vorgaben Unterkonstruktion, Dampfsperrwert (ist) | Spezifikationen zur Ausführung, Anschlüsse Bauteil, Einbauzubehör, Unterkonstruktion | Dokumentation |
+    | Hersteller- und Produktdaten | Vorgaben seitens Beteiligter | Systeme, Produkte | Hersteller- und Produktangaben der Hauptelemente | Hersteller- und Produktangaben der Komponenten und des Zubehörs, Nachweise | Artikelnummer |
+    | Kostendaten | Flächenkosten | Flächenkosten Bauteil | Kosten Einzelelemente | Herstellungskosten gesamt | Gesamtkosten, Wartungskosten |
+    | Energiedaten | geforderte Energiewerte | Anforderungen an die Bauteile, Wärmeleitfähigkeit (soll) | graue Energie, Wärmeleitfähigkeit (ist), Wärmekapazität (ist) | Nachweise | |
+    | Facilitydaten | Vorgaben für den Betrieb | Leistungswerte, funktionale Einheiten | Elementnummern | Liefer-ID | Nummern der Betriebseinheiten, Garantien, Lebenszyklen, Wartungsinformation |
+
+    Aus dieser Tabelle und dem Elementkatalog für die Innenwand lässt sich ablesen, was die LOI-Stufen allgemein bedeuten. Die folgende Zusammenfassung ist eine Ergänzung. Sie ist keine Definition aus einer Norm.
+
+    | Stufe | Was die Information beschreibt | Typische Merkmale |
+    | --- | --- | --- |
+    | LOI 100 | Anforderungen aus Nutzung und Bedarf | Nutzungsanforderung, geforderte Energiewerte, Flächenkosten |
+    | LOI 200 | Systementscheidung mit Sollwerten | System, Feuerwiderstandsklasse (soll), Wärmeleitfähigkeit (soll), Kosten je Bauteil |
+    | LOI 300 | Konstruktion und Spezifikation für die Ausschreibung, erste Istwerte | konstruktiver Aufbau, Material, Feuerwiderstandsklasse (ist), Hersteller der Hauptelemente, Kosten der Einzelelemente |
+    | LOI 400 | Angaben für Ausführung und Montage | Komponenten und Zubehör, Nachweise, Liefer-ID, Herstellungskosten |
+    | LOI 500 | Dokumentation des gebauten Zustands für den Betrieb | Artikelnummer, Garantien, Wartungsinformation, Nummern der Betriebseinheiten |
+
+    Zwei Wechsel lohnen einen zweiten Blick. Von LOI 200 zu LOI 300 wird aus einem Sollwert ein Istwert, zum Beispiel bei der Feuerwiderstandsklasse. Von LOI 400 zu LOI 500 wird aus der Planungsinformation eine Betriebsinformation. Genau an diesen Übergängen prüft der Auftraggeber in der Praxis am häufigsten nach.
+
 ??? punkt "Die Arbeitshilfe LOIN-Konzept des Bundes stuft nur die Geometrie und beschreibt die Alphanumerik als Merkmalliste."
     Die Arbeitshilfe „LOIN-Konzept“ aus dem BIM-Handbuch „BIM für Bundesbauten“ (Stand August 2022) gliedert eine LOIN-Festlegung in Rahmenbedingungen, Geometrie, Alphanumerik und Dokumentation. Für die Geometrie verwendet sie die Stufen LOG 100 bis LOG 500. Stufen für die Alphanumerik verwendet sie nicht. Die alphanumerischen Anforderungen stehen dort als Liste von Merkmalen mit Bedingung, Beschreibung, Einschränkung, Datentyp und Einheit. Die Arbeitshilfe zeigt ein Beispiel-LOIN für eine Tür und die Geometriestufen eines Unterzugs. <span class="pruefen">Angaben aus der Textfassung der Arbeitshilfe übernommen; Tabellen 5 bis 7 und Abbildung 6 am PDF prüfen und als Bild einbinden</span>
 
@@ -420,12 +503,12 @@ quellen:
 ## 3 LOIN im Projekt: Außenwand der Grundschule {data-zeit="70" data-art="Inhalt"}
 
 ??? punkt "Eine LOIN-Festlegung lässt sich für ein Bauteil über alle Meilensteine durchspielen."
-    Das Beispiel ist eine Ergänzung. Es zeigt eine LOIN-Festlegung für die Außenwand des Klassentrakts im Lehrprojekt Grundschule mit Sporthalle. Der Klassentrakt hat ein Erdgeschoss und ein Obergeschoss. Für das Beispiel wird eine tragende Außenwand mit Wärmedämmverbundsystem angenommen. Die Meilensteine folgen der Arbeitshilfe LOIN-Konzept des Bundes: Vorplanung, Entwurfsplanung, Ausführungsplanung und Übergabe an den Betrieb. <span class="pruefen">Meilensteine nach Tabelle 4 der Arbeitshilfe am PDF prüfen</span>
+    Das Beispiel ist eine Ergänzung. Es zeigt eine LOIN-Festlegung für die Außenwand des Klassentrakts im Lehrprojekt Grundschule mit Sporthalle. Der Klassentrakt hat ein Erdgeschoss und ein Obergeschoss. Für das Beispiel wird eine tragende Außenwand mit Wärmedämmverbundsystem angenommen. Die Meilensteine folgen Tabelle 4 der Arbeitshilfe LOIN-Konzept des Bundes. Der Meilenstein Bau- und Montageplanung (LPH 8.1) fehlt im Beispiel, weil die Objektplanung für die Wand kein Montagemodell liefert.
 
-    Jede Spalte beantwortet zuerst die vier Fragen aus Schritt 1: warum, wann, wer und was. Erst danach folgen Geometrie, Alphanumerik und Dokumentation aus Schritt 2. Die Stufenzahlen in Klammern sind nur eine Hilfe zur Verständigung.
+    Jede Spalte beantwortet zuerst die vier Fragen aus Schritt 1: warum, wann, wer und was. Erst danach folgen Geometrie, Alphanumerik und Dokumentation aus Schritt 2. Die LOG-Stufen in Klammern folgen Tabelle 6 der Arbeitshilfe und sind nur eine Hilfe zur Verständigung. Für die Alphanumerik nennt das Beispiel wie die Arbeitshilfe keine Stufen, sondern Merkmale.
 
 ??? punkt "Schritt 1 legt für jeden Meilenstein Zweck, Akteure und Objekt fest."
-    | | Vorplanung (Lph 2) | Entwurfsplanung (Lph 3) | Ausführungsplanung (Lph 5) | Übergabe an den Betrieb |
+    | | Vorplanung (LPH 1–2) | Entwurfsplanung (LPH 3–4) | Ausführungsplanung (LPH 5–7) | Übergabe an den Betrieb (LPH 8.2) |
     | --- | --- | --- | --- | --- |
     | Anwendungsziel | Kostenschätzung, Variantenvergleich | Kostenberechnung, Wärmeschutznachweis, Koordination mit dem Tragwerk | Ausschreibung und Werkplanung, Kollisionsprüfung mit der TGA | Bewirtschaftung und Instandhaltung |
     | liefert | Objektplanung | Objektplanung | Objektplanung | ausführende Firma über die Objektplanung |
@@ -433,11 +516,11 @@ quellen:
     | Objekt | Außenwand (IfcWall), Kostengruppe 330 | Außenwand (IfcWall), Kostengruppe 331 | Außenwand (IfcWall), Kostengruppen 331 und 335 | Außenwand (IfcWall) |
 
 ??? punkt "Schritt 2 beschreibt je Meilenstein Geometrie, Alphanumerik und Dokumentation."
-    | | Vorplanung (Lph 2) | Entwurfsplanung (Lph 3) | Ausführungsplanung (Lph 5) | Übergabe an den Betrieb |
+    | | Vorplanung (LPH 1–2) | Entwurfsplanung (LPH 3–4) | Ausführungsplanung (LPH 5–7) | Übergabe an den Betrieb (LPH 8.2) |
     | --- | --- | --- | --- | --- |
-    | Geometrie (LOG) | Wand als ein Körper mit angenommener Dicke, Öffnungen schematisch, Lage absolut, 3D (200) | Gesamtdicke festgelegt, Öffnungen mit Rohbaumaß, Achsen abgestimmt (300) | Schichten einzeln, Anschlüsse an Fenster und Decke, Aussparungen für die TGA abgestimmt (350 bis 400) | wie gebaut, mit angegebener Genauigkeit (500) |
+    | Geometrie (LOG) | Wand als einfacher Körper mit grober Dicke, Öffnungen schematisch, Lage absolut, 3D (100) | Wand typgerecht mit Dicke, Öffnungen und Lage, Mengen auswertbar (200) | ausführungsreif mit Schichten, Anschlüssen an Fenster und Decke, Aussparungen für die TGA abgestimmt (300) | in Dimension, Form und Lage wie gebaut (500) |
     | Identifikation | Name, Geschoss, Kostengruppe | zusätzlich Wandtyp | zusätzlich Position im Leistungsverzeichnis | zusätzlich Anlagen- oder Bauteilnummer des Betreibers |
-    | Informationsgehalt (LOI) | IsExternal, LoadBearing, Basismengen NetSideArea und NetVolume (100 bis 200) | zusätzlich FireRating (soll), ThermalTransmittance (soll), Material der tragenden Schicht (200 bis 300) | zusätzlich Dämmstoff, Putzsystem, FireRating (ist) (300 bis 400) | zusätzlich Hersteller, Gewährleistung bis, Prüf- und Wartungsintervall (500) |
+    | Informationsgehalt (LOI) | IsExternal, LoadBearing, Basismengen NetSideArea und NetVolume | zusätzlich FireRating (soll), ThermalTransmittance (soll), Material der tragenden Schicht | zusätzlich Dämmstoff, Putzsystem, FireRating (ist) | zusätzlich Hersteller, Gewährleistung bis, Prüf- und Wartungsintervall |
     | Dokumentation | keine | Regeldetail Wandaufbau | Werkpläne, Leistungsbeschreibung | Abnahmeprotokoll, Produktdatenblätter |
     | Prüfung | Basismengen bei jeder Außenwand vorhanden | Merkmale vorhanden und Werte im vereinbarten Format | Kollisionsfreiheit mit der TGA, Merkmale vollständig | Abgleich mit dem Bestand, Daten für das AIM vollständig |
 
