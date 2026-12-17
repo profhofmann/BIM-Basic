@@ -284,7 +284,7 @@ quellen:
     | Stage 2 | Kollaboratives Arbeiten mit CDE, definierten Informationsanforderungen, Rollen, Status und Revision, Qualitätssicherung; föderierte, koordinierte Modelle. Durchgängiger Einsatz von ISO 19650 |
     | Stage 3 | Voll integriertes, hochgradig vernetztes Modell-Ökosystem mit starker Datenintegration, „Single Source“ als Zielbild |
 
-    Quelle: Deck 100 Masterpläne, Folie 9. DIN EN ISO 19650-1, Abschnitt 4.2 und Bild 1, zeigt die Stufen 1, 2 und 3. Die Norm wird hauptsächlich in Stufe 2 angewendet, die sie auch „BIM nach ISO 19650“ nennt. Stage 0 stammt aus dem britischen Reifegradmodell und kommt in der Norm nicht vor.
+    Quelle: Deck 100b „BIM-Ziele der Ministerien“, Folie 9. DIN EN ISO 19650-1, Abschnitt 4.2 und Bild 1, zeigt die Stufen 1, 2 und 3. Die Norm wird hauptsächlich in Stufe 2 angewendet, die sie auch „BIM nach ISO 19650“ nennt. Stage 0 stammt aus dem britischen Reifegradmodell und kommt in der Norm nicht vor.
 
 ??? punkt "Stage 0 bis 3 sind ein Reifegradmodell und nicht die acht Aktivitäten aus ISO 19650-2."
     ISO 19650 beschreibt Prozesse, Rollen, CDE und Informationsanforderungen. Das entspricht dem, was Stage 2 unter „kollaborativ gemanagt“ versteht. Auch hier wird von „Reifegrad“ gesprochen, allerdings in Bezug auf BIM insgesamt. Verwechseln Sie diesen Begriff nicht mit den Detaillierungsstufen von Bauteilen im Modell (Seite 09). Treffender ist der Begriff Reifestadien von BIM.
@@ -293,7 +293,7 @@ quellen:
     Der Stufenplan von 2015 und der Masterplan BIM für Bundesbauten beschreiben, ab wann und in welchem Umfang der Bund BIM fordert. Diese Stufen beziehen sich auf die Einführung bei öffentlichen Auftraggebern. Seite 13 behandelt den Masterplan <span class="pruefen">zu prüfen: aktuelle Stufenbezeichnung im Masterplan</span>.
 
 ??? punkt "Ergänzung: Die Reifestadien gehen auf das britische Reifegradmodell zurück."
-    Die Stadien 0 bis 3 aus Deck 100 Masterpläne, Folie 9, stammen aus dem Vereinigten Königreich. Mark Bew und Mervyn Richards haben 2008 ein Reifegradmodell für BIM vorgestellt, das als Bew-Richards-Keil bekannt ist. Die britische Regierung hat 2011 in ihrer Construction Strategy gefordert, dass öffentliche Projekte bis 2016 die Stufe 2 erreichen. Die britische Normenreihe PAS 1192 beschrieb diese Stufe 2. Aus PAS 1192 ist die ISO 19650 hervorgegangen. DIN EN ISO 19650-1, Abschnitt 4.2 mit Bild 1, übernimmt die Stufen 1 bis 3 und nennt die Stufe 2 „BIM nach ISO 19650“.
+    Die Stadien 0 bis 3 aus Deck 100b „BIM-Ziele der Ministerien“, Folie 9, stammen aus dem Vereinigten Königreich. Mark Bew und Mervyn Richards haben 2008 ein Reifegradmodell für BIM vorgestellt, das als Bew-Richards-Keil bekannt ist. Die britische Regierung hat 2011 in ihrer Construction Strategy gefordert, dass öffentliche Projekte bis 2016 die Stufe 2 erreichen. Die britische Normenreihe PAS 1192 beschrieb diese Stufe 2. Aus PAS 1192 ist die ISO 19650 hervorgegangen. DIN EN ISO 19650-1, Abschnitt 4.2 mit Bild 1, übernimmt die Stufen 1 bis 3 und nennt die Stufe 2 „BIM nach ISO 19650“.
 
     | Stadium | Beispiel aus einem Planungsbüro |
     | --- | --- |
